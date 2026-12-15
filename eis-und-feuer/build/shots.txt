@@ -1,0 +1,16 @@
+  1    0.00-  3.07  frost    medium       pos            In dieser Stadt / ist die linke Seite / aus Eis.
+  2    3.07-  4.64  inferno  medium       pos            Und die rechte / aus Feuer.
+  3    4.64-  7.16  dusk     medium       pos            Die Linie / in der Mitte / darf niemand / übertreten.
+  4    7.16-  9.08  dusk     full         kind+mutter    Wer's tut, / schmilzt… / oder gefriert.
+  5    9.08- 11.62  frost    medium       mo             Ich heiße Mo. / Ich wohne / auf der Eisseite.
+  6   11.62- 14.76  inferno  medium       taro           Mein Freund Taro / wohnt drüben. / Seine Briefe / sind immer
+  7   14.76- 17.68  dusk     full         bruno          Und Opa Bruno / sitzt jeden Tag / genau auf der Linie.
+  8   17.68- 19.97  dusk     medium       pos            Mit seiner Thermoskanne. / Ihm passiert / nie was.
+  9   19.97- 22.34  morning  medium       pos            Dann, eines Morgens… / war sein Stuhl / leer.
+ 10   22.34- 24.51  inferno  medium       pos            Und die Linie / fing an / zu wandern.
+ 11   24.51- 27.10  dusk     close        mo             Jeden Tag / ein Haus mehr. / Bald… / unseres.
+ 12   27.10- 28.77  dusk     full         mo             Ich nahm / Opa Brunos / Thermoskanne.
+ 13   28.77- 31.66  dusk     medium       pos            Und setzte mich / auf die Linie. / Das Feuer / stoppte.
+ 14   31.66- 35.30  dusk     close        mo             Da verstand ich: / Die Linie / hält nicht uns auf. / Wir hal
+ 15   35.30- 38.07  night    medium       taro           Heute Abend / zeigte Taro / ans andere Ende / der Stadt.
+ 16   38.07- 43.41  dusk     medium       pos            Da sitzt / noch jemand / auf einer Linie. / Und der… / steht

@@ -71,7 +71,7 @@ for k in MO:
     if k not in cast.EXPR:
         cast.EXPR.append(k)
 
-PURPLE = "#6a1fd0"
+PURPLE = "#8020c8"
 def mo(t=0, where=(0, 0, 0), face=0, expr="mo_happy", name="Mo"):
     """Create Mo (kid, purple hood-bob, brown skin)."""
     a = cast.Actor(name, kid=True, skin="#8a4a24", shirt=PURPLE, pants=PURPLE, shoes="#4a2414",

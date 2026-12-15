@@ -1,0 +1,718 @@
+{
+ "title": "Eis und Feuer",
+ "look": "dusk",
+ "format": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "engine": "EEVEE",
+ "caption_mode": "word",
+ "caption_style": {
+  "size": 0.075,
+  "y": 0.6,
+  "highlight": "#ffd21f"
+ },
+ "lead": 0.2,
+ "tail": 1.4,
+ "movers": [],
+ "cast": {
+  "mo": {
+   "kid": true,
+   "skin": "#8a4a24",
+   "shirt": "#8020c8",
+   "pants": "#8020c8",
+   "shoes": "#4a2414",
+   "sleeves": "long",
+   "hair": "long",
+   "hair_color": "#8020c8",
+   "face": "mo_happy"
+  },
+  "taro": {
+   "kid": true,
+   "skin": "tan",
+   "shirt": "#e8552a",
+   "pants": "#3a1a10",
+   "shoes": "#1d1d24",
+   "hair": "spiky",
+   "hair_color": "#1a1210",
+   "face": "grin"
+  },
+  "bruno": {
+   "skin": "light",
+   "shirt": "#5d6d7e",
+   "sleeves": "long",
+   "pants": "#4a3b2a",
+   "hair": "white_puff",
+   "hair_color": "#ececec",
+   "beard": [
+    0.9,
+    0.9,
+    0.9
+   ],
+   "glasses": true,
+   "hat": "cap",
+   "hat_color": "#7a4a2a",
+   "face": "grin"
+  },
+  "kind": {
+   "kid": true,
+   "skin": "fair",
+   "shirt": "#4fc3f7",
+   "pants": "#1f3a5f",
+   "hair": "ponytail",
+   "hair_color": "#e0b04a",
+   "face": "smile",
+   "scarf": "#d62828"
+  },
+  "mutter": {
+   "skin": "fair",
+   "shirt": "#2e86de",
+   "sleeves": "long",
+   "pants": "#2b2d42",
+   "hair": "bun",
+   "hair_color": "#e0b04a",
+   "face": "scared",
+   "scarf": "#ffffff"
+  },
+  "fremder": {
+   "skin": "pale",
+   "shirt": "#1d1d24",
+   "sleeves": "long",
+   "pants": "#1d1d24",
+   "hair": "short",
+   "hair_color": "#111111",
+   "hat": "top_hat",
+   "hat_color": "#111111",
+   "face": "neutral"
+  }
+ },
+ "shots": [
+  {
+   "lines": [
+    "In dieser Stadt",
+    "ist die linke Seite",
+    "aus *Eis*."
+   ],
+   "camera": {
+    "pos": [
+     -26,
+     -64,
+     20
+    ],
+    "look": [
+     -3,
+     -4,
+     2
+    ],
+    "lens": 26,
+    "move": "drone",
+    "dof": false
+   },
+   "look": "frost"
+  },
+  {
+   "lines": [
+    "Und die rechte",
+    "aus *Feuer*."
+   ],
+   "look": "inferno",
+   "camera": {
+    "pos": [
+     3,
+     -42,
+     3.5
+    ],
+    "look": [
+     14,
+     -20,
+     3
+    ],
+    "lens": 28,
+    "move": "track-right",
+    "dof": false
+   },
+   "fx": [
+    {
+     "punch": 0.1,
+     "at": "~Feuer"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Die Linie",
+    "in der Mitte",
+    "darf niemand",
+    "*übertreten*."
+   ],
+   "look": "dusk",
+   "camera": {
+    "pos": [
+     0.35,
+     -22,
+     0.45
+    ],
+    "look": [
+     0,
+     8,
+     0.1
+    ],
+    "lens": 22,
+    "move": "push",
+    "dof": false
+   },
+   "fx": [
+    {
+     "punch": 0.12,
+     "at": "~übertreten"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Wer's tut,",
+    "*schmilzt*…",
+    "oder *gefriert*."
+   ],
+   "place": {
+    "kind": {
+     "spot": "kid_edge",
+     "face": -90
+    },
+    "mutter": {
+     "spot": "mom_edge",
+     "face": -90
+    }
+   },
+   "do": [
+    {
+     "a": "kind",
+     "d": "reach",
+     "at": 0.1,
+     "dur": 1.2
+    },
+    {
+     "a": "mutter",
+     "d": "reach",
+     "at": "~schmilzt",
+     "dur": 1.0
+    },
+    {
+     "a": "kind",
+     "d": "face",
+     "expr": "shock",
+     "at": "~schmilzt"
+    },
+    {
+     "a": "kind",
+     "d": "turn",
+     "to": "mutter",
+     "at": "~gefriert"
+    }
+   ],
+   "camera": {
+    "on": [
+     "kind",
+     "mutter"
+    ],
+    "shot": "full",
+    "side": "front",
+    "move": "push"
+   }
+  },
+  {
+   "lines": [
+    "Ich heiße *Mo*.",
+    "Ich wohne",
+    "auf der Eisseite."
+   ],
+   "look": "frost",
+   "place": {
+    "mo": {
+     "spot": "ice_walk",
+     "face": 180
+    }
+   },
+   "do": [
+    {
+     "a": "mo",
+     "d": "walk",
+     "to": [
+      -4.2,
+      -16
+     ],
+     "at": 0,
+     "dur": 3.0
+    },
+    {
+     "a": "mo",
+     "d": "wave",
+     "at": "~Mo",
+     "dur": 1.2
+    },
+    {
+     "a": "kind",
+     "d": "hide",
+     "at": 0
+    },
+    {
+     "a": "mutter",
+     "d": "hide",
+     "at": 0
+    }
+   ],
+   "camera": {
+    "on": "mo",
+    "shot": "medium",
+    "side": "front",
+    "move": "pull",
+    "fill": 1.2
+   }
+  },
+  {
+   "lines": [
+    "Mein Freund *Taro*",
+    "wohnt drüben.",
+    "Seine Briefe",
+    "sind immer *angekokelt*."
+   ],
+   "look": "inferno",
+   "place": {
+    "taro": {
+     "spot": "line_right",
+     "face": 90
+    },
+    "mo": {
+     "spot": "line_left",
+     "face": -90
+    }
+   },
+   "do": [
+    {
+     "a": "taro",
+     "d": "wave",
+     "at": 0.1,
+     "dur": 1.0
+    },
+    {
+     "a": "taro",
+     "d": "throw",
+     "at": "~Briefe",
+     "dur": 0.8
+    },
+    {
+     "a": "mo",
+     "d": "face",
+     "expr": "mo_grin",
+     "at": "~angekokelt"
+    },
+    {
+     "a": "taro",
+     "d": "face",
+     "expr": "laugh",
+     "at": "~angekokelt"
+    }
+   ],
+   "camera": {
+    "on": "taro",
+    "shot": "medium",
+    "side": "front-left",
+    "move": "orbit-right",
+    "fill": 1.0
+   }
+  },
+  {
+   "lines": [
+    "Und *Opa Bruno*",
+    "sitzt jeden Tag",
+    "*genau* auf der Linie."
+   ],
+   "look": "dusk",
+   "place": {
+    "bruno": {
+     "spot": "line_chair",
+     "base": "sit"
+    },
+    "mo": {
+     "hidden": true,
+     "spot": "ice_house"
+    },
+    "taro": {
+     "hidden": true,
+     "spot": "taro_home"
+    }
+   },
+   "camera": {
+    "on": "bruno",
+    "shot": "full",
+    "angle": "low",
+    "side": "front-left",
+    "move": "crane-up",
+    "fill": 1.2
+   }
+  },
+  {
+   "lines": [
+    "Mit seiner *Thermoskanne*.",
+    "Ihm passiert",
+    "*nie* was."
+   ],
+   "do": [
+    {
+     "a": "bruno",
+     "d": "face",
+     "expr": "wink",
+     "at": "~nie"
+    }
+   ],
+   "camera": {
+    "pos": [
+     2.9,
+     -3.1,
+     1.1
+    ],
+    "look": [
+     0.45,
+     -2.3,
+     0.65
+    ],
+    "lens": 30,
+    "move": "push",
+    "dof": false
+   }
+  },
+  {
+   "lines": [
+    "Dann, eines *Morgens*…",
+    "war sein Stuhl",
+    "*leer*."
+   ],
+   "look": "morning",
+   "do": [
+    {
+     "a": "bruno",
+     "d": "hide",
+     "at": 0
+    }
+   ],
+   "camera": {
+    "pos": [
+     -1.6,
+     -6.2,
+     1.1
+    ],
+    "look": [
+     0,
+     -1.9,
+     0.4
+    ],
+    "lens": 35,
+    "move": "push",
+    "dof": false
+   },
+   "fx": [
+    {
+     "punch": 0.1,
+     "at": "~leer"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Und die Linie",
+    "fing an",
+    "zu *wandern*."
+   ],
+   "look": "inferno",
+   "camera": {
+    "pos": [
+     -14,
+     -26,
+     14
+    ],
+    "look": [
+     -1,
+     0,
+     0
+    ],
+    "lens": 26,
+    "move": "drone",
+    "dof": false
+   },
+   "fx": [
+    {
+     "shake": 0.05,
+     "dur": 0.8,
+     "at": "~wandern"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Jeden Tag",
+    "ein Haus mehr.",
+    "Bald…",
+    "*unseres*."
+   ],
+   "place": {
+    "mo": {
+     "spot": "ice_walk",
+     "face": -90
+    }
+   },
+   "do": [
+    {
+     "a": "mo",
+     "d": "face",
+     "expr": "mo_scared",
+     "at": 0
+    },
+    {
+     "a": "mo",
+     "d": "face",
+     "expr": "mo_shock",
+     "at": "~unseres"
+    }
+   ],
+   "camera": {
+    "on": "mo",
+    "shot": "close",
+    "side": "front",
+    "move": "push",
+    "fill": 1.4
+   },
+   "fx": [
+    {
+     "punch": 0.14,
+     "at": "~unseres"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Ich nahm",
+    "Opa Brunos",
+    "*Thermoskanne*."
+   ],
+   "look": "dusk",
+   "place": {
+    "mo": {
+     "spot": [
+      -2.4,
+      -2.2
+     ],
+     "face": -90
+    }
+   },
+   "do": [
+    {
+     "a": "mo",
+     "d": "face",
+     "expr": "mo_determined",
+     "at": 0
+    },
+    {
+     "a": "mo",
+     "d": "walk",
+     "to": [
+      -0.2,
+      -2.6
+     ],
+     "at": 0.1,
+     "dur": 1.2
+    },
+    {
+     "a": "mo",
+     "d": "kneel",
+     "at": "~Thermoskanne-0.4",
+     "dur": 0.9
+    }
+   ],
+   "camera": {
+    "on": "mo",
+    "shot": "full",
+    "side": "front-left",
+    "move": "push",
+    "fill": 1.2
+   }
+  },
+  {
+   "lines": [
+    "Und setzte mich",
+    "auf die Linie.",
+    "Das Feuer",
+    "*stoppte*."
+   ],
+   "place": {
+    "mo": {
+     "spot": "line_chair",
+     "base": "sit"
+    }
+   },
+   "do": [
+    {
+     "a": "mo",
+     "d": "face",
+     "expr": "mo_determined",
+     "at": 0
+    },
+    {
+     "a": "mo",
+     "d": "face",
+     "expr": "mo_shock",
+     "at": "~stoppte"
+    }
+   ],
+   "camera": {
+    "pos": [
+     0.4,
+     -6.5,
+     1.3
+    ],
+    "look": [
+     0,
+     -1.85,
+     0.85
+    ],
+    "lens": 32,
+    "move": "push",
+    "dof": false
+   },
+   "fx": [
+    {
+     "flash": true,
+     "dur": 0.25,
+     "at": "~stoppte"
+    },
+    {
+     "shake": 0.06,
+     "dur": 0.5,
+     "at": "~stoppte"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Da verstand ich:",
+    "Die Linie",
+    "hält nicht *uns* auf.",
+    "Wir halten *sie*."
+   ],
+   "do": [
+    {
+     "a": "mo",
+     "d": "face",
+     "expr": "mo_determined",
+     "at": 0
+    },
+    {
+     "a": "mo",
+     "d": "face",
+     "expr": "mo_happy",
+     "at": "~sie"
+    }
+   ],
+   "camera": {
+    "on": "mo",
+    "shot": "close",
+    "side": "front",
+    "move": "push",
+    "fill": 1.4
+   }
+  },
+  {
+   "lines": [
+    "Heute Abend",
+    "zeigte *Taro*",
+    "ans andere Ende",
+    "der Stadt."
+   ],
+   "look": "night",
+   "place": {
+    "taro": {
+     "spot": "taro_home",
+     "face": 0
+    }
+   },
+   "do": [
+    {
+     "a": "taro",
+     "d": "show",
+     "at": 0
+    },
+    {
+     "a": "taro",
+     "d": "face",
+     "expr": "scared",
+     "at": 0
+    },
+    {
+     "a": "taro",
+     "d": "point",
+     "at": "~Taro",
+     "dur": 2.4,
+     "hold": true
+    }
+   ],
+   "camera": {
+    "on": "taro",
+    "shot": "medium",
+    "side": "behind-right",
+    "move": "push",
+    "fill": 1.0
+   }
+  },
+  {
+   "lines": [
+    "Da sitzt",
+    "noch jemand",
+    "auf einer Linie.",
+    "Und der…",
+    "*steht gerade auf*."
+   ],
+   "place": {
+    "fremder": {
+     "spot": "far_chair",
+     "base": "sit"
+    }
+   },
+   "do": [
+    {
+     "a": "fremder",
+     "d": "base",
+     "name": "idle",
+     "at": "~steht"
+    },
+    {
+     "a": "fremder",
+     "d": "face",
+     "expr": "evil",
+     "at": "~steht"
+    }
+   ],
+   "camera": {
+    "pos": [
+     0.3,
+     27,
+     1.5
+    ],
+    "look": [
+     0,
+     38,
+     1.2
+    ],
+    "lens": 55,
+    "move": "push",
+    "dof": false
+   },
+   "fx": [
+    {
+     "shake": 0.07,
+     "dur": 0.6,
+     "at": "~steht"
+    }
+   ]
+  }
+ ]
+}
