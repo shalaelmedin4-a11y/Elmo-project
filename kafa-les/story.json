@@ -1,0 +1,65 @@
+{
+ "title": "My Short",
+ "look": "golden",
+ "format": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "engine": "EEVEE",
+ "caption_mode": "word",
+ "cast": {
+  "mo": {
+   "kid": true,
+   "skin": "light",
+   "shirt": "#f2c14e",
+   "pants": "#3a4a6b",
+   "hair": "spiky",
+   "hair_color": "#2a1a10",
+   "face": "smile"
+  }
+ },
+ "shots": [
+  {
+   "lines": [
+    "In this town,",
+    "nobody ever *sleeps*."
+   ],
+   "camera": {
+    "pos": [
+     -40,
+     -70,
+     26
+    ],
+    "look": [
+     0,
+     -5,
+     2
+    ],
+    "shot": "establishing",
+    "move": "drone"
+   }
+  },
+  {
+   "lines": [
+    "Except me."
+   ],
+   "place": {
+    "mo": "h1_door"
+   },
+   "camera": {
+    "on": "mo",
+    "shot": "medium",
+    "move": "push"
+   },
+   "do": [
+    {
+     "a": "mo",
+     "d": "face",
+     "expr": "smirk",
+     "at": 0.2
+    }
+   ]
+  }
+ ]
+}
