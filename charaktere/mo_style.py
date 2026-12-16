@@ -12,20 +12,33 @@ MO = {  # name: (pupil dx, dy, brows, mouth)
     "mo_determined": (0.0, -0.01, "angry", "flat"),
     "mo_look_left": (-0.035, 0.0, None, "smile"),
     "mo_sad": (0.0, -0.02, "worried", "frown"),
+    "mo_panic": (0.0, 0.0, "worried", "o"),
+    "mo_side_l": (-0.04, 0.0, "worried", "wobble"),
+    "mo_side_r": (0.04, 0.0, "worried", "wobble"),
+    "mo_blank": (0.0, -0.03, None, "flat"),
+    "mo_cry": (0.0, -0.03, "worried", "frown"),
 }
+
+IRIS = None   # e.g. (0.55, 0.42, 0.2) for hazel eyes; None = plain black pupils
 
 def _mo(expr):
     dx, dy, brows, mouth = MO[expr]
     u, v = _grid()
-    ink = np.zeros((S, S), np.float32); white = np.zeros_like(ink); pink = np.zeros_like(ink)
+    ink = np.zeros((S, S), np.float32); white = np.zeros_like(ink); pink = np.zeros_like(ink); irisc = []; hls = []
     ey, rx, ry = 0.6, 0.12, 0.135
     for side in (-1, 1):
         cx = 0.5 + side * 0.16
         e = _ellipse(u, v, cx, ey, rx, ry)
         white = np.maximum(white, _aa(e))
         ink = np.maximum(ink, _aa(np.abs(e) - 0.022))
-        ink = np.maximum(ink, _aa(_ellipse(u, v, cx + dx, ey + dy, 0.042, 0.048)))
-        white = np.maximum(white * (1 - ink), _aa(_ellipse(u, v, cx + dx + 0.016, ey + dy + 0.02, 0.011, 0.011)))
+        if IRIS is not None:
+            iris = _aa(_ellipse(u, v, cx + dx, ey + dy, 0.062, 0.068))
+            irisc.append(iris)
+            ink = np.maximum(ink, _aa(_ellipse(u, v, cx + dx, ey + dy, 0.028, 0.032)))
+        else:
+            ink = np.maximum(ink, _aa(_ellipse(u, v, cx + dx, ey + dy, 0.042, 0.048)))
+        hl = _aa(_ellipse(u, v, cx + dx + 0.018, ey + dy + 0.022, 0.012, 0.012)); hls.append(hl)
+        white = np.maximum(white * (1 - ink), hl)
         if brows == "raised":
             ink = np.maximum(ink, _aa(_arc(u, v, cx, ey + 0.1, 0.1, 0.6, 2.5, 0.014)))
         elif brows == "angry":
@@ -56,9 +69,14 @@ def _mo(expr):
     W = (0.98, 0.93, 0.86)
     for i in range(3):
         rgba[..., i] = W[i] * white
+        for ir in irisc:
+            a = ir * (1 - ink)
+            rgba[..., i] = rgba[..., i] * (1 - a) + IRIS[i] * a
         rgba[..., i] = rgba[..., i] * (1 - ink) + INK[i] * ink
         rgba[..., i] = rgba[..., i] * (1 - teeth) + W[i] * teeth
         rgba[..., i] = rgba[..., i] * (1 - pink) + (0.93, 0.45, 0.5)[i] * pink
+        for hl in hls:
+            rgba[..., i] = rgba[..., i] * (1 - hl) + W[i] * hl
     rgba[..., 3] = np.maximum.reduce([white, ink, np.asarray(teeth, np.float32) * np.ones_like(ink), pink])
     return rgba
 
@@ -77,3 +95,41 @@ def mo(t=0, where=(0, 0, 0), face=0, expr="mo_happy", name="Mo"):
     a = cast.Actor(name, kid=True, skin="#8a4a24", shirt=PURPLE, pants=PURPLE, shoes="#4a2414",
                    sleeves="long", hair="long", hair_color=PURPLE, face=expr)
     return a
+
+
+HAZEL = (0.52, 0.40, 0.16)
+def elmo(name="elmo"):
+    """Elmo: grown-up, messy dark-blond hair, hazel eyes, lighter skin, purple outfit.
+    Set IRIS = HAZEL before any face image is made (elmo() does it)."""
+    global IRIS
+    IRIS = HAZEL
+    return dict(kid=False, skin="#e9c4a0", shirt=PURPLE, pants="#2b2d42", shoes="#1d1d24",
+                sleeves="long", hair="wuschel", hair_color="#a8844c", face="mo_happy")
+
+
+# ---- "wuschel": a big messy mop of hair (tufts all over, a few strands over the forehead) ----
+import math, random
+_orig_hair = cast.Actor._hair
+def _hair(self, style, color, hs, top, C):
+    if style != "wuschel":
+        return _orig_hair(self, style, color, hs, top, C)
+    _orig_hair(self, "messy", color, hs, top, C)
+    U = cast.U; m = cast.mats.plastic(color); r = 0.66 * U * hs
+    R = random.Random(7); parts = []
+    for i in range(16):                       # tufts on top, tilted every which way
+        a = i / 16 * 2 * math.pi + R.uniform(-0.2, 0.2); d = R.uniform(0.25, 0.8) * r
+        b = cast.box("GB_%s_wu%d" % (self.name, i), (R.uniform(.28, .42) * U * hs,) * 2 + (R.uniform(.22, .38) * U * hs,),
+                     (math.cos(a) * d, math.sin(a) * d, top * R.uniform(0.92, 1.05)), m, C, bevel=0.07 * U)
+        b.rotation_euler = (math.radians(R.uniform(-35, 35)), math.radians(R.uniform(-35, 35)), math.radians(R.uniform(0, 90)))
+        parts.append(b)
+    for i, x in enumerate((-0.45, -0.12, 0.2, 0.5)):   # strands falling over the forehead
+        b = cast.box("GB_%s_wf%d" % (self.name, i), (0.24 * U * hs, 0.16 * U * hs, 0.26 * U * hs),
+                     (x * r, r * 0.92, top * 0.9), m, C, bevel=0.05 * U)
+        b.rotation_euler = (math.radians(-20), math.radians(R.uniform(-25, 25)), 0)
+        parts.append(b)
+    for sx in (-1, 1):                         # fluffy sides over the ears
+        b = cast.box("GB_%s_ws%d" % (self.name, sx), (0.3 * U * hs, 0.7 * r, 0.5 * U * hs), (sx * r * 0.98, -0.1 * r, top * 0.68), m, C, bevel=0.08 * U)
+        b.rotation_euler.y = math.radians(sx * 12); parts.append(b)
+    for p in parts:
+        p.parent = self.neck
+cast.Actor._hair = _hair
