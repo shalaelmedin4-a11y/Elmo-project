@@ -1,0 +1,440 @@
+{
+ "source": "estimate",
+ "lines": [
+  {
+   "text": "\u201eDu bist",
+   "start": 0.2,
+   "end": 0.8
+  },
+  {
+   "text": "sooo",
+   "start": 0.8,
+   "end": 1.15
+  },
+  {
+   "text": "*kafa leshhh*.\u201c",
+   "start": 1.15,
+   "end": 1.75
+  },
+  {
+   "text": "Das war",
+   "start": 1.75,
+   "end": 2.35
+  },
+  {
+   "text": "der Moment,",
+   "start": 2.35,
+   "end": 3.0
+  },
+  {
+   "text": "in dem ich wusste:",
+   "start": 3.0,
+   "end": 4.1
+  },
+  {
+   "text": "Das war",
+   "start": 4.1,
+   "end": 4.7
+  },
+  {
+   "text": "ein *Fehler*.",
+   "start": 4.7,
+   "end": 5.42
+  },
+  {
+   "text": "Vor der Schule",
+   "start": 5.42,
+   "end": 6.27
+  },
+  {
+   "text": "hatte ich",
+   "start": 6.27,
+   "end": 6.87
+  },
+  {
+   "text": "*gekifft*.",
+   "start": 6.87,
+   "end": 7.34
+  },
+  {
+   "text": "\u201eNur ein bisschen\u201c,",
+   "start": 7.34,
+   "end": 8.24
+  },
+  {
+   "text": "dachte ich.",
+   "start": 8.24,
+   "end": 8.96
+  },
+  {
+   "text": "Im Klassenzimmer",
+   "start": 8.96,
+   "end": 9.56
+  },
+  {
+   "text": "war es",
+   "start": 9.56,
+   "end": 10.16
+  },
+  {
+   "text": "*leise*.",
+   "start": 10.16,
+   "end": 10.63
+  },
+  {
+   "text": "Zu leise.",
+   "start": 10.63,
+   "end": 11.35
+  },
+  {
+   "text": "Ich hatte das Gef\u00fchl,",
+   "start": 11.35,
+   "end": 12.5
+  },
+  {
+   "text": "*alle*",
+   "start": 12.5,
+   "end": 12.85
+  },
+  {
+   "text": "starren mich an.",
+   "start": 12.85,
+   "end": 13.82
+  },
+  {
+   "text": "Wei\u00df der Lehrer es?",
+   "start": 13.82,
+   "end": 15.04
+  },
+  {
+   "text": "Riecht man das?",
+   "start": 15.04,
+   "end": 16.01
+  },
+  {
+   "text": "Sieht man es",
+   "start": 16.01,
+   "end": 16.86
+  },
+  {
+   "text": "an meinen *Augen*?",
+   "start": 16.86,
+   "end": 17.83
+  },
+  {
+   "text": "Mein Herz",
+   "start": 17.83,
+   "end": 18.43
+  },
+  {
+   "text": "schlug so laut,",
+   "start": 18.43,
+   "end": 19.33
+  },
+  {
+   "text": "ich dachte,",
+   "start": 19.33,
+   "end": 19.98
+  },
+  {
+   "text": "die ganze Klasse",
+   "start": 19.98,
+   "end": 20.83
+  },
+  {
+   "text": "*h\u00f6rt* es.",
+   "start": 20.83,
+   "end": 21.55
+  },
+  {
+   "text": "Dann rief der Lehrer",
+   "start": 21.55,
+   "end": 22.65
+  },
+  {
+   "text": "meinen Namen:",
+   "start": 22.65,
+   "end": 23.25
+  },
+  {
+   "text": "\u201eElmo,",
+   "start": 23.25,
+   "end": 23.65
+  },
+  {
+   "text": "was ist",
+   "start": 23.65,
+   "end": 24.25
+  },
+  {
+   "text": "sieben mal *acht*?\u201c",
+   "start": 24.25,
+   "end": 25.1
+  },
+  {
+   "text": "Ich wusste es.",
+   "start": 25.1,
+   "end": 26.07
+  },
+  {
+   "text": "Eigentlich.",
+   "start": 26.07,
+   "end": 26.54
+  },
+  {
+   "text": "Aber mein Kopf",
+   "start": 26.54,
+   "end": 27.39
+  },
+  {
+   "text": "war *leer*.",
+   "start": 27.39,
+   "end": 28.11
+  },
+  {
+   "text": "Zehn Sekunden",
+   "start": 28.11,
+   "end": 28.71
+  },
+  {
+   "text": "f\u00fchlten sich an",
+   "start": 28.71,
+   "end": 29.56
+  },
+  {
+   "text": "wie zehn *Minuten*.",
+   "start": 29.56,
+   "end": 30.53
+  },
+  {
+   "text": "Ich sagte:",
+   "start": 30.53,
+   "end": 31.13
+  },
+  {
+   "text": "\u201e*Dienstag*.\u201c",
+   "start": 31.13,
+   "end": 31.48
+  },
+  {
+   "text": "Alle lachten.",
+   "start": 31.48,
+   "end": 32.2
+  },
+  {
+   "text": "Und ich dachte,",
+   "start": 32.2,
+   "end": 33.1
+  },
+  {
+   "text": "sie lachen,",
+   "start": 33.1,
+   "end": 33.75
+  },
+  {
+   "text": "weil sie es *wissen*.",
+   "start": 33.75,
+   "end": 34.97
+  },
+  {
+   "text": "In der Pause",
+   "start": 34.97,
+   "end": 35.82
+  },
+  {
+   "text": "wollte ich nur",
+   "start": 35.82,
+   "end": 36.67
+  },
+  {
+   "text": "*weg*.",
+   "start": 36.67,
+   "end": 37.14
+  },
+  {
+   "text": "Die Jungs",
+   "start": 37.14,
+   "end": 37.74
+  },
+  {
+   "text": "wollten chillen.",
+   "start": 37.74,
+   "end": 38.46
+  },
+  {
+   "text": "Aber ich",
+   "start": 38.46,
+   "end": 39.06
+  },
+  {
+   "text": "sah \u00fcberall",
+   "start": 39.06,
+   "end": 39.66
+  },
+  {
+   "text": "*Lehrer*.",
+   "start": 39.66,
+   "end": 40.13
+  },
+  {
+   "text": "Jedes Fl\u00fcstern",
+   "start": 40.13,
+   "end": 40.73
+  },
+  {
+   "text": "war \u00fcber *mich*.",
+   "start": 40.73,
+   "end": 41.7
+  },
+  {
+   "text": "Jeder Blick",
+   "start": 41.7,
+   "end": 42.3
+  },
+  {
+   "text": "ein *Verdacht*.",
+   "start": 42.3,
+   "end": 43.02
+  },
+  {
+   "text": "Taro fragte:",
+   "start": 43.02,
+   "end": 43.62
+  },
+  {
+   "text": "\u201eAlles gut,",
+   "start": 43.62,
+   "end": 44.27
+  },
+  {
+   "text": "*Bruder*?\u201c",
+   "start": 44.27,
+   "end": 44.62
+  },
+  {
+   "text": "Und ich konnte",
+   "start": 44.62,
+   "end": 45.47
+  },
+  {
+   "text": "nicht mal antworten.",
+   "start": 45.47,
+   "end": 46.44
+  },
+  {
+   "text": "Ich sa\u00df",
+   "start": 46.44,
+   "end": 47.04
+  },
+  {
+   "text": "drei Stunden",
+   "start": 47.04,
+   "end": 47.64
+  },
+  {
+   "text": "auf dem Klo",
+   "start": 47.64,
+   "end": 48.49
+  },
+  {
+   "text": "und wartete,",
+   "start": 48.49,
+   "end": 49.14
+  },
+  {
+   "text": "dass es *aufh\u00f6rt*.",
+   "start": 49.14,
+   "end": 50.11
+  },
+  {
+   "text": "Und es h\u00f6rte",
+   "start": 50.11,
+   "end": 50.96
+  },
+  {
+   "text": "*nicht* auf.",
+   "start": 50.96,
+   "end": 51.68
+  },
+  {
+   "text": "Abends",
+   "start": 51.68,
+   "end": 52.03
+  },
+  {
+   "text": "war es vorbei.",
+   "start": 52.03,
+   "end": 53.0
+  },
+  {
+   "text": "Aber das Gef\u00fchl",
+   "start": 53.0,
+   "end": 53.85
+  },
+  {
+   "text": "*blieb*.",
+   "start": 53.85,
+   "end": 54.32
+  },
+  {
+   "text": "Heute wei\u00df ich:",
+   "start": 54.32,
+   "end": 55.17
+  },
+  {
+   "text": "\u201e*Kafa le\u015f*\u201c",
+   "start": 55.17,
+   "end": 55.77
+  },
+  {
+   "text": "klingt lustig.",
+   "start": 55.77,
+   "end": 56.49
+  },
+  {
+   "text": "Ist es aber *nicht*.",
+   "start": 56.49,
+   "end": 57.71
+  },
+  {
+   "text": "Es war",
+   "start": 57.71,
+   "end": 58.31
+  },
+  {
+   "text": "der schlimmste Tag",
+   "start": 58.31,
+   "end": 59.16
+  },
+  {
+   "text": "in meinem *Leben*.",
+   "start": 59.16,
+   "end": 60.13
+  },
+  {
+   "text": "Also,",
+   "start": 60.13,
+   "end": 60.53
+  },
+  {
+   "text": "wenn dir jemand",
+   "start": 60.53,
+   "end": 61.38
+  },
+  {
+   "text": "was anbietet:",
+   "start": 61.38,
+   "end": 61.98
+  },
+  {
+   "text": "Sag einfach",
+   "start": 61.98,
+   "end": 62.58
+  },
+  {
+   "text": "*nein*.",
+   "start": 62.58,
+   "end": 63.05
+  }
+ ]
+}

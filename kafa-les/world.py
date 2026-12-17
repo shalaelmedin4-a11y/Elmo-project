@@ -118,7 +118,9 @@ gb.util.spot("toilet", (TX, 0.45, 0.0), 180)
 
 # ---------------- D: Elmo's room, evening ----------------
 HX = 270
-gb.town.room("zimmer", (HX, 0, 0), w=6.5, d=5.5, h=3.0, wall="#3a3f4b", floor="wood", window_side=True, lamp=False)
+gb.town.room("zimmer", (HX, 0, 0), w=6.5, d=5.5, h=3.0, wall="#4a5060", floor="wood", window_side=True, lamp=True)
+gb.look.practical("KL_zimmer_warm", (HX - 1.0, -1.0, 2.3), "#ffcf96", 260, 0.8)
+gb.look.practical("KL_zimmer_tv", (HX + 1.4, 1.6, 1.0), "#9fc3ff", 90, 0.5)
 gb.town.furniture("bed", (HX - 2.2, 1.2, 0), face=0, color="#1d1d24")
 gb.town.furniture("rug", (HX, -0.2, 0), color="#5a2a2a")
 gb.town.furniture("sofa", (HX + 1.4, -0.6, 0), face=180, color="#2b2d42")

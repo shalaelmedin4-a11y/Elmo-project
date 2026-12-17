@@ -1,6 +1,6 @@
 {
- "title": "My Short",
- "look": "golden",
+ "title": "Kafa leş",
+ "look": "overcast",
  "format": {
   "w": 1080,
   "h": 1920,
@@ -8,56 +8,1290 @@
  },
  "engine": "EEVEE",
  "caption_mode": "word",
+ "caption_style": {
+  "size": 0.105,
+  "y": 0.6,
+  "highlight": "#ffd21f",
+  "outline": 0.22
+ },
+ "lead": 0.2,
+ "tail": 1.6,
+ "movers": [],
  "cast": {
-  "mo": {
-   "kid": true,
-   "skin": "light",
-   "shirt": "#f2c14e",
-   "pants": "#3a4a6b",
+  "elmo": {
+   "skin": "#e9c4a0",
+   "shirt": "#1b1b1f",
+   "pants": "#17171a",
+   "shoes": "#0e0e10",
+   "sleeves": "long",
+   "hair": "wuschel",
+   "hair_color": "#a8844c",
+   "face": "mo_blank_g"
+  },
+  "taro": {
+   "skin": "tan",
+   "shirt": "#e8552a",
+   "sleeves": "long",
+   "pants": "#1d1d24",
+   "shoes": "#1d1d24",
    "hair": "spiky",
+   "hair_color": "#1a1210",
+   "face": "grin"
+  },
+  "bruno": {
+   "skin": "light",
+   "shirt": "#5d6d7e",
+   "sleeves": "long",
+   "pants": "#4a3b2a",
+   "hair": "white_puff",
+   "hair_color": "#ececec",
+   "beard": [
+    0.9,
+    0.9,
+    0.9
+   ],
+   "glasses": true,
+   "face": "angry"
+  },
+  "bruno2": {
+   "skin": "light",
+   "shirt": "#5d6d7e",
+   "sleeves": "long",
+   "pants": "#4a3b2a",
+   "hair": "white_puff",
+   "hair_color": "#ececec",
+   "beard": [
+    0.9,
+    0.9,
+    0.9
+   ],
+   "glasses": true,
+   "face": "angry"
+  },
+  "bruno3": {
+   "skin": "light",
+   "shirt": "#5d6d7e",
+   "sleeves": "long",
+   "pants": "#4a3b2a",
+   "hair": "white_puff",
+   "hair_color": "#ececec",
+   "beard": [
+    0.9,
+    0.9,
+    0.9
+   ],
+   "glasses": true,
+   "face": "angry"
+  },
+  "st1": {
+   "skin": "light",
+   "shirt": "#c0392b",
+   "pants": "#2b2d42",
+   "hair": "short",
    "hair_color": "#2a1a10",
-   "face": "smile"
+   "face": "neutral",
+   "sleeves": "long"
+  },
+  "st2": {
+   "skin": "tan",
+   "shirt": "#27ae60",
+   "pants": "#3b3b3b",
+   "hair": "bun",
+   "hair_color": "#3a2316",
+   "face": "neutral"
+  },
+  "st3": {
+   "skin": "brown",
+   "shirt": "#2980b9",
+   "pants": "#2b2d42",
+   "hair": "spiky",
+   "hair_color": "#111111",
+   "face": "neutral",
+   "sleeves": "long"
+  },
+  "st4": {
+   "skin": "fair",
+   "shirt": "#f39c12",
+   "pants": "#4a3b2a",
+   "hair": "ponytail",
+   "hair_color": "#e0b04a",
+   "face": "neutral"
+  },
+  "st5": {
+   "skin": "dark",
+   "shirt": "#8e44ad",
+   "pants": "#1d1d24",
+   "hair": "swoop",
+   "hair_color": "#3a2316",
+   "face": "neutral",
+   "sleeves": "long"
+  },
+  "st6": {
+   "skin": "light",
+   "shirt": "#16a085",
+   "pants": "#2b2d42",
+   "hair": "messy",
+   "hair_color": "#5a3a1a",
+   "face": "neutral"
   }
  },
  "shots": [
   {
    "lines": [
-    "In this town,",
-    "nobody ever *sleeps*."
+    "„Du bist",
+    "sooo",
+    "*kafa leshhh*.“"
+   ],
+   "place": {
+    "taro": {
+     "spot": "bench",
+     "base": "sit"
+    }
+   },
+   "do": [
+    {
+     "a": "taro",
+     "d": "laugh",
+     "at": "~kafa",
+     "dur": 1.2
+    },
+    {
+     "a": "taro",
+     "d": "face",
+     "expr": "laugh",
+     "at": "~kafa"
+    }
+   ],
+   "camera": {
+    "on": "taro",
+    "shot": "close",
+    "side": "front",
+    "move": "push",
+    "fill": 1.2
+   },
+   "fx": [
+    {
+     "punch": 0.14,
+     "at": "~kafa"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Das war",
+    "der Moment,",
+    "in dem ich wusste:",
+    "Das war",
+    "ein *Fehler*."
+   ],
+   "place": {
+    "elmo": {
+     "spot": "seat_11",
+     "base": "sit"
+    },
+    "st1": {
+     "spot": "seat_00",
+     "base": "sit"
+    },
+    "st2": {
+     "spot": "seat_01",
+     "base": "sit"
+    },
+    "st3": {
+     "spot": "seat_02",
+     "base": "sit"
+    },
+    "st4": {
+     "spot": "seat_10",
+     "base": "sit"
+    },
+    "st5": {
+     "spot": "seat_12",
+     "base": "sit"
+    },
+    "st6": {
+     "spot": "seat_21",
+     "base": "sit"
+    }
+   },
+   "do": [
+    {
+     "a": "elmo",
+     "d": "face",
+     "expr": "mo_panic_g",
+     "at": "~Fehler"
+    }
    ],
    "camera": {
     "pos": [
-     -40,
-     -70,
-     26
+     200.3,
+     -0.45,
+     1.3
     ],
     "look": [
-     0,
-     -5,
-     2
+     200,
+     1.02,
+     1.25
     ],
-    "shot": "establishing",
-    "move": "drone"
+    "lens": 40,
+    "move": "push",
+    "dof": false,
+    "handheld": 1.0
+   },
+   "fx": [
+    {
+     "shake": 0.05,
+     "dur": 0.6,
+     "at": "~Fehler"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Vor der Schule",
+    "hatte ich",
+    "*gekifft*.",
+    "„Nur ein bisschen“,",
+    "dachte ich."
+   ],
+   "place": {
+    "elmo": {
+     "spot": "yard_walk",
+     "face": 0,
+     "base": "idle"
+    }
+   },
+   "do": [
+    {
+     "a": "elmo",
+     "d": "face",
+     "expr": "mo_happy_g",
+     "at": 0
+    },
+    {
+     "a": "elmo",
+     "d": "walk",
+     "to": "school_door",
+     "at": 0.1,
+     "dur": 3.0
+    }
+   ],
+   "camera": {
+    "on": "elmo",
+    "shot": "full",
+    "side": "front-left",
+    "move": "track-left"
    }
   },
   {
    "lines": [
-    "Except me."
+    "Im Klassenzimmer",
+    "war es",
+    "*leise*.",
+    "Zu leise."
    ],
    "place": {
-    "mo": "h1_door"
-   },
-   "camera": {
-    "on": "mo",
-    "shot": "medium",
-    "move": "push"
+    "elmo": {
+     "spot": "seat_11",
+     "base": "sit"
+    },
+    "bruno": {
+     "spot": "teacher",
+     "face": 0
+    }
    },
    "do": [
     {
-     "a": "mo",
+     "a": "elmo",
+     "d": "face",
+     "expr": "mo_blank_g",
+     "at": 0
+    }
+   ],
+   "camera": {
+    "pos": [
+     198.6,
+     -4.4,
+     2.6
+    ],
+    "look": [
+     200.5,
+     2,
+     0.9
+    ],
+    "lens": 16,
+    "move": "push",
+    "dof": false,
+    "amount": 0.6
+   }
+  },
+  {
+   "lines": [
+    "Ich hatte das Gefühl,",
+    "*alle*",
+    "starren mich an."
+   ],
+   "do": [
+    {
+     "a": "st1",
+     "d": "turn",
+     "to": "elmo",
+     "at": "~alle",
+     "dur": 0.35
+    },
+    {
+     "a": "st2",
+     "d": "turn",
+     "to": "elmo",
+     "at": "~alle",
+     "dur": 0.35
+    },
+    {
+     "a": "st3",
+     "d": "turn",
+     "to": "elmo",
+     "at": "~alle",
+     "dur": 0.35
+    },
+    {
+     "a": "st4",
+     "d": "turn",
+     "to": "elmo",
+     "at": "~alle",
+     "dur": 0.35
+    },
+    {
+     "a": "st5",
+     "d": "turn",
+     "to": "elmo",
+     "at": "~alle",
+     "dur": 0.35
+    },
+    {
+     "a": "st1",
+     "d": "face",
+     "expr": "confused",
+     "at": "~alle"
+    },
+    {
+     "a": "st2",
+     "d": "face",
+     "expr": "confused",
+     "at": "~alle"
+    },
+    {
+     "a": "st3",
+     "d": "face",
+     "expr": "confused",
+     "at": "~alle"
+    },
+    {
+     "a": "st4",
+     "d": "face",
+     "expr": "confused",
+     "at": "~alle"
+    },
+    {
+     "a": "st5",
+     "d": "face",
+     "expr": "confused",
+     "at": "~alle"
+    },
+    {
+     "a": "st6",
+     "d": "face",
+     "expr": "confused",
+     "at": "~alle"
+    }
+   ],
+   "camera": {
+    "pos": [
+     202.7,
+     4.2,
+     1.9
+    ],
+    "look": [
+     200,
+     -0.8,
+     1.0
+    ],
+    "lens": 22,
+    "move": "push",
+    "dof": false
+   },
+   "fx": [
+    {
+     "punch": 0.1,
+     "at": "~alle"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Weiß der Lehrer es?",
+    "Riecht man das?",
+    "Sieht man es",
+    "an meinen *Augen*?"
+   ],
+   "do": [
+    {
+     "a": "elmo",
+     "d": "face",
+     "expr": "mo_side_l_g",
+     "at": 0
+    },
+    {
+     "a": "elmo",
+     "d": "look",
+     "yaw": 35,
+     "at": 0
+    },
+    {
+     "a": "elmo",
+     "d": "face",
+     "expr": "mo_side_r_g",
+     "at": "#1"
+    },
+    {
+     "a": "elmo",
+     "d": "look",
+     "yaw": -35,
+     "at": "#1"
+    },
+    {
+     "a": "elmo",
+     "d": "face",
+     "expr": "mo_shock_g",
+     "at": "~Augen"
+    },
+    {
+     "a": "elmo",
+     "d": "look",
+     "yaw": 0,
+     "at": "~Augen"
+    }
+   ],
+   "camera": {
+    "pos": [
+     200.45,
+     -0.55,
+     1.35
+    ],
+    "look": [
+     200,
+     1.02,
+     1.25
+    ],
+    "lens": 34,
+    "move": "push",
+    "dof": false,
+    "handheld": 1.4
+   },
+   "fx": [
+    {
+     "punch": 0.12,
+     "at": "~Augen"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Mein Herz",
+    "schlug so laut,",
+    "ich dachte,",
+    "die ganze Klasse",
+    "*hört* es."
+   ],
+   "do": [
+    {
+     "a": "elmo",
+     "d": "face",
+     "expr": "mo_panic_g",
+     "at": 0
+    }
+   ],
+   "camera": {
+    "pos": [
+     200.2,
+     -0.35,
+     1.3
+    ],
+    "look": [
+     200,
+     1.02,
+     1.27
+    ],
+    "lens": 55,
+    "move": "push",
+    "dof": false,
+    "handheld": 0.8
+   },
+   "fx": [
+    {
+     "punch": 0.06,
+     "at": 0.3
+    },
+    {
+     "punch": 0.06,
+     "at": 0.9
+    },
+    {
+     "punch": 0.06,
+     "at": 1.5
+    },
+    {
+     "punch": 0.06,
+     "at": 2.1
+    },
+    {
+     "punch": 0.06,
+     "at": 2.7
+    },
+    {
+     "punch": 0.06,
+     "at": 3.3
+    },
+    {
+     "punch": 0.12,
+     "at": "~hört"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Dann rief der Lehrer",
+    "meinen Namen:",
+    "„Elmo,",
+    "was ist",
+    "sieben mal *acht*?“"
+   ],
+   "do": [
+    {
+     "a": "bruno",
+     "d": "point",
+     "at": "~Elmo",
+     "dur": 2.0,
+     "hold": true
+    }
+   ],
+   "camera": {
+    "pos": [
+     201.9,
+     -1.6,
+     0.75
+    ],
+    "look": [
+     202.2,
+     -4.1,
+     1.75
+    ],
+    "lens": 26,
+    "move": "push",
+    "dof": false
+   }
+  },
+  {
+   "lines": [
+    "Ich wusste es.",
+    "Eigentlich.",
+    "Aber mein Kopf",
+    "war *leer*."
+   ],
+   "do": [
+    {
+     "a": "elmo",
+     "d": "face",
+     "expr": "mo_blank_g",
+     "at": 0
+    }
+   ],
+   "camera": {
+    "pos": [
+     200.3,
+     -0.3,
+     1.3
+    ],
+    "look": [
+     200,
+     1.02,
+     1.25
+    ],
+    "lens": 40,
+    "move": "push",
+    "dof": false,
+    "amount": 0.5
+   }
+  },
+  {
+   "lines": [
+    "Zehn Sekunden",
+    "fühlten sich an",
+    "wie zehn *Minuten*."
+   ],
+   "camera": {
+    "pos": [
+     202.9,
+     -3.0,
+     2.3
+    ],
+    "look": [
+     203.4,
+     -4.88,
+     2.45
+    ],
+    "lens": 40,
+    "move": "push",
+    "dof": false,
+    "amount": 0.4
+   }
+  },
+  {
+   "lines": [
+    "Ich sagte:",
+    "„*Dienstag*.“"
+   ],
+   "do": [
+    {
+     "a": "elmo",
+     "d": "face",
+     "expr": "mo_happy_g",
+     "at": "~Dienstag"
+    }
+   ],
+   "camera": {
+    "pos": [
+     200.25,
+     -0.75,
+     1.32
+    ],
+    "look": [
+     200,
+     1.02,
+     1.25
+    ],
+    "lens": 45,
+    "move": "push",
+    "dof": false
+   },
+   "fx": [
+    {
+     "punch": 0.16,
+     "at": "~Dienstag"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Alle lachten.",
+    "Und ich dachte,",
+    "sie lachen,",
+    "weil sie es *wissen*."
+   ],
+   "do": [
+    {
+     "a": "st1",
+     "d": "face",
+     "expr": "laugh",
+     "at": 0
+    },
+    {
+     "a": "st2",
+     "d": "face",
+     "expr": "laugh",
+     "at": 0
+    },
+    {
+     "a": "st3",
+     "d": "face",
+     "expr": "laugh",
+     "at": 0
+    },
+    {
+     "a": "st4",
+     "d": "face",
+     "expr": "laugh",
+     "at": 0
+    },
+    {
+     "a": "st5",
+     "d": "face",
+     "expr": "laugh",
+     "at": 0
+    },
+    {
+     "a": "st6",
+     "d": "face",
+     "expr": "laugh",
+     "at": 0
+    },
+    {
+     "a": "st1",
+     "d": "laugh",
+     "at": 0.1,
+     "dur": 2.4
+    },
+    {
+     "a": "st2",
+     "d": "laugh",
+     "at": 0.1,
+     "dur": 2.4
+    },
+    {
+     "a": "st3",
+     "d": "laugh",
+     "at": 0.1,
+     "dur": 2.4
+    },
+    {
+     "a": "st4",
+     "d": "laugh",
+     "at": 0.1,
+     "dur": 2.4
+    },
+    {
+     "a": "st5",
+     "d": "laugh",
+     "at": 0.1,
+     "dur": 2.4
+    },
+    {
+     "a": "st6",
+     "d": "laugh",
+     "at": 0.1,
+     "dur": 2.4
+    },
+    {
+     "a": "elmo",
+     "d": "face",
+     "expr": "mo_scared_g",
+     "at": 0
+    }
+   ],
+   "camera": {
+    "pos": [
+     197.6,
+     -0.9,
+     1.7
+    ],
+    "look": [
+     200,
+     1.02,
+     1.15
+    ],
+    "lens": 24,
+    "move": "orbit-right",
+    "dof": false,
+    "amount": 0.5,
+    "handheld": 0.9
+   }
+  },
+  {
+   "lines": [
+    "In der Pause",
+    "wollte ich nur",
+    "*weg*."
+   ],
+   "place": {
+    "elmo": {
+     "spot": "school_door",
+     "face": 180,
+     "base": "idle"
+    }
+   },
+   "do": [
+    {
+     "a": "elmo",
+     "d": "run",
+     "to": "yard_corner",
+     "at": 0,
+     "dur": 2.6
+    },
+    {
+     "a": "elmo",
+     "d": "face",
+     "expr": "mo_panic_g",
+     "at": 0
+    }
+   ],
+   "camera": {
+    "on": "elmo",
+    "shot": "full",
+    "side": "front-right",
+    "move": "track-right",
+    "handheld": 1.0
+   }
+  },
+  {
+   "lines": [
+    "Die Jungs",
+    "wollten chillen.",
+    "Aber ich",
+    "sah überall",
+    "*Lehrer*."
+   ],
+   "place": {
+    "taro": {
+     "spot": "bench",
+     "base": "sit"
+    },
+    "st3": {
+     "spot": "bench_b",
+     "base": "sit"
+    },
+    "st6": {
+     "spot": "bench_b",
+     "off": [
+      1.2,
+      0
+     ],
+     "base": "sit"
+    },
+    "elmo": {
+     "spot": "yard_corner",
+     "face": 160,
+     "base": "idle"
+    },
+    "bruno": {
+     "spot": [
+      -13,
+      -9
+     ],
+     "face": 45,
+     "hidden": true
+    },
+    "bruno2": {
+     "spot": [
+      12.5,
+      4
+     ],
+     "face": -120,
+     "hidden": true
+    },
+    "bruno3": {
+     "spot": [
+      2.5,
+      -11
+     ],
+     "face": 20,
+     "hidden": true
+    }
+   },
+   "do": [
+    {
+     "a": "taro",
+     "d": "face",
+     "expr": "grin",
+     "at": 0
+    },
+    {
+     "a": "st3",
+     "d": "face",
+     "expr": "smile",
+     "at": 0
+    },
+    {
+     "a": "elmo",
+     "d": "face",
+     "expr": "mo_side_l_g",
+     "at": "#2"
+    },
+    {
+     "a": "bruno",
+     "d": "show",
+     "at": "~überall"
+    },
+    {
+     "a": "bruno2",
+     "d": "show",
+     "at": "~überall+0.2"
+    },
+    {
+     "a": "bruno3",
+     "d": "show",
+     "at": "~Lehrer"
+    }
+   ],
+   "camera": {
+    "pos": [
+     6,
+     -12,
+     3.2
+    ],
+    "look": [
+     -2,
+     0,
+     1.0
+    ],
+    "lens": 22,
+    "move": "drone",
+    "dof": false,
+    "amount": 0.5
+   },
+   "fx": [
+    {
+     "shake": 0.06,
+     "dur": 0.5,
+     "at": "~Lehrer"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Jedes Flüstern",
+    "war über *mich*.",
+    "Jeder Blick",
+    "ein *Verdacht*."
+   ],
+   "place": {
+    "st1": {
+     "spot": [
+      8.5,
+      -2
+     ],
+     "face": -120,
+     "base": "idle"
+    },
+    "st2": {
+     "spot": [
+      9.2,
+      -1.2
+     ],
+     "face": -120,
+     "base": "idle"
+    }
+   },
+   "do": [
+    {
+     "a": "st1",
      "d": "face",
      "expr": "smirk",
-     "at": 0.2
+     "at": 0
+    },
+    {
+     "a": "st2",
+     "d": "look",
+     "yaw": 30,
+     "at": 0
+    },
+    {
+     "a": "st2",
+     "d": "face",
+     "expr": "smirk",
+     "at": "#2"
+    },
+    {
+     "a": "elmo",
+     "d": "face",
+     "expr": "mo_scared_g",
+     "at": "#2"
+    }
+   ],
+   "camera": {
+    "on": [
+     "st1",
+     "st2"
+    ],
+    "shot": "medium",
+    "side": "front",
+    "move": "orbit-left",
+    "handheld": 1.2
+   }
+  },
+  {
+   "lines": [
+    "Taro fragte:",
+    "„Alles gut,",
+    "*Bruder*?“",
+    "Und ich konnte",
+    "nicht mal antworten."
+   ],
+   "place": {
+    "taro": {
+     "spot": "yard_corner",
+     "off": [
+      -0.9,
+      0.3
+     ],
+     "face": 120,
+     "base": "idle"
+    },
+    "bruno": {
+     "spot": [
+      -13,
+      -9
+     ],
+     "hidden": true
+    },
+    "bruno2": {
+     "spot": [
+      12.5,
+      4
+     ],
+     "hidden": true
+    },
+    "bruno3": {
+     "spot": [
+      2.5,
+      -11
+     ],
+     "hidden": true
+    }
+   },
+   "do": [
+    {
+     "a": "taro",
+     "d": "face",
+     "expr": "sad",
+     "at": 0
+    },
+    {
+     "a": "taro",
+     "d": "reach",
+     "at": 0.2,
+     "dur": 2.0,
+     "hold": true
+    },
+    {
+     "a": "elmo",
+     "d": "face",
+     "expr": "mo_blank_g",
+     "at": 0
+    }
+   ],
+   "camera": {
+    "on": [
+     "taro",
+     "elmo"
+    ],
+    "shot": "medium",
+    "side": "front-left",
+    "move": "push",
+    "fill": 1.2
+   }
+  },
+  {
+   "lines": [
+    "Ich saß",
+    "drei Stunden",
+    "auf dem Klo",
+    "und wartete,",
+    "dass es *aufhört*."
+   ],
+   "place": {
+    "elmo": {
+     "spot": "toilet",
+     "base": "sit"
+    }
+   },
+   "do": [
+    {
+     "a": "elmo",
+     "d": "face",
+     "expr": "mo_scared_g",
+     "at": 0
+    }
+   ],
+   "camera": {
+    "pos": [
+     240,
+     -1.9,
+     1.7
+    ],
+    "look": [
+     240,
+     0.45,
+     0.9
+    ],
+    "lens": 22,
+    "move": "push",
+    "dof": false,
+    "amount": 0.5,
+    "handheld": 0.7
+   }
+  },
+  {
+   "lines": [
+    "Und es hörte",
+    "*nicht* auf."
+   ],
+   "do": [
+    {
+     "a": "elmo",
+     "d": "face",
+     "expr": "mo_cry_g",
+     "at": 0
+    }
+   ],
+   "camera": {
+    "pos": [
+     240.15,
+     -1.0,
+     1.3
+    ],
+    "look": [
+     240,
+     0.45,
+     1.12
+    ],
+    "lens": 35,
+    "move": "push",
+    "dof": false
+   },
+   "fx": [
+    {
+     "punch": 0.1,
+     "at": "~nicht"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Abends",
+    "war es vorbei.",
+    "Aber das Gefühl",
+    "*blieb*."
+   ],
+   "look": "dusk",
+   "place": {
+    "elmo": {
+     "spot": "sofa",
+     "base": "sit"
+    }
+   },
+   "do": [
+    {
+     "a": "elmo",
+     "d": "face",
+     "expr": "mo_cry",
+     "at": 0
+    }
+   ],
+   "camera": {
+    "pos": [
+     269.3,
+     2.1,
+     1.9
+    ],
+    "look": [
+     271.4,
+     -0.6,
+     0.95
+    ],
+    "lens": 24,
+    "move": "push",
+    "amount": 0.6,
+    "dof": false
+   }
+  },
+  {
+   "lines": [
+    "Heute weiß ich:",
+    "„*Kafa leş*“",
+    "klingt lustig.",
+    "Ist es aber *nicht*."
+   ],
+   "do": [
+    {
+     "a": "elmo",
+     "d": "face",
+     "expr": "mo_determined",
+     "at": 0
+    }
+   ],
+   "camera": {
+    "pos": [
+     271.4,
+     0.9,
+     1.55
+    ],
+    "look": [
+     271.4,
+     -0.65,
+     1.42
+    ],
+    "lens": 32,
+    "move": "push",
+    "amount": 0.5,
+    "dof": false
+   }
+  },
+  {
+   "lines": [
+    "Es war",
+    "der schlimmste Tag",
+    "in meinem *Leben*."
+   ],
+   "look": "dusk",
+   "place": {
+    "elmo": {
+     "spot": "bench",
+     "off": [
+      0.75,
+      0
+     ],
+     "base": "sit"
+    },
+    "taro": {
+     "spot": "bench",
+     "off": [
+      -0.65,
+      0
+     ],
+     "base": "sit"
+    }
+   },
+   "do": [
+    {
+     "a": "elmo",
+     "d": "face",
+     "expr": "mo_determined",
+     "at": 0
+    },
+    {
+     "a": "taro",
+     "d": "face",
+     "expr": "sad",
+     "at": 0
+    }
+   ],
+   "camera": {
+    "on": [
+     "elmo",
+     "taro"
+    ],
+    "shot": "medium",
+    "side": "front",
+    "move": "push",
+    "fill": 1.0
+   }
+  },
+  {
+   "lines": [
+    "Also,",
+    "wenn dir jemand",
+    "was anbietet:",
+    "Sag einfach",
+    "*nein*."
+   ],
+   "do": [
+    {
+     "a": "elmo",
+     "d": "face",
+     "expr": "mo_determined",
+     "at": 0
+    }
+   ],
+   "camera": {
+    "on": "elmo",
+    "shot": "close",
+    "side": "front",
+    "move": "push",
+    "fill": 1.3
+   },
+   "fx": [
+    {
+     "punch": 0.1,
+     "at": "~nein"
     }
    ]
   }

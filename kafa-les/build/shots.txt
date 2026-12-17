@@ -1,0 +1,22 @@
+  1    0.00-  1.95  overcast close        taro           „Du bist / sooo / kafa leshhh.“
+  2    1.95-  5.62  overcast medium       pos            Das war / der Moment, / in dem ich wusste: / Das war / ein F
+  3    5.62-  9.16  overcast full         elmo           Vor der Schule / hatte ich / gekifft. / „Nur ein bisschen“, 
+  4    9.16- 11.55  overcast medium       pos            Im Klassenzimmer / war es / leise. / Zu leise.
+  5   11.55- 14.02  overcast medium       pos            Ich hatte das Gefühl, / alle / starren mich an.
+  6   14.02- 18.03  overcast medium       pos            Weiß der Lehrer es? / Riecht man das? / Sieht man es / an me
+  7   18.03- 21.75  overcast medium       pos            Mein Herz / schlug so laut, / ich dachte, / die ganze Klasse
+  8   21.75- 25.30  overcast medium       pos            Dann rief der Lehrer / meinen Namen: / „Elmo, / was ist / si
+  9   25.30- 28.31  overcast medium       pos            Ich wusste es. / Eigentlich. / Aber mein Kopf / war leer.
+ 10   28.31- 30.73  overcast medium       pos            Zehn Sekunden / fühlten sich an / wie zehn Minuten.
+ 11   30.73- 31.68  overcast medium       pos            Ich sagte: / „Dienstag.“
+ 12   31.68- 35.17  overcast medium       pos            Alle lachten. / Und ich dachte, / sie lachen, / weil sie es 
+ 13   35.17- 37.34  overcast full         elmo           In der Pause / wollte ich nur / weg.
+ 14   37.34- 40.33  overcast medium       pos            Die Jungs / wollten chillen. / Aber ich / sah überall / Lehr
+ 15   40.33- 43.22  overcast medium       st1+st2        Jedes Flüstern / war über mich. / Jeder Blick / ein Verdacht
+ 16   43.22- 46.64  overcast medium       taro+elmo      Taro fragte: / „Alles gut, / Bruder?“ / Und ich konnte / nic
+ 17   46.64- 50.31  overcast medium       pos            Ich saß / drei Stunden / auf dem Klo / und wartete, / dass e
+ 18   50.31- 51.88  overcast medium       pos            Und es hörte / nicht auf.
+ 19   51.88- 54.52  dusk     medium       pos            Abends / war es vorbei. / Aber das Gefühl / blieb.
+ 20   54.52- 57.91  overcast medium       pos            Heute weiß ich: / „Kafa leş“ / klingt lustig. / Ist es aber 
+ 21   57.91- 60.33  dusk     medium       elmo+taro      Es war / der schlimmste Tag / in meinem Leben.
+ 22   60.33- 64.85  overcast close        elmo           Also, / wenn dir jemand / was anbietet: / Sag einfach / nein
