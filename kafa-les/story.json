@@ -9,8 +9,8 @@
  "engine": "EEVEE",
  "caption_mode": "word",
  "caption_style": {
-  "size": 0.105,
-  "y": 0.6,
+  "size": 0.068,
+  "y": 0.22,
   "highlight": "#ffd21f",
   "outline": 0.22
  },
