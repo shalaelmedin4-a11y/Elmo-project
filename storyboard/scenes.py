@@ -7,9 +7,10 @@ FATHER = ("his father, a man in his mid 40s with short dark grey hair, stubble, 
           "blue-grey sweatshirt")
 NEIGHBOR = ("an elderly neighbor with white hair, white beard, round glasses, "
             "worn olive-green jacket")
-HOUSE = ("an abandoned two-storey wooden house with boarded ground-floor windows, "
-         "one intact upstairs window, overgrown garden, front door locked with a "
-         "heavy rusty chain and padlock")
+HOUSE = ("an abandoned two-storey wooden house, all ground-floor windows completely "
+         "covered with nailed-on wooden planks so no glass is visible there, only "
+         "one single intact glass window upstairs in the middle above the door, "
+         "overgrown garden, front door locked with a heavy rusty chain and padlock")
 STYLE = ("Cinematic semi-realistic 3D animated film still, detailed textures, "
          "volumetric light, shallow depth of field, moody color grading, "
          "vertical 9:16, no text.")
@@ -28,7 +29,7 @@ SCENES = {
     "szene_08_18": ([8, 18], [FAMILY_REF, "szene_07"], f"Close-up of a bedside digital clock showing 23:47 in red, the red glow on the face of {BOY}."),
     "szene_10_21_29": ([10, 21, 29], [HOUSE_REF], f"A black silhouette of a boy stands behind the lit upstairs window of {HOUSE}, staring straight at the viewer, faint pale eyes."),
     "szene_11": ([11], [FAMILY_REF, HOUSE_REF], f"In the bedroom, {FATHER} leans toward the window next to {BOY}; across the street the lit window is empty."),
-    "szene_12": ([12], [FAMILY_REF, HOUSE_REF], f"Overcast morning, {BOY} talks to {NEIGHBOR} at a wooden garden fence, {HOUSE} in the background."),
+    "szene_12": ([12], [FAMILY_REF, HOUSE_REF], f"Overcast morning in bright grey daylight, plain white cloudy sky without any moon, {BOY} talks to {NEIGHBOR} at a wooden garden fence, {HOUSE} in the background."),
     "szene_13_14_16": ([13, 14, 16], [NEIGHBOR_REF], f"Extreme close-up of {NEIGHBOR}, face suddenly tense and frightened, eyes wet, grey morning light."),
     "szene_15_17": ([15, 17], [HOUSE_REF], "Sepia flashback: a teenage boy walking home at dusk toward the same house when it was cared for, warm light in the upstairs window."),
     "szene_19": ([19], [HOUSE_REF], f"Night, {HOUSE}, upstairs light on, a dark boy-shaped figure standing motionless in the overgrown garden right in front of the chained door."),
