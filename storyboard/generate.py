@@ -42,7 +42,7 @@ def api(url, body=None):
             return json.load(res)
     except urllib.error.HTTPError as err:
         detail = err.read().decode(errors="replace")[:500]
-        if err.code == 401:
+        if err.code == 401 or "authentication_error" in detail:
             sys.exit(f"ElevenLabs rejected the API key: {detail}")
         raise RuntimeError(f"HTTP {err.code}: {detail}") from err
 
