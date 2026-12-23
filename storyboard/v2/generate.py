@@ -41,7 +41,8 @@ def job(name):
         refs, text = SHOTS[name]
         return f"{text} {STYLE}{REF_NOTE if refs else ''}", refs, (720, 1280)
     if name in PLACES:
-        return f"{PLACES[name]} {STYLE}", [], (720, 1280)
+        refs = ["ref_house"] if name == "ref_bedroom" else []
+        return f"{PLACES[name]} {STYLE}", refs, (720, 1280)
     return sheets()[name], [], (1216, 832)
 
 

@@ -10,7 +10,8 @@ NEIGHBOR = ("the neighbor, a man of 75 with thick white hair combed back, full w
             "glasses, olive-green field jacket over a pale blue shirt, dark trousers")
 LOST_BOY = "a 16-year-old boy with short brown hair, white t-shirt, dark shorts and a brown backpack"
 HOUSE = ("a narrow two-storey grey wooden house with a dark gabled roof, exactly ONE upstairs window in the "
-         "middle, boarded ground-floor windows, a weathered front door locked with a heavy rusty chain and "
+         "middle, both ground-floor windows completely covered with nailed-on crossed wooden planks so no glass is "
+         "visible there, a weathered front door locked with a heavy rusty chain and "
          "padlock, overgrown garden, a gravel path, two bare trees")
 OLD_HOUSE = ("the same narrow two-storey wooden house many years earlier, well cared for: no boards, no chain, "
              "clean windows with curtains, tidy garden, gravel path; everything in warm faded sepia colors")
@@ -20,11 +21,11 @@ FIGURE = ("a slim teenage boy with short messy hair and a hoodie, his face compl
 
 PLACES = {
     "ref_house": f"Night, cold moonlight, thin fog, seen from across the street: {HOUSE}. The upstairs window is completely dark. Nobody is there.",
-    "ref_bedroom": "A small old bedroom at night in dim blue moonlight, nobody is there: bed on the left, wooden nightstand with a black digital alarm clock, a simple wooden chair, one large window. Through the window the narrow grey wooden house across the street is visible, its single upstairs window dark.",
+    "ref_bedroom": "A small old bedroom at night in dim blue moonlight, nobody is there: bed on the left, wooden nightstand with a black digital alarm clock, a simple wooden chair, one large window. Through the window the narrow grey wooden house from the reference image is visible across the street, small and at some distance, with its single dark upstairs window.",
 }
 
 # Only the front view of a sheet is used as reference, otherwise a person shows up three times.
-SHEET_CROPS = {}
+SHEET_CROPS = {n: (100, 15, 400, 815) for n in ("ref_jonas", "ref_father", "ref_mother", "ref_neighbor")}
 
 J, F, M, N = "ref_jonas", "ref_father", "ref_mother", "ref_neighbor"
 H, R = "ref_house", "ref_bedroom"
