@@ -8,8 +8,8 @@
 Prompts come from video_prompts.txt. Finished clips and latents are kept, so an interrupted
 run can simply be restarted. Needs ffmpeg and about 14 GB RAM.
 
-Some scenes need a trick: the light that switches on (5, 9) is a cut from a dark
-clip, the opening doors (27) are closing doors played backwards, the clock digits
+Some scenes need a trick: the light that switches on (5, 9) is blended from the dark
+and the lit still without the model, the opening doors (27) are closing doors played backwards, the clock digits
 (8, 18) are kept from the still, and the clock close-up (7) is a plain camera move.
 """
 import argparse
@@ -32,8 +32,10 @@ FPS = 24
 BOILERPLATE = " Animate this image."
 STYLE = (" Smooth slow natural motion. Characters, faces, clothing and the 3D animated "
          "film style stay exactly the same.")
-START_IMAGE = {"szene_05_09_dunkel": "szene_03"}
-DARK_FRAMES = 30
+# Mentioning characters makes the model invent some where nobody is in the picture.
+EMPTY_STYLE = (" Smooth slow natural motion. The place is deserted and empty. The 3D animated "
+               "film style stays exactly the same.")
+EMPTY = {"szene_03", "szene_27"}
 # Clock display in szene_08_18.png, as fractions of width and height.
 CLOCK = [(0.215, 0.652), (0.645, 0.638), (0.650, 0.752), (0.222, 0.783)]
 
@@ -48,7 +50,8 @@ class TurboScheduler(FlowMatchEulerDiscreteScheduler):
 
 def read_prompts():
     text = (HERE / "video_prompts.txt").read_text(encoding="utf-8")
-    return {name: " ".join(body.split()).split(BOILERPLATE)[0] + STYLE for name, body in
+    return {name: " ".join(body.split()).split(BOILERPLATE)[0]
+            + (EMPTY_STYLE if name in EMPTY else STYLE) for name, body in
             re.findall(r"^(szene_\w+)\.png:\s*\n(.*?)(?=^szene_|\Z)", text, re.S | re.M)}
 
 
@@ -81,7 +84,7 @@ def encode_prompts(args, prompts, cache):
 
 
 def load_image(name, args):
-    path = HERE / "images" / f"{START_IMAGE.get(name, name)}.png"
+    path = HERE / "images" / f"{name}.png"
     image = Image.open(path).convert("RGB")
     # Fill the frame without distortion, crop the few extra pixels.
     scale = max(args.width / image.width, args.height / image.height)
@@ -167,14 +170,49 @@ def push_in(name, args, target=(0.60, 0.68), zoom=1.35):
     return np.stack(frames)
 
 
+def light_on(args, seconds=4.5, start=1.3, zoom=1.10):
+    """Scenes 5 and 9: the upstairs light flickers on while fog drifts by, made from two stills."""
+    dark, lit = (np.asarray(Image.open(HERE / "images" / f"{n}.png").convert("RGB"), dtype=np.float32)
+                 for n in ("szene_03", "szene_05_09"))
+    height, width = dark.shape[:2]
+    rng = np.random.default_rng(args.seed)
+
+    def noise(cells_x, cells_y):
+        """Soft clouds, twice as wide as the picture and seamless when scrolled."""
+        cells = rng.random((cells_y, cells_x), dtype=np.float32)
+        cells = np.concatenate([cells] * 3, axis=1)
+        big = Image.fromarray(cells).resize((width * 6, height), Image.BICUBIC)
+        return np.asarray(big)[:, width * 2:width * 4]
+
+    layers = [(noise(6, 7), 60), (noise(13, 15), 110)]
+    y = np.linspace(0, 1, height, dtype=np.float32)[:, None]
+    density = 0.10 + 0.34 * np.exp(-((y - 0.74) / 0.16) ** 2)
+    # (seconds after start, brightness): two short flashes, then the light stays on.
+    keys = [(0, 0), (.04, .8), (.12, .15), (.25, .1), (.29, 1), (.42, .3), (.55, .25), (.62, .9),
+            (.9, .8), (1.3, 1), (1.8, .9), (2.4, 1), (3.2, .95)]
+    frames = []
+    for i in range(round(seconds * FPS)):
+        now = i / FPS
+        light = np.interp(now - start, *zip(*keys))
+        frame = dark + (lit - dark) * light
+        fog = sum(np.roll(layer, -round(speed * now), axis=1)[:, :width] for layer, speed in layers) / 2
+        fog = (((fog - 0.35) / 0.4).clip(0, 1) * density)[..., None]
+        frame = frame * (1 - fog) + np.array([104, 122, 138], dtype=np.float32) * fog
+        w = min(width, height * args.width / args.height) / (1 + (zoom - 1) * now / seconds)
+        h = w * args.height / args.width
+        cx, cy = width / 2, height * 0.45
+        left, top = cx - w / 2, min(max(cy - h / 2, 0), height - h)
+        image = Image.fromarray(frame.clip(0, 255).astype(np.uint8))
+        frames.append(np.asarray(image.resize((args.width, args.height), Image.LANCZOS,
+                                              box=(left, top, left + w, top + h))))
+    return np.stack(frames)
+
+
 def finish(name, frames, args):
     if name == "szene_27":
         return frames[::-1]
     if name == "szene_08_18":
         return keep_clock(frames, name, args)
-    if name == "szene_05_09":
-        dark = args.work / f"szene_05_09_dunkel_{args.seed}.npy"
-        return np.concatenate([np.load(dark)[:DARK_FRAMES], frames])
     return frames
 
 
@@ -201,7 +239,6 @@ def main():
     args.out.mkdir(exist_ok=True)
     args.work.mkdir(exist_ok=True)
     todo = [n for n in names if args.force or not (args.out / f"{n}.mp4").exists()]
-    todo = [n for n in todo if n not in START_IMAGE]
     if not todo:
         print("Nothing to do.")
         return
@@ -230,7 +267,8 @@ def main():
             write_video(push_in(name, args), args.out / f"{name}.mp4")
             continue
         if name == "szene_05_09":
-            np.save(args.work / f"szene_05_09_dunkel_{args.seed}.npy", make("szene_05_09_dunkel"))
+            write_video(light_on(args), args.out / f"{name}.mp4")
+            continue
         write_video(finish(name, make(name), args), args.out / f"{name}.mp4")
         print(f"{name}: done", flush=True)
 
