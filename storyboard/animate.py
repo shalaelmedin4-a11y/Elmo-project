@@ -176,6 +176,22 @@ def light_off(frames, start=2.1, box=(0.62, 0.22, 0.90, 0.42)):
     return out.clip(0, 255).round().astype(np.uint8)
 
 
+def hide_hand(frames, first=36, last=59, box=(0.90, 0.50, 1.0, 0.665)):
+    """Scene 2: cover a stray hand at the edge with a blend of the clean frames around it."""
+    height, width = frames.shape[1:3]
+    left, top, right, bottom = (round(v * s) for v, s in zip(box, (width, height) * 2))
+    mask = Image.new("L", (width, height))
+    ImageDraw.Draw(mask).rectangle((left + 6, top + 6, width, bottom - 6), fill=255)
+    mask = np.asarray(mask.filter(ImageFilter.GaussianBlur(3)), dtype=np.float32)[..., None] / 255
+    before, after = frames[first].astype(np.float32), frames[last].astype(np.float32)
+    out = frames.copy()
+    for i in range(first + 1, last):
+        t = (i - first) / (last - first)
+        clean = before * (1 - t) + after * t
+        out[i] = (frames[i] * (1 - mask) + clean * mask).round().astype(np.uint8)
+    return out
+
+
 def push_in(name, args, target=(0.60, 0.68), zoom=1.35):
     """Slow camera move toward a point of the still, with a slight pulse of the light."""
     image = Image.open(HERE / "images" / f"{name}.png").convert("RGB")
@@ -273,6 +289,10 @@ def light_on(args, seconds=4.5, start=1.3, zoom=1.10):
 def finish(name, frames, args):
     if name == "szene_27":
         return frames[::-1]
+    if name == "szene_28":
+        return frames[:72]  # pink specks appear on the hoodie after that
+    if name == "szene_02":
+        return hide_hand(frames)
     if name == "szene_11":
         return light_off(frames)
     if name == "szene_08_18":
