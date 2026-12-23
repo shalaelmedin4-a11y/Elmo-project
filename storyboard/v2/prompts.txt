@@ -1,0 +1,326 @@
+ZUERST: Charakterbilder erzeugen und bei JEDER Szene als Referenzbild mit hochladen.
+
+Character reference sheet, front view, side view and back view, full body, plain grey background, 2D hand-drawn animation style. JONAS (main character): 16-year-old boy, slim, short messy dark brown hair, brown eyes, pale skin, dark red hoodie with ONE white horizontal chest stripe, dark blue jeans, white sneakers.
+
+Character reference sheet, front view, side view and back view, full body, plain grey background, 2D hand-drawn animation style. FATHER: man, 45, tall, short dark grey-brown hair swept back, short grey stubble beard, blue-grey crewneck sweatshirt, dark grey trousers.
+
+Character reference sheet, front view, side view and back view, full body, plain grey background, 2D hand-drawn animation style. MOTHER: woman, 42, shoulder-length chestnut brown hair, gentle round face, purple knitted cardigan, black jeans.
+
+Character reference sheet, front view, side view and back view, full body, plain grey background, 2D hand-drawn animation style. NEIGHBOR: man, 75, thick white hair combed back, full white beard, thin round metal glasses, olive-green field jacket over a pale blue shirt, dark trousers.
+
+
+===== SZENE 1: Umzug ins Dorf =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+JONAS (main character): 16-year-old boy, slim, short messy dark brown hair, brown eyes, pale skin, dark red hoodie with ONE white horizontal chest stripe, dark blue jeans, white sneakers.
+FATHER: man, 45, tall, short dark grey-brown hair swept back, short grey stubble beard, blue-grey crewneck sweatshirt, dark grey trousers.
+MOTHER: woman, 42, shoulder-length chestnut brown hair, gentle round face, purple knitted cardigan, black jeans.
+
+ACTION: Wide shot, golden evening, small northern German village with red brick houses and flat fields. 0-3s: a grey family car with luggage strapped on the roof drives in along the dirt road and brakes to a stop, a little dust rises. 3-5s: the rear window slides down and Jonas looks out. 5-8s: the driver door opens, Father steps out and stretches, Mother gets out on the other side.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 2: Eltern begeistert, komisches Gefühl =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+JONAS (main character): 16-year-old boy, slim, short messy dark brown hair, brown eyes, pale skin, dark red hoodie with ONE white horizontal chest stripe, dark blue jeans, white sneakers.
+FATHER: man, 45, tall, short dark grey-brown hair swept back, short grey stubble beard, blue-grey crewneck sweatshirt, dark grey trousers.
+MOTHER: woman, 42, shoulder-length chestnut brown hair, gentle round face, purple knitted cardigan, black jeans.
+
+ACTION: Medium shot in front of an old brick house with moving boxes. 0-3s: Father picks up a box, smiles and nods toward the house. 3-5s: Mother puts her hand on his arm and laughs. 5-8s: Jonas stays still, slowly turns his head to look across the street, his smile missing, his eyebrows tense. Father speaks German and says: "Na, was sagst du? Gemütlich, oder?" The mouth opens and closes in sync with each syllable, with natural facial expression; everyone else keeps the mouth closed.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 3: Das verlassene Haus =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+ABANDONED HOUSE: narrow two-storey grey wooden house with a dark gabled roof, exactly ONE upstairs window in the middle, boarded ground-floor windows, a weathered front door locked with a heavy rusty chain and padlock, overgrown garden, a gravel path, two bare trees.
+
+ACTION: Night, cold moonlight, thin fog, seen from across the street. 0-8s: the camera moves very slowly and smoothly toward the house, fog drifts past the path, the chain on the door swings once and clinks.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 4: Jeden Abend 23:47 das Licht =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+ABANDONED HOUSE: narrow two-storey grey wooden house with a dark gabled roof, exactly ONE upstairs window in the middle, boarded ground-floor windows, a weathered front door locked with a heavy rusty chain and padlock, overgrown garden, a gravel path, two bare trees.
+
+ACTION: Night, static wide shot of the house, the upstairs window completely dark. 0-4s: everything is quiet, a few dry leaves blow over the path. 4s: the upstairs window switches on in one instant, warm orange light falls onto the roof below. 4-8s: the light stays on, nobody is visible.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 5: Erst an Defekt gedacht =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+JONAS (main character): 16-year-old boy, slim, short messy dark brown hair, brown eyes, pale skin, dark red hoodie with ONE white horizontal chest stripe, dark blue jeans, white sneakers.
+JONAS' BEDROOM: small old room at night, bed on the left, wooden nightstand with a black digital alarm clock, one large window facing the abandoned house, dim blue moonlight.
+
+ACTION: Bedroom. 0-3s: Jonas stands at the window in the dark and watches the lit window across the street. 3-6s: he shrugs slightly, rubs the back of his neck. 6-8s: he leans closer, curious, both hands on the windowsill.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 6: Am Fenster gesessen =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+JONAS (main character): 16-year-old boy, slim, short messy dark brown hair, brown eyes, pale skin, dark red hoodie with ONE white horizontal chest stripe, dark blue jeans, white sneakers.
+JONAS' BEDROOM: small old room at night, bed on the left, wooden nightstand with a black digital alarm clock, one large window facing the abandoned house, dim blue moonlight.
+
+ACTION: Bedroom. 0-4s: Jonas walks from the bed to the window, pulls a wooden chair over and sits down. 4-8s: he folds his arms on the windowsill, rests his chin on them and watches the dark house.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 7: 23:46, ich wartete =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+JONAS (main character): 16-year-old boy, slim, short messy dark brown hair, brown eyes, pale skin, dark red hoodie with ONE white horizontal chest stripe, dark blue jeans, white sneakers.
+JONAS' BEDROOM: small old room at night, bed on the left, wooden nightstand with a black digital alarm clock, one large window facing the abandoned house, dim blue moonlight.
+
+ACTION: Close shot of the digital clock on the nightstand showing 23:46 in red, Jonas softly out of focus behind it. 0-8s: Jonas swallows, his fingers tap nervously on his knee, he glances from the clock to the window.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 8: 23:47 =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+JONAS (main character): 16-year-old boy, slim, short messy dark brown hair, brown eyes, pale skin, dark red hoodie with ONE white horizontal chest stripe, dark blue jeans, white sneakers.
+JONAS' BEDROOM: small old room at night, bed on the left, wooden nightstand with a black digital alarm clock, one large window facing the abandoned house, dim blue moonlight.
+
+ACTION: Close shot of the digital clock showing 23:47 in red, the red glow lights Jonas' face. 0-3s: Jonas looks at the clock, his eyes widen. 3-8s: he slowly turns his whole head toward the window and holds his breath.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 9: Das Licht ging an =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+ABANDONED HOUSE: narrow two-storey grey wooden house with a dark gabled roof, exactly ONE upstairs window in the middle, boarded ground-floor windows, a weathered front door locked with a heavy rusty chain and padlock, overgrown garden, a gravel path, two bare trees.
+
+ACTION: Night, medium shot of the house, upstairs window dark. 0-2s: silence. 2s: the light switches on suddenly. 2-8s: the old curtain inside moves as if someone just walked past it.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 10: Jemand steht am Fenster =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+THE FIGURE: exactly the same height, hair shape and hoodie as Jonas, but the face stays in deep shadow with two very faint pale eyes; it moves unnaturally slowly and never blinks.
+ABANDONED HOUSE: narrow two-storey grey wooden house with a dark gabled roof, exactly ONE upstairs window in the middle, boarded ground-floor windows, a weathered front door locked with a heavy rusty chain and padlock, overgrown garden, a gravel path, two bare trees.
+
+ACTION: Close shot of the lit upstairs window from outside. 0-2s: empty orange room. 2-5s: The Figure slides into view from the right, walking slowly, and stops in the middle. 5-8s: it turns its head and looks straight at the viewer, pale eyes faintly glowing, completely motionless.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 11: Vater gerufen, Gestalt weg =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+JONAS (main character): 16-year-old boy, slim, short messy dark brown hair, brown eyes, pale skin, dark red hoodie with ONE white horizontal chest stripe, dark blue jeans, white sneakers.
+FATHER: man, 45, tall, short dark grey-brown hair swept back, short grey stubble beard, blue-grey crewneck sweatshirt, dark grey trousers.
+JONAS' BEDROOM: small old room at night, bed on the left, wooden nightstand with a black digital alarm clock, one large window facing the abandoned house, dim blue moonlight.
+
+ACTION: Bedroom, the lit window across the street is empty. 0-2s: Jonas jumps up from the chair and shouts toward the door. 2-4s: the bedroom door opens, Father walks in sleepily, rubbing his eyes. 4-8s: he steps to the window, looks out, then turns to Jonas with a tired, doubtful look. Jonas speaks German and says: "Papa! Komm schnell, da steht jemand!" The mouth opens and closes in sync with each syllable, with natural facial expression; everyone else keeps the mouth closed.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 12: Nachbarn fragen =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+JONAS (main character): 16-year-old boy, slim, short messy dark brown hair, brown eyes, pale skin, dark red hoodie with ONE white horizontal chest stripe, dark blue jeans, white sneakers.
+NEIGHBOR: man, 75, thick white hair combed back, full white beard, thin round metal glasses, olive-green field jacket over a pale blue shirt, dark trousers.
+ABANDONED HOUSE: narrow two-storey grey wooden house with a dark gabled roof, exactly ONE upstairs window in the middle, boarded ground-floor windows, a weathered front door locked with a heavy rusty chain and padlock, overgrown garden, a gravel path, two bare trees.
+
+ACTION: Grey overcast morning. 0-3s: Jonas walks along a wooden garden fence toward the Neighbor, who is raking leaves. 3-5s: the Neighbor stops raking and looks up with a friendly nod. 5-8s: Jonas points across the street at the house. Jonas speaks German and says: "Entschuldigung, wer hat eigentlich in dem Haus gewohnt?" The mouth opens and closes in sync with each syllable, with natural facial expression; everyone else keeps the mouth closed.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 13: Sein Gesicht veränderte sich =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+NEIGHBOR: man, 75, thick white hair combed back, full white beard, thin round metal glasses, olive-green field jacket over a pale blue shirt, dark trousers.
+
+ACTION: Close-up of the Neighbor, grey morning light. 0-2s: relaxed friendly smile. 2-5s: the smile disappears, eyebrows pull together, eyes widen. 5-8s: he swallows and looks down and away. No speaking.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 14: Junge spurlos verschwunden =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+NEIGHBOR: man, 75, thick white hair combed back, full white beard, thin round metal glasses, olive-green field jacket over a pale blue shirt, dark trousers.
+
+ACTION: Close-up of the Neighbor leaning on his rake. 0-8s: he looks toward the house while talking, voice low, then shakes his head sadly. Neighbor speaks German and says: "Dort hat früher ein Junge gewohnt. Ungefähr in deinem Alter. Eines Abends ist er spurlos verschwunden." The mouth opens and closes in sync with each syllable, with natural facial expression; everyone else keeps the mouth closed.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 15: Eltern: weggelaufen =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+LOST BOY: 16-year-old boy seen years ago, short brown hair, white t-shirt, dark shorts, brown backpack.
+ABANDONED HOUSE: narrow two-storey grey wooden house with a dark gabled roof, exactly ONE upstairs window in the middle, boarded ground-floor windows, a weathered front door locked with a heavy rusty chain and padlock, overgrown garden, a gravel path, two bare trees.
+
+ACTION: Flashback in warm faded sepia, the same house years earlier, not yet abandoned: no boards, no chain, curtains in the windows. 0-4s: the Lost Boy walks away from the house down the path at dusk, looks back once. 4-8s: he keeps walking and slowly fades into the evening mist until the path is empty.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 16: Nachbar schweigt =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+JONAS (main character): 16-year-old boy, slim, short messy dark brown hair, brown eyes, pale skin, dark red hoodie with ONE white horizontal chest stripe, dark blue jeans, white sneakers.
+NEIGHBOR: man, 75, thick white hair combed back, full white beard, thin round metal glasses, olive-green field jacket over a pale blue shirt, dark trousers.
+
+ACTION: Two-shot at the fence, grey morning. 0-3s: Jonas asks. 3-8s: the Neighbor says nothing, looks at the house, his hands tighten on the rake handle, wind moves his hair. Jonas speaks German and says: "Und warum geht dort jeden Abend das Licht an?" The mouth opens and closes in sync with each syllable, with natural facial expression; everyone else keeps the mouth closed.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 17: Licht ging an, wenn er heimkam =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+LOST BOY: 16-year-old boy seen years ago, short brown hair, white t-shirt, dark shorts, brown backpack.
+ABANDONED HOUSE: narrow two-storey grey wooden house with a dark gabled roof, exactly ONE upstairs window in the middle, boarded ground-floor windows, a weathered front door locked with a heavy rusty chain and padlock, overgrown garden, a gravel path, two bare trees.
+
+ACTION: Flashback in warm sepia, the house years earlier. 0-4s: the Lost Boy walks up the path toward the front door. 4s: the upstairs window lights up. 4-8s: he reaches the door, opens it, steps inside and closes it behind him. The Neighbor's voice is off-screen, no visible mouth.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 18: Konnte nicht schlafen, wartete =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+JONAS (main character): 16-year-old boy, slim, short messy dark brown hair, brown eyes, pale skin, dark red hoodie with ONE white horizontal chest stripe, dark blue jeans, white sneakers.
+JONAS' BEDROOM: small old room at night, bed on the left, wooden nightstand with a black digital alarm clock, one large window facing the abandoned house, dim blue moonlight.
+
+ACTION: Bedroom at night. 0-4s: Jonas lies awake in bed, turns from one side to the other and pulls the blanket up. 4-6s: he looks at the clock showing 23:47. 6-8s: he pushes the blanket away and sits up.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 19: Gestalt mitten im Garten =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+THE FIGURE: exactly the same height, hair shape and hoodie as Jonas, but the face stays in deep shadow with two very faint pale eyes; it moves unnaturally slowly and never blinks.
+ABANDONED HOUSE: narrow two-storey grey wooden house with a dark gabled roof, exactly ONE upstairs window in the middle, boarded ground-floor windows, a weathered front door locked with a heavy rusty chain and padlock, overgrown garden, a gravel path, two bare trees.
+
+ACTION: Night, wide static shot of the house. 0-2s: upstairs window dark. 2s: the light switches on. 3-8s: The Figure is now standing in the garden directly in front of the chained door, back to the house, facing the viewer. It slowly raises its head.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 20: Nachricht von Unbekannt =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+JONAS (main character): 16-year-old boy, slim, short messy dark brown hair, brown eyes, pale skin, dark red hoodie with ONE white horizontal chest stripe, dark blue jeans, white sneakers.
+JONAS' BEDROOM: small old room at night, bed on the left, wooden nightstand with a black digital alarm clock, one large window facing the abandoned house, dim blue moonlight.
+
+ACTION: Close shot of Jonas' hands holding a smartphone in the dark, screen facing the viewer, screen plain and blank light blue without any letters. 0-2s: the phone vibrates and lights up. 2-5s: his right thumb taps the screen once. 5-8s: his hands begin to tremble.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 21: Gestalt wieder am Fenster =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+THE FIGURE: exactly the same height, hair shape and hoodie as Jonas, but the face stays in deep shadow with two very faint pale eyes; it moves unnaturally slowly and never blinks.
+JONAS (main character): 16-year-old boy, slim, short messy dark brown hair, brown eyes, pale skin, dark red hoodie with ONE white horizontal chest stripe, dark blue jeans, white sneakers.
+ABANDONED HOUSE: narrow two-storey grey wooden house with a dark gabled roof, exactly ONE upstairs window in the middle, boarded ground-floor windows, a weathered front door locked with a heavy rusty chain and padlock, overgrown garden, a gravel path, two bare trees.
+
+ACTION: Over-the-shoulder shot from behind Jonas at his window. 0-3s: Jonas looks up from his phone. 3-8s: across the street The Figure stands right against the lit upstairs window and slowly places one flat hand on the glass.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 22: Dieselbe Kleidung =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+THE FIGURE: exactly the same height, hair shape and hoodie as Jonas, but the face stays in deep shadow with two very faint pale eyes; it moves unnaturally slowly and never blinks.
+
+ACTION: Close shot of the lit window from outside. The person behind the glass is now clearly lit and looks exactly like Jonas: same face, same dark red hoodie with one white stripe. 0-4s: it stands expressionless. 4-8s: it slowly tilts its head to one side and smiles very slightly, without blinking.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 23: Stimme hinter mir =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+JONAS (main character): 16-year-old boy, slim, short messy dark brown hair, brown eyes, pale skin, dark red hoodie with ONE white horizontal chest stripe, dark blue jeans, white sneakers.
+FATHER: man, 45, tall, short dark grey-brown hair swept back, short grey stubble beard, blue-grey crewneck sweatshirt, dark grey trousers.
+JONAS' BEDROOM: small old room at night, bed on the left, wooden nightstand with a black digital alarm clock, one large window facing the abandoned house, dim blue moonlight.
+
+ACTION: Bedroom. Jonas sits in the foreground seen from the front, the doorway behind him. 0-3s: the door behind him opens slowly, Father appears as a dark shape. 3-6s: Jonas freezes. 6-8s: he turns around very slowly on his chair. Father speaks German and says: "Warum sitzt du eigentlich noch am Fenster?" The mouth opens and closes in sync with each syllable, with natural facial expression; everyone else keeps the mouth closed.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 24: Es war mein Vater =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+FATHER: man, 45, tall, short dark grey-brown hair swept back, short grey stubble beard, blue-grey crewneck sweatshirt, dark grey trousers.
+JONAS' BEDROOM: small old room at night, bed on the left, wooden nightstand with a black digital alarm clock, one large window facing the abandoned house, dim blue moonlight.
+
+ACTION: Bedroom doorway, weak hallway light behind. 0-4s: Father walks two slow steps out of the shadow into the room. 4-8s: he stops and looks at Jonas, smiling a little too wide, not blinking. No speaking.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 25: Mit wem schreibst du? =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+JONAS (main character): 16-year-old boy, slim, short messy dark brown hair, brown eyes, pale skin, dark red hoodie with ONE white horizontal chest stripe, dark blue jeans, white sneakers.
+FATHER: man, 45, tall, short dark grey-brown hair swept back, short grey stubble beard, blue-grey crewneck sweatshirt, dark grey trousers.
+JONAS' BEDROOM: small old room at night, bed on the left, wooden nightstand with a black digital alarm clock, one large window facing the abandoned house, dim blue moonlight.
+
+ACTION: Medium two-shot. 0-3s: Father comes one step closer and points at the phone. 3-8s: Jonas hesitates, then holds up the phone to show him, screen plain blank light. Father speaks German and says: "Mit wem schreibst du?" The mouth opens and closes in sync with each syllable, with natural facial expression; everyone else keeps the mouth closed.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 26: Neue Nachricht: Tür geöffnet =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+JONAS (main character): 16-year-old boy, slim, short messy dark brown hair, brown eyes, pale skin, dark red hoodie with ONE white horizontal chest stripe, dark blue jeans, white sneakers.
+JONAS' BEDROOM: small old room at night, bed on the left, wooden nightstand with a black digital alarm clock, one large window facing the abandoned house, dim blue moonlight.
+
+ACTION: Close shot of the phone in Jonas' trembling hand, screen blank light blue without letters. 0-3s: the screen flickers to dark and lights up again. 3-5s: it vibrates. 5-8s: his grip tightens and the phone nearly slips.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 27: Haustür steht offen =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+JONAS (main character): 16-year-old boy, slim, short messy dark brown hair, brown eyes, pale skin, dark red hoodie with ONE white horizontal chest stripe, dark blue jeans, white sneakers.
+
+ACTION: Dark downstairs hallway of Jonas' house, wooden floor, front door at the far end. 0-3s: Jonas comes down the last stairs step by step, holding the railing. 3-6s: the front door creaks and swings wide open by itself, moonlight and fog roll in. 6-8s: Jonas stops and stares.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 28: Papa? Ich bin zu Hause =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+THE FIGURE: exactly the same height, hair shape and hoodie as Jonas, but the face stays in deep shadow with two very faint pale eyes; it moves unnaturally slowly and never blinks.
+
+ACTION: Same hallway, camera looks toward the open front door. 0-3s: The Figure steps over the threshold from outside, backlit by blue moonlight. 3-6s: it walks two slow steps down the hallway, the floor creaks. 6-8s: it stops, lifts its face into the light, it looks exactly like Jonas. The Figure speaks German and says: "Papa? Ich bin zu Hause." The mouth opens and closes in sync with each syllable, with natural facial expression; everyone else keeps the mouth closed.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
+
+
+===== SZENE 29: Ende =====
+STYLE: High-quality hand-drawn 2D animation, like a modern animated feature film. Clean consistent line art, flat cel shading with soft shadows, detailed painted backgrounds, cinematic lighting. No 3D, no CGI, no photorealism. Vertical 9:16, 8 seconds.
+
+ABANDONED HOUSE: narrow two-storey grey wooden house with a dark gabled roof, exactly ONE upstairs window in the middle, boarded ground-floor windows, a weathered front door locked with a heavy rusty chain and padlock, overgrown garden, a gravel path, two bare trees.
+
+ACTION: Night, static wide shot of the house, upstairs window lit. 0-3s: two identical boy silhouettes stand side by side behind the window. 3-5s: one of them slowly waves. 5s: the light switches off. 5-8s: only the dark house and drifting fog.
+
+RULES: Keep every character's face, hair, clothing, colours and body proportions identical from the first to the last frame. Natural believable movement with real weight. Only the described actions happen. Camera is steady on a tripod, no shaking, no random zoom, background objects do not wobble or morph. No extra people, no on-screen text, no subtitles, no music.
