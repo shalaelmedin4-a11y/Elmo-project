@@ -18,7 +18,7 @@ import torch
 from diffusers import Flux2KleinPipeline
 from PIL import Image
 
-from scenes import SCENES, STYLE
+from scenes import CROPS, EDITS, SCENES, STYLE
 
 OUT = Path(__file__).parent / "images"
 REF_NOTE = (" Keep the characters, clothing and house design from the reference "
@@ -32,7 +32,22 @@ def path_of(name):
 
 def build_prompt(name):
     _, refs, text = SCENES[name]
-    return f"{text} {STYLE}" + (REF_NOTE if refs else "")
+    return f"{text} {STYLE}" + (REF_NOTE if refs and name not in EDITS else "")
+
+
+def source(ref):
+    """Scene that a reference comes from."""
+    return CROPS[ref][0] if ref in CROPS else ref
+
+
+def load_reference(ref):
+    image = Image.open(path_of(source(ref))).convert("RGB")
+    if ref in CROPS:
+        image = image.crop(CROPS[ref][1])
+    # Small references carry the design and keep the run fast.
+    scale = min(432 / image.width, 768 / image.height)
+    size = [max(16, round(side * scale / 16) * 16) for side in image.size]
+    return image.resize(size, Image.LANCZOS)
 
 
 def with_references(names):
@@ -42,7 +57,7 @@ def with_references(names):
     def visit(name, wanted):
         if name in order or (not wanted and path_of(name).exists()):
             return
-        for ref in SCENES[name][1]:
+        for ref in map(source, SCENES[name][1]):
             visit(ref, ref in names)
         order.append(name)
 
@@ -90,9 +105,7 @@ def main():
     pipe.set_progress_bar_config(disable=True)
     for name in todo:
         start = time.time()
-        # Half-size references carry the design and keep the run fast.
-        refs = [Image.open(path_of(r)).convert("RGB").resize((432, 768), Image.LANCZOS)
-                for r in SCENES[name][1]]
+        refs = [load_reference(r) for r in SCENES[name][1]]
         image = pipe(image=refs or None, prompt_embeds=embeds[name],
                      width=args.width, height=args.height,
                      num_inference_steps=args.steps, guidance_scale=1.0,
