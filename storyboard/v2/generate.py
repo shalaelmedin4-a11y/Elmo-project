@@ -17,7 +17,7 @@ import torch
 from diffusers import Flux2KleinPipeline
 from PIL import Image
 
-from shots import PLACE_REFS, PLACES, SHEET_CROPS, SHOTS
+from shots import CROPS, PLACE_REFS, PLACES, SHEET_CROPS, SHOTS
 
 HERE = Path(__file__).parent
 OUT = HERE / "images"
@@ -46,9 +46,10 @@ def job(name):
 
 
 def load_reference(name):
-    image = Image.open(OUT / f"{name}.png").convert("RGB")
-    if name in SHEET_CROPS:
-        image = image.crop(SHEET_CROPS[name])
+    sheet, box = CROPS.get(name, (name, SHEET_CROPS.get(name)))
+    image = Image.open(OUT / f"{sheet}.png").convert("RGB")
+    if box:
+        image = image.crop(box)
     scale = min(640 / image.width, 640 / image.height, 1)
     return image.resize([max(16, round(s * scale / 16) * 16) for s in image.size], Image.LANCZOS)
 
