@@ -1,0 +1,5 @@
+projects/*/build/
+projects/*/*.mp4
+remotion/node_modules/
+remotion/out/
+remotion/public/*/voice.*
