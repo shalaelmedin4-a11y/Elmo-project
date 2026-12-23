@@ -8,8 +8,9 @@
 Prompts come from video_prompts.txt. Finished clips and latents are kept, so an interrupted
 run can simply be restarted. Needs ffmpeg and about 14 GB RAM.
 
-Two scenes need a trick, see finish(): the light that switches on (5, 9) is a cut
-from a dark clip, and the opening doors (27) are closing doors played backwards.
+Some scenes need a trick: the light that switches on (5, 9) is a cut from a dark
+clip, the opening doors (27) are closing doors played backwards, the clock digits
+(8, 18) are kept from the still, and the clock close-up (7) is a plain camera move.
 """
 import argparse
 import gc
@@ -20,8 +21,8 @@ from pathlib import Path
 
 import numpy as np
 import torch
-from diffusers import AutoencoderKLWan, UniPCMultistepScheduler, WanImageToVideoPipeline
-from PIL import Image
+from diffusers import AutoencoderKLWan, FlowMatchEulerDiscreteScheduler, WanImageToVideoPipeline
+from PIL import Image, ImageDraw, ImageFilter
 
 HERE = Path(__file__).parent
 OUT = HERE / "videos"
@@ -33,6 +34,16 @@ STYLE = (" Smooth slow natural motion. Characters, faces, clothing and the 3D an
          "film style stay exactly the same.")
 START_IMAGE = {"szene_05_09_dunkel": "szene_03"}
 DARK_FRAMES = 30
+# Clock display in szene_08_18.png, as fractions of width and height.
+CLOCK = [(0.215, 0.652), (0.645, 0.638), (0.650, 0.752), (0.222, 0.783)]
+
+
+class TurboScheduler(FlowMatchEulerDiscreteScheduler):
+    """The four re-noising steps the Turbo model was distilled for."""
+
+    def set_timesteps(self, num_inference_steps=None, device=None, **_):
+        sigmas = [1 - i / num_inference_steps for i in range(num_inference_steps)]
+        super().set_timesteps(sigmas=sigmas, device=device)
 
 
 def read_prompts():
@@ -83,8 +94,9 @@ def denoise(name, embeds, args):
     pipe = WanImageToVideoPipeline.from_pretrained(
         args.model, text_encoder=None, tokenizer=None, image_encoder=None,
         image_processor=None, torch_dtype=torch.bfloat16)
-    pipe.scheduler = UniPCMultistepScheduler.from_config(pipe.scheduler.config, flow_shift=5.0)
+    pipe.scheduler = TurboScheduler(shift=5.0, stochastic_sampling=True)
     pipe.set_progress_bar_config(disable=True)
+    torch.manual_seed(args.seed)  # the scheduler draws its noise from the global generator
     with torch.inference_mode():
         return pipe(image=load_image(name, args), prompt_embeds=embeds,
                     width=args.width, height=args.height, num_frames=args.frames,
@@ -103,9 +115,63 @@ def decode(latents, args):
     return video.round().byte().permute(1, 2, 3, 0).numpy()
 
 
+def keep_clock(frames, name, args, reach=4):
+    """Paste the display of the still over every frame, the digits morph otherwise.
+
+    The camera drifts a little, so the clock is followed from frame to frame.
+    """
+    points = [(x * args.width, y * args.height) for x, y in CLOCK]
+    mask = Image.new("L", (args.width, args.height))
+    ImageDraw.Draw(mask).polygon(points, fill=255)
+    mask = np.asarray(mask.filter(ImageFilter.GaussianBlur(2)), dtype=np.float32)[..., None] / 255
+    still = np.asarray(load_image(name, args), dtype=np.float32)
+    xs, ys = zip(*points)
+    left, right = int(min(xs)) - 20, int(max(xs)) + 20
+    top, bottom = int(min(ys)) - 20, int(max(ys)) + 20
+    patch, alpha = still[top:bottom, left:right], mask[top:bottom, left:right]
+    height, width = patch.shape[:2]
+
+    dx = dy = 0
+    out = []
+    for frame in frames.astype(np.float32):
+        def error(offset):
+            y, x = top + offset[1], left + offset[0]
+            if y < 0 or x < 0 or y + height > args.height or x + width > args.width:
+                return np.inf
+            return np.abs(frame[y:y + height, x:x + width] - patch).mean()
+
+        dx, dy = min(((dx + a, dy + b) for a in range(-reach, reach + 1)
+                      for b in range(-reach, reach + 1)), key=error)
+        area = frame[top + dy:top + dy + height, left + dx:left + dx + width]
+        area[:] = patch * alpha + area * (1 - alpha)
+        out.append(frame.round().astype(np.uint8))
+    return np.stack(out)
+
+
+def push_in(name, args, target=(0.60, 0.68), zoom=1.35):
+    """Slow camera move toward a point of the still, with a slight pulse of the light."""
+    image = Image.open(HERE / "images" / f"{name}.png").convert("RGB")
+    frames = []
+    for i in range(args.frames):
+        t = i / (args.frames - 1)
+        t = t * t * (3 - 2 * t)
+        w = min(image.width, image.height * args.width / args.height) / (1 + (zoom - 1) * t)
+        h = w * args.height / args.width
+        cx = image.width * (0.5 + (target[0] - 0.5) * t)
+        cy = image.height * (0.5 + (target[1] - 0.5) * t)
+        x, y = min(max(cx - w / 2, 0), image.width - w), min(max(cy - h / 2, 0), image.height - h)
+        frame = np.asarray(image.resize((args.width, args.height), Image.LANCZOS,
+                                        box=(x, y, x + w, y + h)), dtype=np.float32).copy()
+        frame[..., 0] *= 1 + 0.06 * np.sin(2 * np.pi * i / FPS)
+        frames.append(frame.clip(0, 255).astype(np.uint8))
+    return np.stack(frames)
+
+
 def finish(name, frames, args):
     if name == "szene_27":
         return frames[::-1]
+    if name == "szene_08_18":
+        return keep_clock(frames, name, args)
     if name == "szene_05_09":
         dark = args.work / f"szene_05_09_dunkel_{args.seed}.npy"
         return np.concatenate([np.load(dark)[:DARK_FRAMES], frames])
@@ -160,6 +226,9 @@ def main():
         return frames
 
     for name in todo:
+        if name == "szene_07":
+            write_video(push_in(name, args), args.out / f"{name}.mp4")
+            continue
         if name == "szene_05_09":
             np.save(args.work / f"szene_05_09_dunkel_{args.seed}.npy", make("szene_05_09_dunkel"))
         write_video(finish(name, make(name), args), args.out / f"{name}.mp4")
