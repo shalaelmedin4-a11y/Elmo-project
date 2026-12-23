@@ -20,7 +20,7 @@ szene_08_18.png:
 The boy opens his eyes wide, lifts his head from the pillow and stares at the clock. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
 
 szene_10_21_29.png:
-The silhouette slowly raises its head and looks straight into the camera, then steps closer to the window. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
+The dark silhouette stays inside the room behind the closed window. It slowly raises its head, leans slightly forward and stares straight into the camera, then stands completely still. Static camera. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
 
 szene_11.png:
 The father steps to the window and looks out, then turns his head to the boy. The light across the street goes off. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
@@ -35,7 +35,7 @@ szene_15_17.png:
 The boy walks up the path to the door, the upstairs light glows warmer. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
 
 szene_19.png:
-The dark figure stands still, then slowly turns around toward the camera. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
+The figure is a completely black silhouette, a featureless shadow. It stands still, then slowly turns around on the spot toward the camera and stays a black shadow. Thin fog drifts, the house and the moonlight stay unchanged. Static camera. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
 
 szene_20_26.png:
 The hands tremble, the phone vibrates, the screen flickers. Keep the screen empty. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
