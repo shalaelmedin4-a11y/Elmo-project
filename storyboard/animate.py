@@ -10,7 +10,8 @@ run can simply be restarted. Needs ffmpeg and about 14 GB RAM.
 
 Some scenes need a trick: the light that switches on (5, 9) is blended from the dark
 and the lit still without the model, the opening doors (27) are closing doors played backwards, the clock digits
-(8, 18) are kept from the still, and the clock close-up (7) is a plain camera move.
+(8, 18) are kept from the still, the light across the street (11) is switched off
+afterwards, and the clock close-up (7) is a plain camera move.
 """
 import argparse
 import gc
@@ -151,6 +152,30 @@ def keep_clock(frames, name, args, reach=4):
     return np.stack(out)
 
 
+def light_off(frames, start=2.1, box=(0.62, 0.22, 0.90, 0.42)):
+    """Scene 11: switch off the lit window across the street by recoloring its orange pixels.
+
+    Everything in front of it (the boy's hair) is not orange and stays as it is. The
+    orange specks the model adds at the upper window frame are removed the same way.
+    """
+    height, width = frames.shape[1:3]
+    left, top, right, bottom = (round(v * s) for v, s in zip(box, (width, height) * 2))
+    keys = [(0, 1), (.08, .3), (.17, .9), (.25, 0)]
+    out = frames.astype(np.float32)
+    for i, frame in enumerate(out):
+        light = np.interp(i / FPS - start, *zip(*keys))
+        for area, keep in ((frame[top:bottom, left:right], light),
+                           (frame[:round(height * 0.13)], 0)):
+            orange = ((area[..., 0] - area[..., 2] - 8) / 30).clip(0, 1)
+            mask = Image.fromarray((orange * 255).astype(np.uint8))
+            mask = mask.filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.GaussianBlur(1))
+            orange = np.asarray(mask, dtype=np.float32)[..., None] / 255
+            gray = area.mean(axis=2, keepdims=True)
+            unlit = gray * 0.16 * np.array([0.75, 1.0, 1.25], dtype=np.float32)
+            area += (unlit - area) * orange * (1 - keep)
+    return out.clip(0, 255).round().astype(np.uint8)
+
+
 def push_in(name, args, target=(0.60, 0.68), zoom=1.35):
     """Slow camera move toward a point of the still, with a slight pulse of the light."""
     image = Image.open(HERE / "images" / f"{name}.png").convert("RGB")
@@ -211,6 +236,8 @@ def light_on(args, seconds=4.5, start=1.3, zoom=1.10):
 def finish(name, frames, args):
     if name == "szene_27":
         return frames[::-1]
+    if name == "szene_11":
+        return light_off(frames)
     if name == "szene_08_18":
         return keep_clock(frames, name, args)
     return frames

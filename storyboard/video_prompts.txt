@@ -8,7 +8,7 @@ szene_03.png:
 Fog drifts, bare branches sway, the camera slowly pushes toward the chained door. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
 
 szene_04_06.png:
-The boy leans closer to the window and breathes, the curtain moves slightly. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
+The boy sits quietly at the window, his shoulders rise and fall slowly with calm breathing, he leans his head a little closer to the glass and keeps looking out. The dim blue evening light stays the same. Static camera. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
 
 szene_05_09.png:
 The orange light in the upstairs window flickers and glows brighter, fog drifts, static camera. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
@@ -23,7 +23,7 @@ szene_10_21_29.png:
 The dark silhouette stays inside the room behind the closed window. It slowly raises its head, leans slightly forward and stares straight into the camera, then stands completely still. Static camera. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
 
 szene_11.png:
-The father steps to the window and looks out, then turns his head to the boy. The light across the street goes off. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
+The father steps up to the window beside the boy and looks out, then he turns his head and looks down at the boy. The boy stands still. The window glass is perfectly clear and shows only the old house outside. Static camera. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
 
 szene_12.png:
 The boy and the old man stand still on the path and talk. The old man slowly turns his head and looks back over his shoulder at the house behind them. The boy keeps standing in place and looks at the old man. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
@@ -32,7 +32,7 @@ szene_13_14_16.png:
 The old man's face turns from calm to frightened, he swallows and lowers his eyes. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
 
 szene_15_17.png:
-The boy walks up the path to the door, the upstairs light glows warmer. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
+The boy with the backpack walks away from the camera along the path, step by step closer to the front door of the house, and becomes smaller. The light in the upstairs window glows warmer. The house stands solid and unchanged. Static camera. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
 
 szene_19.png:
 The figure is a completely black silhouette, a featureless shadow. It stands still, then slowly turns around on the spot toward the camera and stays a black shadow. Thin fog drifts, the house and the moonlight stay unchanged. Static camera. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
@@ -44,7 +44,7 @@ szene_22.png:
 The boy behind the window slowly tilts his head to one side with a blank face and presses his empty open palm flat against the window pane. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
 
 szene_23.png:
-The boy in the foreground slowly turns around toward the man in the doorway. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
+The boy in the foreground slowly turns his head and shoulders to the right until he looks at the doorway. The man in the doorway stays a motionless, completely black silhouette, his face hidden in the dark. Static camera. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
 
 szene_24_25.png:
 The father walks one step into the room while his smile grows slowly wider. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
