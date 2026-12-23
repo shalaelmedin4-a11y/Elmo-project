@@ -1,0 +1,56 @@
+szene_01.png:
+The car drives slowly into the village and stops, dust rises, the boy looks around out of the window. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
+
+szene_02.png:
+The parents smile and look up at the house, the mother hugs the father's arm, the boy slowly turns his head with a worried look. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
+
+szene_03.png:
+Fog drifts, bare branches sway, the camera slowly pushes toward the chained door. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
+
+szene_04_06.png:
+The boy leans closer to the window and breathes, the curtain moves slightly. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
+
+szene_05_09.png:
+The upstairs window is dark at first, then the light suddenly switches on, fog drifts. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
+
+szene_07.png:
+The camera slowly moves toward the clock, the red digits glow. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
+
+szene_08_18.png:
+The boy opens his eyes wide, lifts his head from the pillow and stares at the clock. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
+
+szene_10_21_29.png:
+The silhouette slowly raises its head and looks straight into the camera, then steps closer to the glass. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
+
+szene_11.png:
+The father steps to the window and looks out, then turns his head to the boy. The light across the street goes off. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
+
+szene_12.png:
+The boy and the old man talk, the old man slowly turns to look at the house. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
+
+szene_13_14_16.png:
+The old man's face turns from calm to frightened, he swallows and lowers his eyes. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
+
+szene_15_17.png:
+The boy walks up the path to the door, the upstairs light glows warmer. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
+
+szene_19.png:
+The dark figure stands still, then slowly turns around toward the camera. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
+
+szene_20_26.png:
+The hands tremble, the phone vibrates, the screen flickers. Keep the screen empty. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
+
+szene_22.png:
+The boy behind the window slowly tilts his head and lifts his hand to the glass. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
+
+szene_23.png:
+The boy in the foreground slowly turns around toward the man in the doorway. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
+
+szene_24_25.png:
+The father walks one step into the room while his smile grows slowly wider. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
+
+szene_27.png:
+The doors swing open slowly, fog rolls into the hallway. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
+
+szene_28.png:
+The figure walks slowly forward down the hallway toward the camera, eyes glowing. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
