@@ -10,7 +10,7 @@ run can simply be restarted. Needs ffmpeg and about 14 GB RAM.
 
 Some scenes need a trick: the light that switches on (5, 9) is blended from the dark
 and the lit still without the model, the opening doors (27) are closing doors played backwards, the clock digits
-(8, 18) are kept from the still, the light across the street (11) is switched off
+(8, 18) are kept from the still, the phone (20, 26) is the shaking still, the light across the street (11) is switched off
 afterwards, and the clock close-up (7) is a plain camera move.
 """
 import argparse
@@ -195,6 +195,43 @@ def push_in(name, args, target=(0.60, 0.68), zoom=1.35):
     return np.stack(frames)
 
 
+def phone(args, seconds=3.6, zoom=1.12):
+    """Scenes 20 and 26: trembling hands, a vibrating phone and a flickering, empty screen.
+
+    Made from the still, because the model fills the empty screen with pictures.
+    """
+    still = Image.open(HERE / "images" / "szene_20_26.png").convert("RGB")
+    pixels = np.asarray(still, dtype=np.float32)
+    # The screen is by far the brightest thing, its glow lights the hands around it.
+    screen = Image.fromarray((((pixels.max(axis=2) - 110) / 60).clip(0, 1) * 255).astype(np.uint8))
+    glow = np.asarray(screen.filter(ImageFilter.GaussianBlur(90)), dtype=np.float32) / 255
+    screen = np.asarray(screen.filter(ImageFilter.GaussianBlur(2)), dtype=np.float32) / 255
+    lit = np.maximum(screen, (glow * 1.6).clip(0, 0.8))[..., None]
+    flicker = [(0, 1), (.5, 1), (.54, .55), (.6, 1.05), (.7, .8), (.75, 1.05), (1.7, 1), (1.74, .4),
+               (1.82, .95), (1.88, .5), (1.98, 1.1), (2.3, 1), (3, 1), (3.04, .7), (3.1, 1.05)]
+    frames = []
+    for i in range(round(seconds * FPS)):
+        now = i / FPS
+        frame = pixels * (1 + (np.interp(now, *zip(*flicker)) - 1) * lit)
+        # Slow uneven trembling, plus two short bursts of vibration.
+        x = 2.6 * np.sin(2 * np.pi * 5.3 * now) + 2.0 * np.sin(2 * np.pi * 3.1 * now + 1)
+        y = 2.2 * np.sin(2 * np.pi * 4.7 * now + 2) + 1.8 * np.sin(2 * np.pi * 2.3 * now)
+        if 0.5 < now < 1.0 or 1.7 < now < 2.3:
+            x += 4 * (-1) ** i
+        angle = 0.35 * np.sin(2 * np.pi * 3.7 * now) + 0.5 * np.sin(2 * np.pi * 0.4 * now)
+        scale = 1.04 + (zoom - 1) * now / seconds
+        w = min(still.width, still.height * args.width / args.height) / scale
+        h = w * args.height / args.width
+        cx, cy = still.width * 0.5 + x, still.height * (0.5 + 0.02 * now / seconds) + y
+        image = Image.fromarray(frame.clip(0, 255).astype(np.uint8))
+        image = image.rotate(angle, Image.BICUBIC, center=(still.width * 0.4, still.height * 0.55))
+        left = min(max(cx - w / 2, 0), still.width - w)
+        top = min(max(cy - h / 2, 0), still.height - h)
+        frames.append(np.asarray(image.resize((args.width, args.height), Image.LANCZOS,
+                                              box=(left, top, left + w, top + h))))
+    return np.stack(frames)
+
+
 def light_on(args, seconds=4.5, start=1.3, zoom=1.10):
     """Scenes 5 and 9: the upstairs light flickers on while fog drifts by, made from two stills."""
     dark, lit = (np.asarray(Image.open(HERE / "images" / f"{n}.png").convert("RGB"), dtype=np.float32)
@@ -292,6 +329,9 @@ def main():
     for name in todo:
         if name == "szene_07":
             write_video(push_in(name, args), args.out / f"{name}.mp4")
+            continue
+        if name == "szene_20_26":
+            write_video(phone(args), args.out / f"{name}.mp4")
             continue
         if name == "szene_05_09":
             write_video(light_on(args), args.out / f"{name}.mp4")
