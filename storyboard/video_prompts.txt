@@ -2,7 +2,7 @@ szene_01.png:
 The car drives slowly into the village and stops, dust rises, the boy looks around out of the window. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
 
 szene_02.png:
-The parents smile and look up at the house, the mother hugs the father's arm, the boy slowly turns his head with a worried look. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
+The parents smile warmly and slowly look up. The mother gently leans her head against the father's shoulder. The boy slowly turns his head to the side with a worried look. Everyone stays standing in place with relaxed arms and empty hands. Plain clothes, clear air, static camera. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
 
 szene_03.png:
 Fog drifts, bare branches sway, the camera slowly pushes toward the chained door. Animate this image. Keep characters, faces, clothing and style exactly the same. Smooth natural motion, no text, no new people, no music.
