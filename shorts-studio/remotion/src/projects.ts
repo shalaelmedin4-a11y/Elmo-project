@@ -6,7 +6,10 @@ import { SCENES as MEIN_VIDEO } from "./scenes_mein_video";
 import { Project, Timing } from "./Video";
 import licht2347Timing from "./timing/licht_2347.json";
 import { SCENES as LICHT_2347 } from "./scenes_licht_2347";
+import klassenfotoTiming from "./timing/klassenfoto.json";
+import { SCENES as KLASSENFOTO } from "./scenes_klassenfoto";
 
 export const PROJECTS: Project[] = [
   { id: "Licht2347", timing: licht2347Timing as Timing, scenes: LICHT_2347, focus: [], portrait: true },
+  { id: "Klassenfoto", timing: klassenfotoTiming as Timing, scenes: KLASSENFOTO, focus: [], portrait: true },
 ];

@@ -1,0 +1,596 @@
+{
+ "fps": 30,
+ "duration": 45.665,
+ "audio": null,
+ "music": null,
+ "words": [
+  {
+   "text": "AUF",
+   "start": 0.3,
+   "end": 0.575
+  },
+  {
+   "text": "UNSEREM",
+   "start": 0.575,
+   "end": 1.03
+  },
+  {
+   "text": "KLASSENFOTO",
+   "start": 1.03,
+   "end": 1.665
+  },
+  {
+   "text": "STEHT",
+   "start": 1.665,
+   "end": 2.03
+  },
+  {
+   "text": "EIN",
+   "start": 2.03,
+   "end": 2.305
+  },
+  {
+   "text": "KIND,",
+   "start": 2.305,
+   "end": 2.67
+  },
+  {
+   "text": "DAS",
+   "start": 2.67,
+   "end": 2.945
+  },
+  {
+   "text": "NIEMAND",
+   "start": 2.945,
+   "end": 3.4
+  },
+  {
+   "text": "KENNT.",
+   "start": 3.4,
+   "end": 4.26
+  },
+  {
+   "text": "WIR",
+   "start": 4.26,
+   "end": 4.535
+  },
+  {
+   "text": "SIND",
+   "start": 4.535,
+   "end": 4.855
+  },
+  {
+   "text": "VIERUNDZWANZIG",
+   "start": 4.855,
+   "end": 5.625
+  },
+  {
+   "text": "IN",
+   "start": 5.625,
+   "end": 5.855
+  },
+  {
+   "text": "DER",
+   "start": 5.855,
+   "end": 6.13
+  },
+  {
+   "text": "KLASSE,",
+   "start": 6.13,
+   "end": 6.585
+  },
+  {
+   "text": "ABER",
+   "start": 6.585,
+   "end": 6.905
+  },
+  {
+   "text": "AUF",
+   "start": 6.905,
+   "end": 7.18
+  },
+  {
+   "text": "DEM",
+   "start": 7.18,
+   "end": 7.455
+  },
+  {
+   "text": "BILD",
+   "start": 7.455,
+   "end": 7.775
+  },
+  {
+   "text": "SIND",
+   "start": 7.775,
+   "end": 8.095
+  },
+  {
+   "text": "FÜNFUNDZWANZIG.",
+   "start": 8.095,
+   "end": 9.36
+  },
+  {
+   "text": "DAS",
+   "start": 9.36,
+   "end": 9.635
+  },
+  {
+   "text": "MÄDCHEN",
+   "start": 9.635,
+   "end": 10.09
+  },
+  {
+   "text": "STAND",
+   "start": 10.09,
+   "end": 10.455
+  },
+  {
+   "text": "GANZ",
+   "start": 10.455,
+   "end": 10.775
+  },
+  {
+   "text": "HINTEN",
+   "start": 10.775,
+   "end": 11.185
+  },
+  {
+   "text": "IN",
+   "start": 11.185,
+   "end": 11.415
+  },
+  {
+   "text": "DER",
+   "start": 11.415,
+   "end": 11.69
+  },
+  {
+   "text": "LETZTEN",
+   "start": 11.69,
+   "end": 12.145
+  },
+  {
+   "text": "REIHE.",
+   "start": 12.145,
+   "end": 13.005
+  },
+  {
+   "text": "MEINE",
+   "start": 13.005,
+   "end": 13.37
+  },
+  {
+   "text": "LEHRERIN",
+   "start": 13.37,
+   "end": 13.87
+  },
+  {
+   "text": "SAGTE,",
+   "start": 13.87,
+   "end": 14.28
+  },
+  {
+   "text": "DA",
+   "start": 14.28,
+   "end": 14.51
+  },
+  {
+   "text": "STEHT",
+   "start": 14.51,
+   "end": 14.875
+  },
+  {
+   "text": "DOCH",
+   "start": 14.875,
+   "end": 15.195
+  },
+  {
+   "text": "GAR",
+   "start": 15.195,
+   "end": 15.47
+  },
+  {
+   "text": "KEINER.",
+   "start": 15.47,
+   "end": 16.375
+  },
+  {
+   "text": "ZU",
+   "start": 16.375,
+   "end": 16.605
+  },
+  {
+   "text": "HAUSE",
+   "start": 16.605,
+   "end": 16.97
+  },
+  {
+   "text": "HÄNGTE",
+   "start": 16.97,
+   "end": 17.38
+  },
+  {
+   "text": "ICH",
+   "start": 17.38,
+   "end": 17.655
+  },
+  {
+   "text": "DAS",
+   "start": 17.655,
+   "end": 17.93
+  },
+  {
+   "text": "FOTO",
+   "start": 17.93,
+   "end": 18.25
+  },
+  {
+   "text": "ÜBER",
+   "start": 18.25,
+   "end": 18.57
+  },
+  {
+   "text": "MEINEN",
+   "start": 18.57,
+   "end": 18.98
+  },
+  {
+   "text": "SCHREIBTISCH.",
+   "start": 18.98,
+   "end": 20.155
+  },
+  {
+   "text": "AM",
+   "start": 20.155,
+   "end": 20.385
+  },
+  {
+   "text": "DIENSTAG",
+   "start": 20.385,
+   "end": 20.885
+  },
+  {
+   "text": "STAND",
+   "start": 20.885,
+   "end": 21.25
+  },
+  {
+   "text": "DAS",
+   "start": 21.25,
+   "end": 21.525
+  },
+  {
+   "text": "MÄDCHEN",
+   "start": 21.525,
+   "end": 21.98
+  },
+  {
+   "text": "EINE",
+   "start": 21.98,
+   "end": 22.3
+  },
+  {
+   "text": "REIHE",
+   "start": 22.3,
+   "end": 22.665
+  },
+  {
+   "text": "WEITER",
+   "start": 22.665,
+   "end": 23.075
+  },
+  {
+   "text": "VORNE.",
+   "start": 23.075,
+   "end": 23.935
+  },
+  {
+   "text": "AM",
+   "start": 23.935,
+   "end": 24.165
+  },
+  {
+   "text": "MITTWOCH",
+   "start": 24.165,
+   "end": 24.665
+  },
+  {
+   "text": "STAND",
+   "start": 24.665,
+   "end": 25.03
+  },
+  {
+   "text": "SIE",
+   "start": 25.03,
+   "end": 25.305
+  },
+  {
+   "text": "DIREKT",
+   "start": 25.305,
+   "end": 25.715
+  },
+  {
+   "text": "HINTER",
+   "start": 25.715,
+   "end": 26.125
+  },
+  {
+   "text": "MIR.",
+   "start": 26.125,
+   "end": 26.895
+  },
+  {
+   "text": "VOR",
+   "start": 26.895,
+   "end": 27.17
+  },
+  {
+   "text": "DEM",
+   "start": 27.17,
+   "end": 27.445
+  },
+  {
+   "text": "SCHLAFEN",
+   "start": 27.445,
+   "end": 27.945
+  },
+  {
+   "text": "DREHTE",
+   "start": 27.945,
+   "end": 28.355
+  },
+  {
+   "text": "ICH",
+   "start": 28.355,
+   "end": 28.63
+  },
+  {
+   "text": "DAS",
+   "start": 28.63,
+   "end": 28.905
+  },
+  {
+   "text": "BILD",
+   "start": 28.905,
+   "end": 29.225
+  },
+  {
+   "text": "ZUR",
+   "start": 29.225,
+   "end": 29.5
+  },
+  {
+   "text": "WAND.",
+   "start": 29.5,
+   "end": 30.315
+  },
+  {
+   "text": "AM",
+   "start": 30.315,
+   "end": 30.545
+  },
+  {
+   "text": "MORGEN",
+   "start": 30.545,
+   "end": 30.955
+  },
+  {
+   "text": "HING",
+   "start": 30.955,
+   "end": 31.275
+  },
+  {
+   "text": "ES",
+   "start": 31.275,
+   "end": 31.505
+  },
+  {
+   "text": "WIEDER",
+   "start": 31.505,
+   "end": 31.915
+  },
+  {
+   "text": "RICHTIG",
+   "start": 31.915,
+   "end": 32.37
+  },
+  {
+   "text": "HERUM.",
+   "start": 32.37,
+   "end": 33.23
+  },
+  {
+   "text": "JETZT",
+   "start": 33.23,
+   "end": 33.595
+  },
+  {
+   "text": "LAG",
+   "start": 33.595,
+   "end": 33.87
+  },
+  {
+   "text": "IHRE",
+   "start": 33.87,
+   "end": 34.19
+  },
+  {
+   "text": "HAND",
+   "start": 34.19,
+   "end": 34.51
+  },
+  {
+   "text": "AUF",
+   "start": 34.51,
+   "end": 34.785
+  },
+  {
+   "text": "MEINER",
+   "start": 34.785,
+   "end": 35.195
+  },
+  {
+   "text": "SCHULTER.",
+   "start": 35.195,
+   "end": 36.19
+  },
+  {
+   "text": "ICH",
+   "start": 36.19,
+   "end": 36.465
+  },
+  {
+   "text": "ZÄHLTE",
+   "start": 36.465,
+   "end": 36.875
+  },
+  {
+   "text": "DIE",
+   "start": 36.875,
+   "end": 37.15
+  },
+  {
+   "text": "KINDER",
+   "start": 37.15,
+   "end": 37.56
+  },
+  {
+   "text": "NOCH",
+   "start": 37.56,
+   "end": 37.88
+  },
+  {
+   "text": "EINMAL",
+   "start": 37.88,
+   "end": 38.29
+  },
+  {
+   "text": "DURCH.",
+   "start": 38.29,
+   "end": 39.15
+  },
+  {
+   "text": "ES",
+   "start": 39.15,
+   "end": 39.38
+  },
+  {
+   "text": "WAREN",
+   "start": 39.38,
+   "end": 39.745
+  },
+  {
+   "text": "WIEDER",
+   "start": 39.745,
+   "end": 40.155
+  },
+  {
+   "text": "VIERUNDZWANZIG.",
+   "start": 40.155,
+   "end": 41.42
+  },
+  {
+   "text": "DAS",
+   "start": 41.42,
+   "end": 41.695
+  },
+  {
+   "text": "MÄDCHEN",
+   "start": 41.695,
+   "end": 42.15
+  },
+  {
+   "text": "WAR",
+   "start": 42.15,
+   "end": 42.425
+  },
+  {
+   "text": "NOCH",
+   "start": 42.425,
+   "end": 42.745
+  },
+  {
+   "text": "DA.",
+   "start": 42.745,
+   "end": 43.47
+  },
+  {
+   "text": "NUR",
+   "start": 43.47,
+   "end": 43.745
+  },
+  {
+   "text": "ICH",
+   "start": 43.745,
+   "end": 44.02
+  },
+  {
+   "text": "WAR",
+   "start": 44.02,
+   "end": 44.295
+  },
+  {
+   "text": "WEG.",
+   "start": 44.295,
+   "end": 45.065
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 4.21
+  },
+  {
+   "start": 4.21,
+   "end": 9.31
+  },
+  {
+   "start": 9.31,
+   "end": 12.955
+  },
+  {
+   "start": 12.955,
+   "end": 16.325
+  },
+  {
+   "start": 16.325,
+   "end": 20.105
+  },
+  {
+   "start": 20.105,
+   "end": 23.885
+  },
+  {
+   "start": 23.885,
+   "end": 26.845
+  },
+  {
+   "start": 26.845,
+   "end": 30.265
+  },
+  {
+   "start": 30.265,
+   "end": 33.18
+  },
+  {
+   "start": 33.18,
+   "end": 36.14
+  },
+  {
+   "start": 36.14,
+   "end": 39.1
+  },
+  {
+   "start": 39.1,
+   "end": 41.37
+  },
+  {
+   "start": 41.37,
+   "end": 43.42
+  },
+  {
+   "start": 43.42,
+   "end": 45.665
+  }
+ ]
+}
