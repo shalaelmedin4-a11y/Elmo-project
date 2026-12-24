@@ -1,0 +1,651 @@
+{
+ "fps": 30,
+ "duration": 49.095,
+ "audio": null,
+ "music": null,
+ "words": [
+  {
+   "text": "IM",
+   "start": 0.3,
+   "end": 0.53
+  },
+  {
+   "text": "HAUS",
+   "start": 0.53,
+   "end": 0.85
+  },
+  {
+   "text": "GEGENÜBER",
+   "start": 0.85,
+   "end": 1.395
+  },
+  {
+   "text": "WOHNT",
+   "start": 1.395,
+   "end": 1.76
+  },
+  {
+   "text": "SEIT",
+   "start": 1.76,
+   "end": 2.08
+  },
+  {
+   "text": "JAHREN",
+   "start": 2.08,
+   "end": 2.49
+  },
+  {
+   "text": "NIEMAND.",
+   "start": 2.49,
+   "end": 3.44
+  },
+  {
+   "text": "TROTZDEM",
+   "start": 3.44,
+   "end": 3.94
+  },
+  {
+   "text": "GEHT",
+   "start": 3.94,
+   "end": 4.26
+  },
+  {
+   "text": "DORT",
+   "start": 4.26,
+   "end": 4.58
+  },
+  {
+   "text": "JEDEN",
+   "start": 4.58,
+   "end": 4.945
+  },
+  {
+   "text": "ABEND",
+   "start": 4.945,
+   "end": 5.31
+  },
+  {
+   "text": "UM",
+   "start": 5.31,
+   "end": 5.54
+  },
+  {
+   "text": "DREIUNDZWANZIG",
+   "start": 5.54,
+   "end": 6.31
+  },
+  {
+   "text": "UHR",
+   "start": 6.31,
+   "end": 6.585
+  },
+  {
+   "text": "SIEBENUNDVIERZIG",
+   "start": 6.585,
+   "end": 7.445
+  },
+  {
+   "text": "DAS",
+   "start": 7.445,
+   "end": 7.72
+  },
+  {
+   "text": "LICHT",
+   "start": 7.72,
+   "end": 8.085
+  },
+  {
+   "text": "AN.",
+   "start": 8.085,
+   "end": 8.81
+  },
+  {
+   "text": "WIR",
+   "start": 8.81,
+   "end": 9.085
+  },
+  {
+   "text": "WAREN",
+   "start": 9.085,
+   "end": 9.45
+  },
+  {
+   "text": "GERADE",
+   "start": 9.45,
+   "end": 9.86
+  },
+  {
+   "text": "ERST",
+   "start": 9.86,
+   "end": 10.18
+  },
+  {
+   "text": "INS",
+   "start": 10.18,
+   "end": 10.455
+  },
+  {
+   "text": "DORF",
+   "start": 10.455,
+   "end": 10.775
+  },
+  {
+   "text": "GEZOGEN.",
+   "start": 10.775,
+   "end": 11.725
+  },
+  {
+   "text": "ALSO",
+   "start": 11.725,
+   "end": 12.045
+  },
+  {
+   "text": "SETZTE",
+   "start": 12.045,
+   "end": 12.455
+  },
+  {
+   "text": "ICH",
+   "start": 12.455,
+   "end": 12.73
+  },
+  {
+   "text": "MICH",
+   "start": 12.73,
+   "end": 13.05
+  },
+  {
+   "text": "ANS",
+   "start": 13.05,
+   "end": 13.325
+  },
+  {
+   "text": "FENSTER",
+   "start": 13.325,
+   "end": 13.78
+  },
+  {
+   "text": "UND",
+   "start": 13.78,
+   "end": 14.055
+  },
+  {
+   "text": "WARTETE.",
+   "start": 14.055,
+   "end": 15.005
+  },
+  {
+   "text": "DAS",
+   "start": 15.005,
+   "end": 15.28
+  },
+  {
+   "text": "LICHT",
+   "start": 15.28,
+   "end": 15.645
+  },
+  {
+   "text": "GING",
+   "start": 15.645,
+   "end": 15.965
+  },
+  {
+   "text": "AN",
+   "start": 15.965,
+   "end": 16.195
+  },
+  {
+   "text": "UND",
+   "start": 16.195,
+   "end": 16.47
+  },
+  {
+   "text": "JEMAND",
+   "start": 16.47,
+   "end": 16.88
+  },
+  {
+   "text": "STAND",
+   "start": 16.88,
+   "end": 17.245
+  },
+  {
+   "text": "DA.",
+   "start": 17.245,
+   "end": 17.97
+  },
+  {
+   "text": "ICH",
+   "start": 17.97,
+   "end": 18.245
+  },
+  {
+   "text": "HOLTE",
+   "start": 18.245,
+   "end": 18.61
+  },
+  {
+   "text": "MEINEN",
+   "start": 18.61,
+   "end": 19.02
+  },
+  {
+   "text": "VATER,",
+   "start": 19.02,
+   "end": 19.43
+  },
+  {
+   "text": "ABER",
+   "start": 19.43,
+   "end": 19.75
+  },
+  {
+   "text": "DAS",
+   "start": 19.75,
+   "end": 20.025
+  },
+  {
+   "text": "FENSTER",
+   "start": 20.025,
+   "end": 20.48
+  },
+  {
+   "text": "WAR",
+   "start": 20.48,
+   "end": 20.755
+  },
+  {
+   "text": "WIEDER",
+   "start": 20.755,
+   "end": 21.165
+  },
+  {
+   "text": "LEER.",
+   "start": 21.165,
+   "end": 21.98
+  },
+  {
+   "text": "DER",
+   "start": 21.98,
+   "end": 22.255
+  },
+  {
+   "text": "ALTE",
+   "start": 22.255,
+   "end": 22.575
+  },
+  {
+   "text": "NACHBAR",
+   "start": 22.575,
+   "end": 23.03
+  },
+  {
+   "text": "SAGTE,",
+   "start": 23.03,
+   "end": 23.44
+  },
+  {
+   "text": "DORT",
+   "start": 23.44,
+   "end": 23.76
+  },
+  {
+   "text": "IST",
+   "start": 23.76,
+   "end": 24.035
+  },
+  {
+   "text": "FRÜHER",
+   "start": 24.035,
+   "end": 24.445
+  },
+  {
+   "text": "EIN",
+   "start": 24.445,
+   "end": 24.72
+  },
+  {
+   "text": "JUNGE",
+   "start": 24.72,
+   "end": 25.085
+  },
+  {
+   "text": "VERSCHWUNDEN.",
+   "start": 25.085,
+   "end": 26.26
+  },
+  {
+   "text": "ER",
+   "start": 26.26,
+   "end": 26.49
+  },
+  {
+   "text": "WAR",
+   "start": 26.49,
+   "end": 26.765
+  },
+  {
+   "text": "SO",
+   "start": 26.765,
+   "end": 26.995
+  },
+  {
+   "text": "ALT",
+   "start": 26.995,
+   "end": 27.27
+  },
+  {
+   "text": "WIE",
+   "start": 27.27,
+   "end": 27.545
+  },
+  {
+   "text": "ICH.",
+   "start": 27.545,
+   "end": 28.315
+  },
+  {
+   "text": "IN",
+   "start": 28.315,
+   "end": 28.545
+  },
+  {
+   "text": "DER",
+   "start": 28.545,
+   "end": 28.82
+  },
+  {
+   "text": "NÄCHSTEN",
+   "start": 28.82,
+   "end": 29.32
+  },
+  {
+   "text": "NACHT",
+   "start": 29.32,
+   "end": 29.685
+  },
+  {
+   "text": "STAND",
+   "start": 29.685,
+   "end": 30.05
+  },
+  {
+   "text": "DIE",
+   "start": 30.05,
+   "end": 30.325
+  },
+  {
+   "text": "GESTALT",
+   "start": 30.325,
+   "end": 30.78
+  },
+  {
+   "text": "IM",
+   "start": 30.78,
+   "end": 31.01
+  },
+  {
+   "text": "GARTEN.",
+   "start": 31.01,
+   "end": 31.915
+  },
+  {
+   "text": "SIE",
+   "start": 31.915,
+   "end": 32.19
+  },
+  {
+   "text": "TRUG",
+   "start": 32.19,
+   "end": 32.51
+  },
+  {
+   "text": "MEINEN",
+   "start": 32.51,
+   "end": 32.92
+  },
+  {
+   "text": "PULLOVER",
+   "start": 32.92,
+   "end": 33.42
+  },
+  {
+   "text": "UND",
+   "start": 33.42,
+   "end": 33.695
+  },
+  {
+   "text": "HATTE",
+   "start": 33.695,
+   "end": 34.06
+  },
+  {
+   "text": "MEIN",
+   "start": 34.06,
+   "end": 34.38
+  },
+  {
+   "text": "GESICHT.",
+   "start": 34.38,
+   "end": 35.33
+  },
+  {
+   "text": "DANN",
+   "start": 35.33,
+   "end": 35.65
+  },
+  {
+   "text": "VIBRIERTE",
+   "start": 35.65,
+   "end": 36.195
+  },
+  {
+   "text": "MEIN",
+   "start": 36.195,
+   "end": 36.515
+  },
+  {
+   "text": "HANDY.",
+   "start": 36.515,
+   "end": 37.375
+  },
+  {
+   "text": "JEMAND",
+   "start": 37.375,
+   "end": 37.785
+  },
+  {
+   "text": "SCHRIEB",
+   "start": 37.785,
+   "end": 38.24
+  },
+  {
+   "text": "MIR,",
+   "start": 38.24,
+   "end": 38.56
+  },
+  {
+   "text": "DASS",
+   "start": 38.56,
+   "end": 38.88
+  },
+  {
+   "text": "UNSERE",
+   "start": 38.88,
+   "end": 39.29
+  },
+  {
+   "text": "HAUSTÜR",
+   "start": 39.29,
+   "end": 39.745
+  },
+  {
+   "text": "OFFEN",
+   "start": 39.745,
+   "end": 40.11
+  },
+  {
+   "text": "IST.",
+   "start": 40.11,
+   "end": 40.88
+  },
+  {
+   "text": "ICH",
+   "start": 40.88,
+   "end": 41.155
+  },
+  {
+   "text": "SCHLICH",
+   "start": 41.155,
+   "end": 41.61
+  },
+  {
+   "text": "ZUR",
+   "start": 41.61,
+   "end": 41.885
+  },
+  {
+   "text": "TREPPE",
+   "start": 41.885,
+   "end": 42.295
+  },
+  {
+   "text": "UND",
+   "start": 42.295,
+   "end": 42.57
+  },
+  {
+   "text": "HIELT",
+   "start": 42.57,
+   "end": 42.935
+  },
+  {
+   "text": "DIE",
+   "start": 42.935,
+   "end": 43.21
+  },
+  {
+   "text": "LUFT",
+   "start": 43.21,
+   "end": 43.53
+  },
+  {
+   "text": "AN.",
+   "start": 43.53,
+   "end": 44.255
+  },
+  {
+   "text": "UNTEN",
+   "start": 44.255,
+   "end": 44.62
+  },
+  {
+   "text": "RIEF",
+   "start": 44.62,
+   "end": 44.94
+  },
+  {
+   "text": "JEMAND",
+   "start": 44.94,
+   "end": 45.35
+  },
+  {
+   "text": "MIT",
+   "start": 45.35,
+   "end": 45.625
+  },
+  {
+   "text": "MEINER",
+   "start": 45.625,
+   "end": 46.035
+  },
+  {
+   "text": "STIMME,",
+   "start": 46.035,
+   "end": 46.49
+  },
+  {
+   "text": "PAPA,",
+   "start": 46.49,
+   "end": 46.855
+  },
+  {
+   "text": "ICH",
+   "start": 46.855,
+   "end": 47.13
+  },
+  {
+   "text": "BIN",
+   "start": 47.13,
+   "end": 47.405
+  },
+  {
+   "text": "ZU",
+   "start": 47.405,
+   "end": 47.635
+  },
+  {
+   "text": "HAUSE.",
+   "start": 47.635,
+   "end": 48.495
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 3.39
+  },
+  {
+   "start": 3.39,
+   "end": 8.76
+  },
+  {
+   "start": 8.76,
+   "end": 11.675
+  },
+  {
+   "start": 11.675,
+   "end": 14.955
+  },
+  {
+   "start": 14.955,
+   "end": 17.92
+  },
+  {
+   "start": 17.92,
+   "end": 21.93
+  },
+  {
+   "start": 21.93,
+   "end": 26.21
+  },
+  {
+   "start": 26.21,
+   "end": 28.265
+  },
+  {
+   "start": 28.265,
+   "end": 31.865
+  },
+  {
+   "start": 31.865,
+   "end": 35.28
+  },
+  {
+   "start": 35.28,
+   "end": 37.325
+  },
+  {
+   "start": 37.325,
+   "end": 40.83
+  },
+  {
+   "start": 40.83,
+   "end": 44.205
+  },
+  {
+   "start": 44.205,
+   "end": 49.095
+  }
+ ]
+}

@@ -381,7 +381,9 @@ export const Head: React.FC<{
   iris?: string;
   light?: number; // -1 links ... 1 rechts: woher das Licht kommt
   mouthOpen?: number;
-}> = ({ skin = "tan", hair = C.ink, hairStyle = "short", expr = "neutral", look = 0, lookY = 0, f = 0, glasses, hood = "#8a8fb8", iris = "#3b2414", light = -1, mouthOpen }) => {
+  beard?: string;
+  beardFull?: boolean;
+}> = ({ skin = "tan", hair = C.ink, hairStyle = "short", expr = "neutral", look = 0, lookY = 0, f = 0, glasses, hood = "#8a8fb8", iris = "#3b2414", light = -1, mouthOpen, beard, beardFull }) => {
   const [sk, skd] = SKIN[skin];
   const id = uid();
   const blink = (expr === "neutral" || expr === "worried" || expr === "talk") && f % 110 > 105;
@@ -549,6 +551,13 @@ export const Head: React.FC<{
       <g clipPath={`url(#head${id})`}>
         <circle cx={-light * 70} cy={10} r={80} fill={skd} opacity={0.35} transform={`translate(${-light * 50} 0)`} />
       </g>
+      {beard && (
+        <path
+          d={beardFull ? "M-74 14 Q-64 40 -36 28 Q-18 16 0 22 Q18 16 36 28 Q64 40 74 14 Q76 78 36 108 Q0 126 -36 108 Q-76 78 -74 14 Z" : "M-73 14 Q-62 44 -34 30 Q-16 20 0 24 Q16 20 34 30 Q62 44 73 14 Q70 62 34 80 Q0 90 -34 80 Q-70 62 -73 14 Z"}
+          fill={beard}
+          opacity={beardFull ? 1 : 0.75}
+        />
+      )}
       {/* Wangen */}
       <ellipse cx={-44} cy={22} rx={14} ry={9} fill="#ff5f8f" opacity={0.3} />
       <ellipse cx={44} cy={22} rx={14} ry={9} fill="#ff5f8f" opacity={0.3} />
@@ -566,7 +575,7 @@ export const Head: React.FC<{
       <path d={`M${2 + look * 4} -2 Q${-14 + look * 4} 18 ${look * 4} 20 Q${12 + look * 4} 20 ${8 + look * 4} 8`} fill={skd} />
       {mouth}
       {glasses && (
-        <g stroke="#8a2be2" strokeWidth={6} fill="#fff" fillOpacity={0.08}>
+        <g stroke={beard ? "#6d7480" : "#8a2be2"} strokeWidth={6} fill="#fff" fillOpacity={0.08}>
           <circle cx={-27} cy={-10} r={24} />
           <circle cx={27} cy={-10} r={24} />
           <line x1={-3} y1={-12} x2={3} y2={-12} />
@@ -608,6 +617,10 @@ export const Character: React.FC<{
   hood?: string;
   headTilt?: number;
   shadow?: boolean;
+  /** Farbe eines Querstreifens auf der Brust */
+  stripe?: string;
+  beard?: string;
+  beardFull?: boolean;
   armL?: Seg;
   armR?: Seg;
   children?: React.ReactNode; // in der rechten Hand
@@ -637,6 +650,9 @@ export const Character: React.FC<{
   hood,
   headTilt = 0,
   shadow = true,
+  stripe,
+  beard,
+  beardFull,
   armL,
   armR,
   children,
@@ -746,6 +762,7 @@ export const Character: React.FC<{
           <g clipPath={`url(#torso${bodyId})`}>
             <rect x={22} y={-440} width={70} height={240} fill="#000" opacity={0.14} />
             <rect x={-80} y={-242} width={160} height={30} fill="#000" opacity={0.1} />
+            {stripe && !back && <rect x={-90} y={-352} width={180} height={26} fill={stripe} />}
             {back ? null : <path d="M-26 -434 Q0 -400 26 -434 Z" fill={sk} />}
           </g>
         )}
@@ -765,12 +782,15 @@ export const Character: React.FC<{
           ) : silhouette ? (
             <g fill={silhouette}>
               <ellipse rx={74} ry={84} />
+              <circle cx={-74} cy={2} r={17} />
+              <circle cx={74} cy={2} r={17} />
               {hairStyle === "hood" && <ellipse rx={100} ry={104} cy={-4} />}
+              {hairStyle === "spiky" && <path d="M-76 -10 L-80 -70 L-50 -80 L-40 -112 L-10 -90 L10 -118 L30 -90 L60 -106 L62 -74 L84 -60 L76 -10 Z" />}
               {hairStyle === "curly" || hairStyle === "afro" ? <circle cy={-40} r={86} /> : null}
               {hairStyle === "long" && <path d="M-80 -30 Q-96 60 -86 150 L86 150 Q96 60 80 -30 Z" />}
             </g>
           ) : (
-            <Head skin={skin} hair={hair} hairStyle={hairStyle} expr={expr} look={look} lookY={lookY} f={f} glasses={glasses} hood={hood} />
+            <Head skin={skin} hair={hair} hairStyle={hairStyle} expr={expr} look={look} lookY={lookY} f={f} glasses={glasses} hood={hood} beard={beard} beardFull={beardFull} />
           )}
         </g>
       </g>
