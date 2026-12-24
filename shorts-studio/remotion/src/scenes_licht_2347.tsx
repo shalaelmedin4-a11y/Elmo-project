@@ -199,8 +199,8 @@ const L02: React.FC<SceneProps> = ({ f, dur }) => {
       </Stage>
     );
   }
-  const t = f < cut * 0.55 ? "23:46" : "23:47";
-  const pop = t === "23:47" ? lerp(f, [cut * 0.55, cut * 0.55 + 8], [1.1, 1]) : 1;
+  const t = f < cut * 0.82 ? "23:46" : "23:47";
+  const pop = t === "23:47" ? lerp(f, [cut * 0.82, cut * 0.82 + 8], [1.1, 1]) : 1;
   return (
     <Stage f={f} dur={cut} zoom={0.14} portrait>
       <Grad id="l2" a="#0a1130" b="#182450" />
