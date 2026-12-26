@@ -165,7 +165,7 @@ const Tint: React.FC<{ o?: number }> = ({ o = 0.3 }) => <rect width={1080} heigh
 const WinShade: React.FC<{ x?: number; f: number }> = ({ x = 0, f }) => <Character x={x} y={-440} s={0.62} f={f} silhouette={BLACK} hairStyle="spiky" shadow={false} />;
 
 /** Leuchtende Augen passend zu <Character x y s> */
-const GlowEyes: React.FC<{ x: number; y: number; s: number; o?: number }> = ({ x, y, s, o = 1 }) => (
+export const GlowEyes: React.FC<{ x: number; y: number; s: number; o?: number }> = ({ x, y, s, o = 1 }) => (
   <g opacity={o}>
     {[-33, 33].map((d) => (
       <g key={d}>

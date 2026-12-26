@@ -193,7 +193,7 @@ const Classroom: React.FC<{ id: string; children?: React.ReactNode }> = ({ id, c
   </g>
 );
 
-const DayTag: React.FC<{ t: string; f: number }> = ({ t, f }) => {
+export const DayTag: React.FC<{ t: string; f: number }> = ({ t, f }) => {
   const d = ease(lerp(f, [0, 10], [0, 1]));
   return (
     <g transform={`translate(540 ${1540 + (1 - d) * 500}) rotate(${-3 + Math.sin(f / 22)})`}>
@@ -210,7 +210,7 @@ const DayTag: React.FC<{ t: string; f: number }> = ({ t, f }) => {
   );
 };
 
-const Dark: React.FC<{ o: number; c?: string }> = ({ o, c = "#040818" }) => <rect width={1080} height={1920} fill={c} opacity={o} />;
+export const Dark: React.FC<{ o: number; c?: string }> = ({ o, c = "#040818" }) => <rect width={1080} height={1920} fill={c} opacity={o} />;
 
 /* ---------- Szenen ---------- */
 
