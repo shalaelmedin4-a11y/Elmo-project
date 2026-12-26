@@ -17,7 +17,7 @@ while when < T.at(14, 0.6):
 # Kamera-Auslöser
 T.click(0.02, 0.6, 2400); T.click(0.11, 0.45, 1500)
 # 25 erscheint, Kreis, Dienstag, Mittwoch
-T.hit(T.at(2, 0.5 + 0.5 * 0.55), 0.35)
+T.hit(T.at(2, 0.5 + 0.5 * 0.42), 0.35)
 T.scrape(T.at(3, 0.3), (T.sc[2][1] - T.sc[2][0]) * 0.35, 0.22)
 T.click(T.at(5, 0.55), 0.4, 700)
 T.hit(T.at(6), 0.38); T.hit(T.at(7), 0.5)

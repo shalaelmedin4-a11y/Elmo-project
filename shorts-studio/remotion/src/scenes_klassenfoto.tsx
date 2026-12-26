@@ -276,7 +276,7 @@ const K02: React.FC<SceneProps> = ({ f, dur }) => {
       </Stage>
     );
   const g = f - cut;
-  const n = Math.round(lerp(g, [0, (dur - cut) * 0.55], [1, 25]));
+  const n = Math.round(lerp(g, [0, (dur - cut) * 0.42], [1, 25]));
   const last = n === 25;
   return (
     <Stage f={g} dur={dur - cut} zoom={0.06} portrait>
