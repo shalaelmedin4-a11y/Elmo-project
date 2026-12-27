@@ -14,6 +14,8 @@ import fuenfterStockTiming from "./timing/fuenfter_stock.json";
 import { SCENES as FUENFTER_STOCK } from "./scenes_fuenfter_stock";
 import zwoelfSekundenTiming from "./timing/zwoelf_sekunden.json";
 import { SCENES as ZWOELF_SEKUNDEN } from "./scenes_zwoelf_sekunden";
+import schneemannTiming from "./timing/schneemann.json";
+import { SCENES as SCHNEEMANN } from "./scenes_schneemann";
 
 export const PROJECTS: Project[] = [
   { id: "Licht2347", timing: licht2347Timing as Timing, scenes: LICHT_2347, focus: [], portrait: true },
@@ -21,4 +23,5 @@ export const PROJECTS: Project[] = [
   { id: "Spiegelbild", timing: spiegelbildTiming as Timing, scenes: SPIEGELBILD, focus: [], portrait: true },
   { id: "FuenfterStock", timing: fuenfterStockTiming as Timing, scenes: FUENFTER_STOCK, focus: [], portrait: true },
   { id: "ZwoelfSekunden", timing: zwoelfSekundenTiming as Timing, scenes: ZWOELF_SEKUNDEN, focus: [], portrait: true },
+  { id: "Schneemann", timing: schneemannTiming as Timing, scenes: SCHNEEMANN, focus: [], portrait: true },
 ];
