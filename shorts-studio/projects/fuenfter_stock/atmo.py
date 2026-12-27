@@ -26,7 +26,7 @@ for n in range(4):
     T.click(T.at(1) + 6 / 30 + (ln(1) * 0.72 - 0.2) * n / 3.99, 0.4, 900 + 120 * n)
 # Aufzug fährt, hält ruckartig
 tone(T.at(2), ln(2) * 0.76, 98, 0.11, 0.6)
-T.hit(T.at(2, 0.76), 0.35); ding(T.at(2, 0.84))
+T.hit(T.at(2, 0.76), 0.35); ding(T.at(3) - 0.25)
 T.scrape(T.at(3) + 0.1, ln(3) * 0.4, 0.25)
 # Licht im Flur brummt
 for i in (3, 4, 7):
@@ -59,6 +59,6 @@ while w < T.at(11) - 0.1:
 ding(T.at(11) + 0.05, 0.2)
 T.swell(T.at(13, 0.55), 1.2, 0.35); T.hit(T.at(13, 0.55), 0.6)
 tone(T.at(14), ln(14) * 0.84, 240, 0.02)
-ding(T.at(14, 0.62), 0.3)
+ding(T.at(14, 0.8), 0.3)
 T.click(T.at(14, 0.84), 0.5, 1900); T.hit(T.at(14, 0.84), 0.6)
 T.save(sys.argv[1])
