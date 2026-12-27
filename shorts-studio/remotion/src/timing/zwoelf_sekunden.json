@@ -1,0 +1,561 @@
+{
+ "fps": 30,
+ "duration": 43.245,
+ "audio": null,
+ "music": null,
+ "words": [
+  {
+   "text": "GESTERN",
+   "start": 0.3,
+   "end": 0.755
+  },
+  {
+   "text": "NACHT",
+   "start": 0.755,
+   "end": 1.12
+  },
+  {
+   "text": "BEKAM",
+   "start": 1.12,
+   "end": 1.485
+  },
+  {
+   "text": "ICH",
+   "start": 1.485,
+   "end": 1.76
+  },
+  {
+   "text": "EINE",
+   "start": 1.76,
+   "end": 2.08
+  },
+  {
+   "text": "SPRACHNACHRICHT",
+   "start": 2.08,
+   "end": 2.895
+  },
+  {
+   "text": "VON",
+   "start": 2.895,
+   "end": 3.17
+  },
+  {
+   "text": "MEINER",
+   "start": 3.17,
+   "end": 3.58
+  },
+  {
+   "text": "EIGENEN",
+   "start": 3.58,
+   "end": 4.035
+  },
+  {
+   "text": "NUMMER.",
+   "start": 4.035,
+   "end": 4.94
+  },
+  {
+   "text": "SIE",
+   "start": 4.94,
+   "end": 5.215
+  },
+  {
+   "text": "WAR",
+   "start": 5.215,
+   "end": 5.49
+  },
+  {
+   "text": "GENAU",
+   "start": 5.49,
+   "end": 5.855
+  },
+  {
+   "text": "ZWÖLF",
+   "start": 5.855,
+   "end": 6.22
+  },
+  {
+   "text": "SEKUNDEN",
+   "start": 6.22,
+   "end": 6.72
+  },
+  {
+   "text": "LANG.",
+   "start": 6.72,
+   "end": 7.535
+  },
+  {
+   "text": "ZUERST",
+   "start": 7.535,
+   "end": 7.945
+  },
+  {
+   "text": "HÖRTE",
+   "start": 7.945,
+   "end": 8.31
+  },
+  {
+   "text": "MAN",
+   "start": 8.31,
+   "end": 8.585
+  },
+  {
+   "text": "NUR",
+   "start": 8.585,
+   "end": 8.86
+  },
+  {
+   "text": "JEMANDEN",
+   "start": 8.86,
+   "end": 9.36
+  },
+  {
+   "text": "LEISE",
+   "start": 9.36,
+   "end": 9.725
+  },
+  {
+   "text": "ATMEN.",
+   "start": 9.725,
+   "end": 10.585
+  },
+  {
+   "text": "DANN",
+   "start": 10.585,
+   "end": 10.905
+  },
+  {
+   "text": "GING",
+   "start": 10.905,
+   "end": 11.225
+  },
+  {
+   "text": "JEMAND",
+   "start": 11.225,
+   "end": 11.635
+  },
+  {
+   "text": "LANGSAM",
+   "start": 11.635,
+   "end": 12.09
+  },
+  {
+   "text": "EINE",
+   "start": 12.09,
+   "end": 12.41
+  },
+  {
+   "text": "TREPPE",
+   "start": 12.41,
+   "end": 12.82
+  },
+  {
+   "text": "HOCH.",
+   "start": 12.82,
+   "end": 13.635
+  },
+  {
+   "text": "BEI",
+   "start": 13.635,
+   "end": 13.91
+  },
+  {
+   "text": "UNS",
+   "start": 13.91,
+   "end": 14.185
+  },
+  {
+   "text": "ZU",
+   "start": 14.185,
+   "end": 14.415
+  },
+  {
+   "text": "HAUSE",
+   "start": 14.415,
+   "end": 14.78
+  },
+  {
+   "text": "KNARRT",
+   "start": 14.78,
+   "end": 15.19
+  },
+  {
+   "text": "IMMER",
+   "start": 15.19,
+   "end": 15.555
+  },
+  {
+   "text": "DIE",
+   "start": 15.555,
+   "end": 15.83
+  },
+  {
+   "text": "SIEBTE",
+   "start": 15.83,
+   "end": 16.24
+  },
+  {
+   "text": "STUFE.",
+   "start": 16.24,
+   "end": 17.1
+  },
+  {
+   "text": "IN",
+   "start": 17.1,
+   "end": 17.33
+  },
+  {
+   "text": "DER",
+   "start": 17.33,
+   "end": 17.605
+  },
+  {
+   "text": "NACHRICHT",
+   "start": 17.605,
+   "end": 18.15
+  },
+  {
+   "text": "KNARRTE",
+   "start": 18.15,
+   "end": 18.605
+  },
+  {
+   "text": "SIE",
+   "start": 18.605,
+   "end": 18.88
+  },
+  {
+   "text": "AUCH.",
+   "start": 18.88,
+   "end": 19.695
+  },
+  {
+   "text": "ICH",
+   "start": 19.695,
+   "end": 19.97
+  },
+  {
+   "text": "SCHAUTE",
+   "start": 19.97,
+   "end": 20.425
+  },
+  {
+   "text": "AUF",
+   "start": 20.425,
+   "end": 20.7
+  },
+  {
+   "text": "DAS",
+   "start": 20.7,
+   "end": 20.975
+  },
+  {
+   "text": "DATUM",
+   "start": 20.975,
+   "end": 21.34
+  },
+  {
+   "text": "UND",
+   "start": 21.34,
+   "end": 21.615
+  },
+  {
+   "text": "MIR",
+   "start": 21.615,
+   "end": 21.89
+  },
+  {
+   "text": "WURDE",
+   "start": 21.89,
+   "end": 22.255
+  },
+  {
+   "text": "KALT.",
+   "start": 22.255,
+   "end": 23.07
+  },
+  {
+   "text": "DIE",
+   "start": 23.07,
+   "end": 23.345
+  },
+  {
+   "text": "NACHRICHT",
+   "start": 23.345,
+   "end": 23.89
+  },
+  {
+   "text": "WAR",
+   "start": 23.89,
+   "end": 24.165
+  },
+  {
+   "text": "VON",
+   "start": 24.165,
+   "end": 24.44
+  },
+  {
+   "text": "MORGEN.",
+   "start": 24.44,
+   "end": 25.345
+  },
+  {
+   "text": "HEUTE",
+   "start": 25.345,
+   "end": 25.71
+  },
+  {
+   "text": "ABEND",
+   "start": 25.71,
+   "end": 26.075
+  },
+  {
+   "text": "HABE",
+   "start": 26.075,
+   "end": 26.395
+  },
+  {
+   "text": "ICH",
+   "start": 26.395,
+   "end": 26.67
+  },
+  {
+   "text": "MEINE",
+   "start": 26.67,
+   "end": 27.035
+  },
+  {
+   "text": "TÜR",
+   "start": 27.035,
+   "end": 27.31
+  },
+  {
+   "text": "ABGESCHLOSSEN.",
+   "start": 27.31,
+   "end": 28.53
+  },
+  {
+   "text": "ICH",
+   "start": 28.53,
+   "end": 28.805
+  },
+  {
+   "text": "SITZE",
+   "start": 28.805,
+   "end": 29.17
+  },
+  {
+   "text": "IM",
+   "start": 29.17,
+   "end": 29.4
+  },
+  {
+   "text": "SCHRANK",
+   "start": 29.4,
+   "end": 29.855
+  },
+  {
+   "text": "UND",
+   "start": 29.855,
+   "end": 30.13
+  },
+  {
+   "text": "HALTE",
+   "start": 30.13,
+   "end": 30.495
+  },
+  {
+   "text": "MEIN",
+   "start": 30.495,
+   "end": 30.815
+  },
+  {
+   "text": "HANDY",
+   "start": 30.815,
+   "end": 31.18
+  },
+  {
+   "text": "FEST.",
+   "start": 31.18,
+   "end": 31.995
+  },
+  {
+   "text": "DRAUSSEN",
+   "start": 31.995,
+   "end": 32.45
+  },
+  {
+   "text": "KNARRT",
+   "start": 32.45,
+   "end": 32.86
+  },
+  {
+   "text": "GERADE",
+   "start": 32.86,
+   "end": 33.27
+  },
+  {
+   "text": "DIE",
+   "start": 33.27,
+   "end": 33.545
+  },
+  {
+   "text": "SIEBTE",
+   "start": 33.545,
+   "end": 33.955
+  },
+  {
+   "text": "STUFE.",
+   "start": 33.955,
+   "end": 34.815
+  },
+  {
+   "text": "ICH",
+   "start": 34.815,
+   "end": 35.09
+  },
+  {
+   "text": "VERSUCHE,",
+   "start": 35.09,
+   "end": 35.635
+  },
+  {
+   "text": "GANZ",
+   "start": 35.635,
+   "end": 35.955
+  },
+  {
+   "text": "LEISE",
+   "start": 35.955,
+   "end": 36.32
+  },
+  {
+   "text": "ZU",
+   "start": 36.32,
+   "end": 36.55
+  },
+  {
+   "text": "ATMEN.",
+   "start": 36.55,
+   "end": 37.41
+  },
+  {
+   "text": "AUF",
+   "start": 37.41,
+   "end": 37.685
+  },
+  {
+   "text": "MEINEM",
+   "start": 37.685,
+   "end": 38.095
+  },
+  {
+   "text": "HANDY",
+   "start": 38.095,
+   "end": 38.46
+  },
+  {
+   "text": "LÄUFT",
+   "start": 38.46,
+   "end": 38.825
+  },
+  {
+   "text": "EINE",
+   "start": 38.825,
+   "end": 39.145
+  },
+  {
+   "text": "AUFNAHME.",
+   "start": 39.145,
+   "end": 40.14
+  },
+  {
+   "text": "SIE",
+   "start": 40.14,
+   "end": 40.415
+  },
+  {
+   "text": "IST",
+   "start": 40.415,
+   "end": 40.69
+  },
+  {
+   "text": "SCHON",
+   "start": 40.69,
+   "end": 41.055
+  },
+  {
+   "text": "ELF",
+   "start": 41.055,
+   "end": 41.33
+  },
+  {
+   "text": "SEKUNDEN",
+   "start": 41.33,
+   "end": 41.83
+  },
+  {
+   "text": "LANG.",
+   "start": 41.83,
+   "end": 42.645
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 4.89
+  },
+  {
+   "start": 4.89,
+   "end": 7.485
+  },
+  {
+   "start": 7.485,
+   "end": 10.535
+  },
+  {
+   "start": 10.535,
+   "end": 13.585
+  },
+  {
+   "start": 13.585,
+   "end": 17.05
+  },
+  {
+   "start": 17.05,
+   "end": 19.645
+  },
+  {
+   "start": 19.645,
+   "end": 23.02
+  },
+  {
+   "start": 23.02,
+   "end": 25.295
+  },
+  {
+   "start": 25.295,
+   "end": 28.48
+  },
+  {
+   "start": 28.48,
+   "end": 31.945
+  },
+  {
+   "start": 31.945,
+   "end": 34.765
+  },
+  {
+   "start": 34.765,
+   "end": 37.36
+  },
+  {
+   "start": 37.36,
+   "end": 40.09
+  },
+  {
+   "start": 40.09,
+   "end": 43.245
+  }
+ ]
+}

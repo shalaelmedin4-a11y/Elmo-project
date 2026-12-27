@@ -12,10 +12,13 @@ import spiegelbildTiming from "./timing/spiegelbild.json";
 import { SCENES as SPIEGELBILD } from "./scenes_spiegelbild";
 import fuenfterStockTiming from "./timing/fuenfter_stock.json";
 import { SCENES as FUENFTER_STOCK } from "./scenes_fuenfter_stock";
+import zwoelfSekundenTiming from "./timing/zwoelf_sekunden.json";
+import { SCENES as ZWOELF_SEKUNDEN } from "./scenes_zwoelf_sekunden";
 
 export const PROJECTS: Project[] = [
   { id: "Licht2347", timing: licht2347Timing as Timing, scenes: LICHT_2347, focus: [], portrait: true },
   { id: "Klassenfoto", timing: klassenfotoTiming as Timing, scenes: KLASSENFOTO, focus: [], portrait: true },
   { id: "Spiegelbild", timing: spiegelbildTiming as Timing, scenes: SPIEGELBILD, focus: [], portrait: true },
   { id: "FuenfterStock", timing: fuenfterStockTiming as Timing, scenes: FUENFTER_STOCK, focus: [], portrait: true },
+  { id: "ZwoelfSekunden", timing: zwoelfSekundenTiming as Timing, scenes: ZWOELF_SEKUNDEN, focus: [], portrait: true },
 ];

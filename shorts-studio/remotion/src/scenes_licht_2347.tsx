@@ -484,21 +484,21 @@ const L10: React.FC<SceneProps> = ({ f, dur }) => {
 };
 
 /* Handy in der Hand */
-export const Phone: React.FC<{ f: number; buzz?: boolean; sleeve?: string; children?: React.ReactNode }> = ({ f, buzz, sleeve = RED, children }) => {
+export const Phone: React.FC<{ f: number; buzz?: boolean; sleeve?: string; hand?: [string, string]; children?: React.ReactNode }> = ({ f, buzz, sleeve = RED, hand = ["#ffc9a8", "#f0b494"], children }) => {
   const j = buzz && f % 24 < 14 ? Math.sin(f * 2.6) * 9 : 0;
   return (
     <g transform={`translate(${540 + j} 860) rotate(${j * 0.25})`}>
       <Glow x={0} y={0} r={620} color="#6fb6ff" o={0.4} big />
-      <path d="M-390 560 Q-400 820 -210 990 L-190 1300 H250 L260 990 Q400 820 390 460 L300 400 V700 H-330 Z" fill="#f0b494" />
+      <path d="M-390 560 Q-400 820 -210 990 L-190 1300 H250 L260 990 Q400 820 390 460 L300 400 V700 H-330 Z" fill={hand[1]} />
       <path d="M-230 1300 L-210 960 L280 960 L320 1300 Z" fill={sleeve} />
       <rect x={-330} y={-640} width={660} height={1330} rx={80} fill="#07080f" />
       <rect x={-300} y={-610} width={600} height={1270} rx={56} fill="#17305e" />
       <rect x={-90} y={-590} width={180} height={34} rx={17} fill="#07080f" />
       {children}
       {[430, 290, 150, 20].map((y, i) => (
-        <rect key={i} x={250} y={y} width={150} height={92} rx={46} fill="#ffc9a8" />
+        <rect key={i} x={250} y={y} width={150} height={92} rx={46} fill={hand[0]} />
       ))}
-      <path d="M-350 700 Q-385 520 -300 330" stroke="#ffc9a8" strokeWidth={112} strokeLinecap="round" fill="none" />
+      <path d="M-350 700 Q-385 520 -300 330" stroke={hand[0]} strokeWidth={112} strokeLinecap="round" fill="none" />
     </g>
   );
 };
