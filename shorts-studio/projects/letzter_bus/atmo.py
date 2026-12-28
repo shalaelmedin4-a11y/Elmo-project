@@ -70,9 +70,9 @@ steps(T.at(2, 0.42), T.at(2, 0.95), 0.73, 0.34, 170)
 steps(T.at(3, 0.3), T.at(3, 0.56), 0.4, 0.3, 230)
 T.sit(T.at(3, 0.6), 0.62)
 # 4/5: Zettel rutscht rüber, wird aufgefaltet
-T.paper(T.at(4, 0.05), ln(4) * 0.62, 0.42, 40)
-T.paper(T.at(4, 0.78), 0.4, 0.5, 60)
-T.paper(T.at(5) - 0.15, 0.4, 0.6, 80)
+T.paper(T.at(4, 0.05), ln(4) * 0.62, 0.85, 110)
+T.paper(T.at(4, 0.78), 0.4, 0.8, 120)
+T.paper(T.at(5) - 0.2, 0.5, 0.9, 160)
 # 6/7: Tür auf, beide steigen aus, Tür zu
 T.bus_door(T.at(6) - 0.3, 0.6, 0.55)
 steps(T.at(6, 0.25), T.at(7) - 0.2, 0.36, 0.3, 160)
