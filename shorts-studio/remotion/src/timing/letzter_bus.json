@@ -1,0 +1,601 @@
+{
+ "fps": 30,
+ "duration": 46.595,
+ "audio": null,
+ "music": null,
+ "words": [
+  {
+   "text": "GESTERN",
+   "start": 0.3,
+   "end": 0.755
+  },
+  {
+   "text": "NACHT",
+   "start": 0.755,
+   "end": 1.12
+  },
+  {
+   "text": "SASS",
+   "start": 1.12,
+   "end": 1.395
+  },
+  {
+   "text": "ICH",
+   "start": 1.395,
+   "end": 1.67
+  },
+  {
+   "text": "GANZ",
+   "start": 1.67,
+   "end": 1.99
+  },
+  {
+   "text": "ALLEIN",
+   "start": 1.99,
+   "end": 2.4
+  },
+  {
+   "text": "IM",
+   "start": 2.4,
+   "end": 2.63
+  },
+  {
+   "text": "LETZTEN",
+   "start": 2.63,
+   "end": 3.085
+  },
+  {
+   "text": "BUS.",
+   "start": 3.085,
+   "end": 3.855
+  },
+  {
+   "text": "AN",
+   "start": 3.855,
+   "end": 4.085
+  },
+  {
+   "text": "EINER",
+   "start": 4.085,
+   "end": 4.45
+  },
+  {
+   "text": "DUNKLEN",
+   "start": 4.45,
+   "end": 4.905
+  },
+  {
+   "text": "HALTESTELLE",
+   "start": 4.905,
+   "end": 5.54
+  },
+  {
+   "text": "STIEG",
+   "start": 5.54,
+   "end": 5.905
+  },
+  {
+   "text": "EINE",
+   "start": 5.905,
+   "end": 6.225
+  },
+  {
+   "text": "ALTE",
+   "start": 6.225,
+   "end": 6.545
+  },
+  {
+   "text": "FRAU",
+   "start": 6.545,
+   "end": 6.865
+  },
+  {
+   "text": "EIN.",
+   "start": 6.865,
+   "end": 7.635
+  },
+  {
+   "text": "ALLES",
+   "start": 7.635,
+   "end": 8.0
+  },
+  {
+   "text": "WAR",
+   "start": 8.0,
+   "end": 8.275
+  },
+  {
+   "text": "FREI,",
+   "start": 8.275,
+   "end": 8.64
+  },
+  {
+   "text": "ABER",
+   "start": 8.64,
+   "end": 8.96
+  },
+  {
+   "text": "SIE",
+   "start": 8.96,
+   "end": 9.235
+  },
+  {
+   "text": "SETZTE",
+   "start": 9.235,
+   "end": 9.645
+  },
+  {
+   "text": "SICH",
+   "start": 9.645,
+   "end": 9.965
+  },
+  {
+   "text": "DIREKT",
+   "start": 9.965,
+   "end": 10.375
+  },
+  {
+   "text": "NEBEN",
+   "start": 10.375,
+   "end": 10.74
+  },
+  {
+   "text": "MICH.",
+   "start": 10.74,
+   "end": 11.555
+  },
+  {
+   "text": "DANN",
+   "start": 11.555,
+   "end": 11.875
+  },
+  {
+   "text": "SCHOB",
+   "start": 11.875,
+   "end": 12.24
+  },
+  {
+   "text": "SIE",
+   "start": 12.24,
+   "end": 12.515
+  },
+  {
+   "text": "MIR",
+   "start": 12.515,
+   "end": 12.79
+  },
+  {
+   "text": "HEIMLICH",
+   "start": 12.79,
+   "end": 13.29
+  },
+  {
+   "text": "EINEN",
+   "start": 13.29,
+   "end": 13.655
+  },
+  {
+   "text": "ZETTEL",
+   "start": 13.655,
+   "end": 14.065
+  },
+  {
+   "text": "ZU.",
+   "start": 14.065,
+   "end": 14.79
+  },
+  {
+   "text": "DARAUF",
+   "start": 14.79,
+   "end": 15.2
+  },
+  {
+   "text": "STAND:",
+   "start": 15.2,
+   "end": 15.91
+  },
+  {
+   "text": "STEIG",
+   "start": 15.91,
+   "end": 16.275
+  },
+  {
+   "text": "SOFORT",
+   "start": 16.275,
+   "end": 16.685
+  },
+  {
+   "text": "MIT",
+   "start": 16.685,
+   "end": 16.96
+  },
+  {
+   "text": "MIR",
+   "start": 16.96,
+   "end": 17.235
+  },
+  {
+   "text": "AUS.",
+   "start": 17.235,
+   "end": 18.005
+  },
+  {
+   "text": "ICH",
+   "start": 18.005,
+   "end": 18.28
+  },
+  {
+   "text": "BEKAM",
+   "start": 18.28,
+   "end": 18.645
+  },
+  {
+   "text": "ANGST",
+   "start": 18.645,
+   "end": 19.01
+  },
+  {
+   "text": "UND",
+   "start": 19.01,
+   "end": 19.285
+  },
+  {
+   "text": "STIEG",
+   "start": 19.285,
+   "end": 19.65
+  },
+  {
+   "text": "MIT",
+   "start": 19.65,
+   "end": 19.925
+  },
+  {
+   "text": "IHR",
+   "start": 19.925,
+   "end": 20.2
+  },
+  {
+   "text": "AUS.",
+   "start": 20.2,
+   "end": 20.97
+  },
+  {
+   "text": "DRAUSSEN",
+   "start": 20.97,
+   "end": 21.425
+  },
+  {
+   "text": "ZEIGTE",
+   "start": 21.425,
+   "end": 21.835
+  },
+  {
+   "text": "SIE",
+   "start": 21.835,
+   "end": 22.11
+  },
+  {
+   "text": "NUR",
+   "start": 22.11,
+   "end": 22.385
+  },
+  {
+   "text": "STUMM",
+   "start": 22.385,
+   "end": 22.75
+  },
+  {
+   "text": "AUF",
+   "start": 22.75,
+   "end": 23.025
+  },
+  {
+   "text": "DEN",
+   "start": 23.025,
+   "end": 23.3
+  },
+  {
+   "text": "BUS.",
+   "start": 23.3,
+   "end": 24.07
+  },
+  {
+   "text": "AM",
+   "start": 24.07,
+   "end": 24.3
+  },
+  {
+   "text": "STEUER",
+   "start": 24.3,
+   "end": 24.71
+  },
+  {
+   "text": "SASS",
+   "start": 24.71,
+   "end": 24.985
+  },
+  {
+   "text": "ÜBERHAUPT",
+   "start": 24.985,
+   "end": 25.53
+  },
+  {
+   "text": "NIEMAND.",
+   "start": 25.53,
+   "end": 26.48
+  },
+  {
+   "text": "DER",
+   "start": 26.48,
+   "end": 26.755
+  },
+  {
+   "text": "BUS",
+   "start": 26.755,
+   "end": 27.03
+  },
+  {
+   "text": "FUHR",
+   "start": 27.03,
+   "end": 27.35
+  },
+  {
+   "text": "TROTZDEM",
+   "start": 27.35,
+   "end": 27.85
+  },
+  {
+   "text": "EINFACH",
+   "start": 27.85,
+   "end": 28.305
+  },
+  {
+   "text": "WEITER.",
+   "start": 28.305,
+   "end": 29.21
+  },
+  {
+   "text": "ICH",
+   "start": 29.21,
+   "end": 29.485
+  },
+  {
+   "text": "WOLLTE",
+   "start": 29.485,
+   "end": 29.895
+  },
+  {
+   "text": "MICH",
+   "start": 29.895,
+   "end": 30.215
+  },
+  {
+   "text": "BEDANKEN,",
+   "start": 30.215,
+   "end": 30.76
+  },
+  {
+   "text": "ABER",
+   "start": 30.76,
+   "end": 31.08
+  },
+  {
+   "text": "DIE",
+   "start": 31.08,
+   "end": 31.355
+  },
+  {
+   "text": "FRAU",
+   "start": 31.355,
+   "end": 31.675
+  },
+  {
+   "text": "WAR",
+   "start": 31.675,
+   "end": 31.95
+  },
+  {
+   "text": "WEG.",
+   "start": 31.95,
+   "end": 32.72
+  },
+  {
+   "text": "AN",
+   "start": 32.72,
+   "end": 32.95
+  },
+  {
+   "text": "DER",
+   "start": 32.95,
+   "end": 33.225
+  },
+  {
+   "text": "HALTESTELLE",
+   "start": 33.225,
+   "end": 33.86
+  },
+  {
+   "text": "HING",
+   "start": 33.86,
+   "end": 34.18
+  },
+  {
+   "text": "EIN",
+   "start": 34.18,
+   "end": 34.455
+  },
+  {
+   "text": "ALTES",
+   "start": 34.455,
+   "end": 34.82
+  },
+  {
+   "text": "SUCHPLAKAT",
+   "start": 34.82,
+   "end": 35.41
+  },
+  {
+   "text": "MIT",
+   "start": 35.41,
+   "end": 35.685
+  },
+  {
+   "text": "IHREM",
+   "start": 35.685,
+   "end": 36.05
+  },
+  {
+   "text": "GESICHT.",
+   "start": 36.05,
+   "end": 37.0
+  },
+  {
+   "text": "SIE",
+   "start": 37.0,
+   "end": 37.275
+  },
+  {
+   "text": "WURDE",
+   "start": 37.275,
+   "end": 37.64
+  },
+  {
+   "text": "SEIT",
+   "start": 37.64,
+   "end": 37.96
+  },
+  {
+   "text": "DREISSIG",
+   "start": 37.96,
+   "end": 38.415
+  },
+  {
+   "text": "JAHREN",
+   "start": 38.415,
+   "end": 38.825
+  },
+  {
+   "text": "VERMISST.",
+   "start": 38.825,
+   "end": 39.82
+  },
+  {
+   "text": "DANEBEN",
+   "start": 39.82,
+   "end": 40.275
+  },
+  {
+   "text": "HING",
+   "start": 40.275,
+   "end": 40.595
+  },
+  {
+   "text": "NOCH",
+   "start": 40.595,
+   "end": 40.915
+  },
+  {
+   "text": "EIN",
+   "start": 40.915,
+   "end": 41.19
+  },
+  {
+   "text": "GANZ",
+   "start": 41.19,
+   "end": 41.51
+  },
+  {
+   "text": "NEUES",
+   "start": 41.51,
+   "end": 41.875
+  },
+  {
+   "text": "PLAKAT.",
+   "start": 41.875,
+   "end": 42.78
+  },
+  {
+   "text": "AUF",
+   "start": 42.78,
+   "end": 43.055
+  },
+  {
+   "text": "DEM",
+   "start": 43.055,
+   "end": 43.33
+  },
+  {
+   "text": "FOTO",
+   "start": 43.33,
+   "end": 43.65
+  },
+  {
+   "text": "WAR",
+   "start": 43.65,
+   "end": 43.925
+  },
+  {
+   "text": "ICH.",
+   "start": 43.925,
+   "end": 44.695
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 3.805
+  },
+  {
+   "start": 3.805,
+   "end": 7.585
+  },
+  {
+   "start": 7.585,
+   "end": 11.505
+  },
+  {
+   "start": 11.505,
+   "end": 14.74
+  },
+  {
+   "start": 14.74,
+   "end": 17.955
+  },
+  {
+   "start": 17.955,
+   "end": 20.92
+  },
+  {
+   "start": 20.92,
+   "end": 24.02
+  },
+  {
+   "start": 24.02,
+   "end": 26.43
+  },
+  {
+   "start": 26.43,
+   "end": 29.16
+  },
+  {
+   "start": 29.16,
+   "end": 32.67
+  },
+  {
+   "start": 32.67,
+   "end": 36.95
+  },
+  {
+   "start": 36.95,
+   "end": 39.77
+  },
+  {
+   "start": 39.77,
+   "end": 42.73
+  },
+  {
+   "start": 42.73,
+   "end": 46.595
+  }
+ ]
+}
