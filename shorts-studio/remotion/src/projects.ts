@@ -18,6 +18,8 @@ import schneemannTiming from "./timing/schneemann.json";
 import { SCENES as SCHNEEMANN } from "./scenes_schneemann";
 import letzterBusTiming from "./timing/letzter_bus.json";
 import { SCENES as LETZTER_BUS } from "./scenes_letzter_bus";
+import babyfonTiming from "./timing/babyfon.json";
+import { SCENES as BABYFON } from "./scenes_babyfon";
 
 export const PROJECTS: Project[] = [
   { id: "Licht2347", timing: licht2347Timing as Timing, scenes: LICHT_2347, focus: [], portrait: true },
@@ -27,4 +29,5 @@ export const PROJECTS: Project[] = [
   { id: "ZwoelfSekunden", timing: zwoelfSekundenTiming as Timing, scenes: ZWOELF_SEKUNDEN, focus: [], portrait: true },
   { id: "Schneemann", timing: schneemannTiming as Timing, scenes: SCHNEEMANN, focus: [], portrait: true },
   { id: "LetzterBus", timing: letzterBusTiming as Timing, scenes: LETZTER_BUS, focus: [], portrait: true },
+  { id: "Babyfon", timing: babyfonTiming as Timing, scenes: BABYFON, focus: [], portrait: true },
 ];

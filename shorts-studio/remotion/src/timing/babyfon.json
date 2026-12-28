@@ -1,0 +1,566 @@
+{
+ "fps": 30,
+ "duration": 44.455,
+ "audio": null,
+ "music": null,
+ "words": [
+  {
+   "text": "GESTERN",
+   "start": 0.3,
+   "end": 0.755
+  },
+  {
+   "text": "HABE",
+   "start": 0.755,
+   "end": 1.075
+  },
+  {
+   "text": "ICH",
+   "start": 1.075,
+   "end": 1.35
+  },
+  {
+   "text": "AUF",
+   "start": 1.35,
+   "end": 1.625
+  },
+  {
+   "text": "MEINE",
+   "start": 1.625,
+   "end": 1.99
+  },
+  {
+   "text": "KLEINE",
+   "start": 1.99,
+   "end": 2.4
+  },
+  {
+   "text": "SCHWESTER",
+   "start": 2.4,
+   "end": 2.945
+  },
+  {
+   "text": "AUFGEPASST.",
+   "start": 2.945,
+   "end": 4.03
+  },
+  {
+   "text": "SIE",
+   "start": 4.03,
+   "end": 4.305
+  },
+  {
+   "text": "SCHLIEF",
+   "start": 4.305,
+   "end": 4.76
+  },
+  {
+   "text": "OBEN",
+   "start": 4.76,
+   "end": 5.08
+  },
+  {
+   "text": "UND",
+   "start": 5.08,
+   "end": 5.355
+  },
+  {
+   "text": "ICH",
+   "start": 5.355,
+   "end": 5.63
+  },
+  {
+   "text": "SASS",
+   "start": 5.63,
+   "end": 5.905
+  },
+  {
+   "text": "UNTEN",
+   "start": 5.905,
+   "end": 6.27
+  },
+  {
+   "text": "MIT",
+   "start": 6.27,
+   "end": 6.545
+  },
+  {
+   "text": "DEM",
+   "start": 6.545,
+   "end": 6.82
+  },
+  {
+   "text": "BABYFON.",
+   "start": 6.82,
+   "end": 7.77
+  },
+  {
+   "text": "PLÖTZLICH",
+   "start": 7.77,
+   "end": 8.315
+  },
+  {
+   "text": "HÖRTE",
+   "start": 8.315,
+   "end": 8.68
+  },
+  {
+   "text": "ICH",
+   "start": 8.68,
+   "end": 8.955
+  },
+  {
+   "text": "DARAUS",
+   "start": 8.955,
+   "end": 9.365
+  },
+  {
+   "text": "EIN",
+   "start": 9.365,
+   "end": 9.64
+  },
+  {
+   "text": "LEISES",
+   "start": 9.64,
+   "end": 10.05
+  },
+  {
+   "text": "SUMMEN.",
+   "start": 10.05,
+   "end": 10.955
+  },
+  {
+   "text": "EINE",
+   "start": 10.955,
+   "end": 11.275
+  },
+  {
+   "text": "FRAU",
+   "start": 11.275,
+   "end": 11.595
+  },
+  {
+   "text": "SANG",
+   "start": 11.595,
+   "end": 11.915
+  },
+  {
+   "text": "IHR",
+   "start": 11.915,
+   "end": 12.19
+  },
+  {
+   "text": "EIN",
+   "start": 12.19,
+   "end": 12.465
+  },
+  {
+   "text": "SCHLAFLIED",
+   "start": 12.465,
+   "end": 13.055
+  },
+  {
+   "text": "VOR.",
+   "start": 13.055,
+   "end": 13.825
+  },
+  {
+   "text": "ICH",
+   "start": 13.825,
+   "end": 14.1
+  },
+  {
+   "text": "DACHTE,",
+   "start": 14.1,
+   "end": 14.555
+  },
+  {
+   "text": "MAMA",
+   "start": 14.555,
+   "end": 14.875
+  },
+  {
+   "text": "IST",
+   "start": 14.875,
+   "end": 15.15
+  },
+  {
+   "text": "SCHON",
+   "start": 15.15,
+   "end": 15.515
+  },
+  {
+   "text": "WIEDER",
+   "start": 15.515,
+   "end": 15.925
+  },
+  {
+   "text": "ZU",
+   "start": 15.925,
+   "end": 16.155
+  },
+  {
+   "text": "HAUSE.",
+   "start": 16.155,
+   "end": 17.015
+  },
+  {
+   "text": "DA",
+   "start": 17.015,
+   "end": 17.245
+  },
+  {
+   "text": "GING",
+   "start": 17.245,
+   "end": 17.565
+  },
+  {
+   "text": "UNTEN",
+   "start": 17.565,
+   "end": 17.93
+  },
+  {
+   "text": "DIE",
+   "start": 17.93,
+   "end": 18.205
+  },
+  {
+   "text": "HAUSTÜR",
+   "start": 18.205,
+   "end": 18.66
+  },
+  {
+   "text": "AUF.",
+   "start": 18.66,
+   "end": 19.43
+  },
+  {
+   "text": "MAMA",
+   "start": 19.43,
+   "end": 19.75
+  },
+  {
+   "text": "KAM",
+   "start": 19.75,
+   "end": 20.025
+  },
+  {
+   "text": "REIN",
+   "start": 20.025,
+   "end": 20.345
+  },
+  {
+   "text": "UND",
+   "start": 20.345,
+   "end": 20.62
+  },
+  {
+   "text": "STELLTE",
+   "start": 20.62,
+   "end": 21.075
+  },
+  {
+   "text": "IHRE",
+   "start": 21.075,
+   "end": 21.395
+  },
+  {
+   "text": "TASCHEN",
+   "start": 21.395,
+   "end": 21.85
+  },
+  {
+   "text": "AB.",
+   "start": 21.85,
+   "end": 22.575
+  },
+  {
+   "text": "DAS",
+   "start": 22.575,
+   "end": 22.85
+  },
+  {
+   "text": "SINGEN",
+   "start": 22.85,
+   "end": 23.26
+  },
+  {
+   "text": "HÖRTE",
+   "start": 23.26,
+   "end": 23.625
+  },
+  {
+   "text": "SOFORT",
+   "start": 23.625,
+   "end": 24.035
+  },
+  {
+   "text": "AUF.",
+   "start": 24.035,
+   "end": 24.805
+  },
+  {
+   "text": "DANN",
+   "start": 24.805,
+   "end": 25.125
+  },
+  {
+   "text": "FLÜSTERTE",
+   "start": 25.125,
+   "end": 25.67
+  },
+  {
+   "text": "DAS",
+   "start": 25.67,
+   "end": 25.945
+  },
+  {
+   "text": "BABYFON:",
+   "start": 25.945,
+   "end": 26.745
+  },
+  {
+   "text": "JETZT",
+   "start": 26.745,
+   "end": 27.11
+  },
+  {
+   "text": "SIND",
+   "start": 27.11,
+   "end": 27.43
+  },
+  {
+   "text": "BEIDE",
+   "start": 27.43,
+   "end": 27.795
+  },
+  {
+   "text": "UNTEN.",
+   "start": 27.795,
+   "end": 28.655
+  },
+  {
+   "text": "WIR",
+   "start": 28.655,
+   "end": 28.93
+  },
+  {
+   "text": "RANNTEN",
+   "start": 28.93,
+   "end": 29.385
+  },
+  {
+   "text": "ZUSAMMEN",
+   "start": 29.385,
+   "end": 29.885
+  },
+  {
+   "text": "DIE",
+   "start": 29.885,
+   "end": 30.16
+  },
+  {
+   "text": "TREPPE",
+   "start": 30.16,
+   "end": 30.57
+  },
+  {
+   "text": "HOCH.",
+   "start": 30.57,
+   "end": 31.385
+  },
+  {
+   "text": "MEINE",
+   "start": 31.385,
+   "end": 31.75
+  },
+  {
+   "text": "SCHWESTER",
+   "start": 31.75,
+   "end": 32.295
+  },
+  {
+   "text": "SASS",
+   "start": 32.295,
+   "end": 32.57
+  },
+  {
+   "text": "HELLWACH",
+   "start": 32.57,
+   "end": 33.07
+  },
+  {
+   "text": "IN",
+   "start": 33.07,
+   "end": 33.3
+  },
+  {
+   "text": "IHREM",
+   "start": 33.3,
+   "end": 33.665
+  },
+  {
+   "text": "BETT.",
+   "start": 33.665,
+   "end": 34.48
+  },
+  {
+   "text": "SIE",
+   "start": 34.48,
+   "end": 34.755
+  },
+  {
+   "text": "LACHTE",
+   "start": 34.755,
+   "end": 35.165
+  },
+  {
+   "text": "UND",
+   "start": 35.165,
+   "end": 35.44
+  },
+  {
+   "text": "WINKTE",
+   "start": 35.44,
+   "end": 35.85
+  },
+  {
+   "text": "JEMANDEM",
+   "start": 35.85,
+   "end": 36.35
+  },
+  {
+   "text": "ZU.",
+   "start": 36.35,
+   "end": 37.075
+  },
+  {
+   "text": "ABER",
+   "start": 37.075,
+   "end": 37.395
+  },
+  {
+   "text": "SIE",
+   "start": 37.395,
+   "end": 37.67
+  },
+  {
+   "text": "SCHAUTE",
+   "start": 37.67,
+   "end": 38.125
+  },
+  {
+   "text": "GAR",
+   "start": 38.125,
+   "end": 38.4
+  },
+  {
+   "text": "NICHT",
+   "start": 38.4,
+   "end": 38.765
+  },
+  {
+   "text": "ZU",
+   "start": 38.765,
+   "end": 38.995
+  },
+  {
+   "text": "UNS.",
+   "start": 38.995,
+   "end": 39.765
+  },
+  {
+   "text": "SIE",
+   "start": 39.765,
+   "end": 40.04
+  },
+  {
+   "text": "SCHAUTE",
+   "start": 40.04,
+   "end": 40.495
+  },
+  {
+   "text": "AN",
+   "start": 40.495,
+   "end": 40.725
+  },
+  {
+   "text": "DIE",
+   "start": 40.725,
+   "end": 41.0
+  },
+  {
+   "text": "DECKE",
+   "start": 41.0,
+   "end": 41.365
+  },
+  {
+   "text": "ÜBER",
+   "start": 41.365,
+   "end": 41.685
+  },
+  {
+   "text": "UNS.",
+   "start": 41.685,
+   "end": 42.455
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 3.98
+  },
+  {
+   "start": 3.98,
+   "end": 7.72
+  },
+  {
+   "start": 7.72,
+   "end": 10.905
+  },
+  {
+   "start": 10.905,
+   "end": 13.775
+  },
+  {
+   "start": 13.775,
+   "end": 16.965
+  },
+  {
+   "start": 16.965,
+   "end": 19.38
+  },
+  {
+   "start": 19.38,
+   "end": 22.525
+  },
+  {
+   "start": 22.525,
+   "end": 24.755
+  },
+  {
+   "start": 24.755,
+   "end": 28.605
+  },
+  {
+   "start": 28.605,
+   "end": 31.335
+  },
+  {
+   "start": 31.335,
+   "end": 34.43
+  },
+  {
+   "start": 34.43,
+   "end": 37.025
+  },
+  {
+   "start": 37.025,
+   "end": 39.715
+  },
+  {
+   "start": 39.715,
+   "end": 44.455
+  }
+ ]
+}

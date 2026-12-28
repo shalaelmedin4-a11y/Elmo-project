@@ -81,7 +81,7 @@ const Bedroom: React.FC<{ f: number; id: string; children?: React.ReactNode }> =
 /* ---------- Treppe: 9 Stufen von links unten nach rechts oben ---------- */
 const SX = (i: number) => 60 + (i - 1) * 112;
 const SY = (i: number) => 1690 - (i - 1) * 104;
-const Stairs: React.FC<{ hot?: number; day?: boolean; press?: number; numbers?: boolean }> = ({ hot = 0, day, press = 0, numbers }) => {
+export const Stairs: React.FC<{ hot?: number; day?: boolean; press?: number; numbers?: boolean }> = ({ hot = 0, day, press = 0, numbers }) => {
   const top = day ? "#c88a58" : "#3a3460";
   const side = day ? "#9a6238" : "#221d42";
   return (
@@ -107,7 +107,7 @@ const Stairs: React.FC<{ hot?: number; day?: boolean; press?: number; numbers?: 
     </g>
   );
 };
-const Rail: React.FC<{ day?: boolean }> = ({ day }) => (
+export const Rail: React.FC<{ day?: boolean }> = ({ day }) => (
   <g stroke={day ? "#7a4a2a" : "#171232"} strokeLinecap="round">
     {Array.from({ length: 10 }).map((_, i) => (
       <path key={i} d={`M${SX(i + 1) + 50} ${SY(i + 1)} V${SY(i + 1) - 330}`} strokeWidth={14} />
@@ -117,7 +117,7 @@ const Rail: React.FC<{ day?: boolean }> = ({ day }) => (
 );
 
 /** Figur steigt von Stufe a nach b, t 0..1 */
-const climb = (a: number, b: number, t: number) => {
+export const climb = (a: number, b: number, t: number) => {
   const p = a + (b - a) * t;
   const i = Math.floor(p);
   const r = ease(Math.min(1, Math.max(0, (p - i) * 1.6 - 0.3)));
