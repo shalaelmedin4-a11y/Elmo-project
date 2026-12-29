@@ -1,596 +1,596 @@
 {
  "fps": 30,
- "duration": 47.365,
- "audio": null,
+ "duration": 42.6,
+ "audio": "puppenhaus/voice.mp3",
  "music": null,
  "words": [
   {
    "text": "ZUM",
-   "start": 0.3,
-   "end": 0.575
+   "start": 0.0,
+   "end": 0.18
   },
   {
    "text": "GEBURTSTAG",
-   "start": 0.575,
-   "end": 1.165
+   "start": 0.18,
+   "end": 0.82
   },
   {
    "text": "BEKAM",
-   "start": 1.165,
-   "end": 1.53
+   "start": 0.82,
+   "end": 1.22
   },
   {
    "text": "ICH",
-   "start": 1.53,
-   "end": 1.805
+   "start": 1.22,
+   "end": 1.34
   },
   {
    "text": "EIN",
-   "start": 1.805,
-   "end": 2.08
+   "start": 1.34,
+   "end": 1.52
   },
   {
    "text": "ALTES",
-   "start": 2.08,
-   "end": 2.445
+   "start": 1.52,
+   "end": 2.02
   },
   {
    "text": "PUPPENHAUS.",
-   "start": 2.445,
-   "end": 3.53
+   "start": 2.02,
+   "end": 3.07
   },
   {
    "text": "ES",
-   "start": 3.53,
-   "end": 3.76
+   "start": 3.2,
+   "end": 3.38
   },
   {
    "text": "SAH",
-   "start": 3.76,
-   "end": 4.035
+   "start": 3.38,
+   "end": 3.56
   },
   {
    "text": "GENAUSO",
-   "start": 4.035,
-   "end": 4.49
+   "start": 3.56,
+   "end": 3.88
   },
   {
    "text": "AUS",
-   "start": 4.49,
-   "end": 4.765
+   "start": 3.88,
+   "end": 4.5
   },
   {
    "text": "WIE",
-   "start": 4.765,
-   "end": 5.04
+   "start": 4.5,
+   "end": 4.62
   },
   {
    "text": "UNSER",
-   "start": 5.04,
-   "end": 5.405
+   "start": 4.62,
+   "end": 4.88
   },
   {
    "text": "ECHTES",
-   "start": 5.405,
-   "end": 5.815
+   "start": 4.88,
+   "end": 5.34
   },
   {
    "text": "HAUS.",
-   "start": 5.815,
-   "end": 6.63
+   "start": 5.34,
+   "end": 5.99
   },
   {
    "text": "DARIN",
-   "start": 6.63,
-   "end": 6.995
+   "start": 6.16,
+   "end": 6.48
   },
   {
    "text": "LAGEN",
-   "start": 6.995,
-   "end": 7.36
+   "start": 6.48,
+   "end": 6.68
   },
   {
    "text": "DREI",
-   "start": 7.36,
-   "end": 7.68
+   "start": 6.68,
+   "end": 7.0
   },
   {
    "text": "PUPPEN:",
-   "start": 7.68,
-   "end": 8.435
+   "start": 7.0,
+   "end": 7.88
   },
   {
    "text": "MAMA,",
-   "start": 8.435,
-   "end": 8.8
+   "start": 7.88,
+   "end": 8.46
   },
   {
    "text": "PAPA",
-   "start": 8.8,
+   "start": 8.46,
+   "end": 8.6
+  },
+  {
+   "text": "UND",
+   "start": 8.6,
    "end": 9.12
   },
   {
-   "text": "UND",
-   "start": 9.12,
-   "end": 9.395
-  },
-  {
    "text": "ICH.",
-   "start": 9.395,
-   "end": 10.165
+   "start": 9.12,
+   "end": 9.83
   },
   {
    "text": "NACHTS",
-   "start": 10.165,
-   "end": 10.575
+   "start": 9.98,
+   "end": 10.48
   },
   {
    "text": "LIEF",
-   "start": 10.575,
-   "end": 10.895
+   "start": 10.48,
+   "end": 10.64
   },
   {
    "text": "DIE",
-   "start": 10.895,
-   "end": 11.17
+   "start": 10.64,
+   "end": 10.8
   },
   {
    "text": "PAPA-PUPPE",
-   "start": 11.17,
-   "end": 11.76
+   "start": 10.8,
+   "end": 11.44
   },
   {
    "text": "PLÖTZLICH",
-   "start": 11.76,
-   "end": 12.305
+   "start": 11.44,
+   "end": 11.82
   },
   {
    "text": "IN",
-   "start": 12.305,
-   "end": 12.535
+   "start": 11.82,
+   "end": 12.06
   },
   {
    "text": "DIE",
-   "start": 12.535,
-   "end": 12.81
+   "start": 12.06,
+   "end": 12.18
   },
   {
    "text": "KÜCHE.",
-   "start": 12.81,
-   "end": 13.67
+   "start": 12.18,
+   "end": 12.97
   },
   {
    "text": "SEKUNDEN",
-   "start": 13.67,
-   "end": 14.17
+   "start": 13.04,
+   "end": 13.54
   },
   {
    "text": "SPÄTER",
-   "start": 14.17,
-   "end": 14.58
+   "start": 13.54,
+   "end": 13.94
   },
   {
    "text": "HÖRTE",
-   "start": 14.58,
-   "end": 14.945
+   "start": 13.94,
+   "end": 14.46
   },
   {
    "text": "ICH",
-   "start": 14.945,
-   "end": 15.22
+   "start": 14.46,
+   "end": 14.58
   },
   {
    "text": "PAPA",
-   "start": 15.22,
-   "end": 15.54
+   "start": 14.58,
+   "end": 14.82
   },
   {
    "text": "UNTEN",
-   "start": 15.54,
-   "end": 15.905
+   "start": 14.82,
+   "end": 15.14
   },
   {
    "text": "AM",
-   "start": 15.905,
-   "end": 16.135
+   "start": 15.14,
+   "end": 15.38
   },
   {
    "text": "KÜHLSCHRANK.",
-   "start": 16.135,
-   "end": 17.265
+   "start": 15.38,
+   "end": 16.45
   },
   {
    "text": "DANN",
-   "start": 17.265,
-   "end": 17.585
+   "start": 16.52,
+   "end": 16.78
   },
   {
    "text": "ENTDECKTE",
-   "start": 17.585,
-   "end": 18.13
+   "start": 16.78,
+   "end": 17.42
   },
   {
    "text": "ICH",
-   "start": 18.13,
-   "end": 18.405
+   "start": 17.42,
+   "end": 17.52
   },
   {
    "text": "EINE",
-   "start": 18.405,
-   "end": 18.725
+   "start": 17.52,
+   "end": 17.74
   },
   {
    "text": "VIERTE",
-   "start": 18.725,
-   "end": 19.135
+   "start": 17.74,
+   "end": 18.14
   },
   {
    "text": "PUPPE.",
-   "start": 19.135,
-   "end": 19.995
+   "start": 18.14,
+   "end": 18.99
   },
   {
    "text": "SIE",
-   "start": 19.995,
-   "end": 20.27
+   "start": 19.0,
+   "end": 19.18
   },
   {
    "text": "STAND",
-   "start": 20.27,
-   "end": 20.635
+   "start": 19.18,
+   "end": 19.52
   },
   {
    "text": "IN",
-   "start": 20.635,
-   "end": 20.865
+   "start": 19.52,
+   "end": 20.12
   },
   {
    "text": "MEINEM",
-   "start": 20.865,
-   "end": 21.275
+   "start": 20.12,
+   "end": 20.4
   },
   {
    "text": "KLEIDERSCHRANK.",
-   "start": 21.275,
-   "end": 22.54
+   "start": 20.4,
+   "end": 21.65
   },
   {
    "text": "LANGSAM",
-   "start": 22.54,
-   "end": 22.995
+   "start": 21.74,
+   "end": 22.14
   },
   {
    "text": "DREHTE",
-   "start": 22.995,
-   "end": 23.405
+   "start": 22.14,
+   "end": 22.52
   },
   {
    "text": "ICH",
-   "start": 23.405,
-   "end": 23.68
+   "start": 22.52,
+   "end": 22.68
   },
   {
    "text": "MICH",
-   "start": 23.68,
-   "end": 24.0
+   "start": 22.68,
+   "end": 22.82
   },
   {
    "text": "ZU",
-   "start": 24.0,
-   "end": 24.23
+   "start": 22.82,
+   "end": 23.04
   },
   {
    "text": "MEINEM",
-   "start": 24.23,
-   "end": 24.64
+   "start": 23.04,
+   "end": 23.2
   },
   {
    "text": "ECHTEN",
-   "start": 24.64,
-   "end": 25.05
+   "start": 23.2,
+   "end": 23.6
   },
   {
    "text": "SCHRANK",
-   "start": 25.05,
-   "end": 25.505
+   "start": 23.6,
+   "end": 23.98
   },
   {
    "text": "UM.",
-   "start": 25.505,
-   "end": 26.23
+   "start": 23.98,
+   "end": 24.67
   },
   {
    "text": "DIE",
-   "start": 26.23,
-   "end": 26.505
+   "start": 24.68,
+   "end": 24.84
   },
   {
    "text": "TÜR",
-   "start": 26.505,
-   "end": 26.78
+   "start": 24.84,
+   "end": 25.16
   },
   {
    "text": "GING",
-   "start": 26.78,
-   "end": 27.1
+   "start": 25.16,
+   "end": 25.36
   },
   {
    "text": "EINEN",
-   "start": 27.1,
-   "end": 27.465
+   "start": 25.36,
+   "end": 25.64
   },
   {
    "text": "SPALT",
-   "start": 27.465,
-   "end": 27.83
+   "start": 25.64,
+   "end": 26.02
   },
   {
    "text": "AUF.",
-   "start": 27.83,
-   "end": 28.6
+   "start": 26.02,
+   "end": 26.75
   },
   {
    "text": "ICH",
-   "start": 28.6,
-   "end": 28.875
+   "start": 26.8,
+   "end": 26.96
   },
   {
    "text": "PACKTE",
-   "start": 28.875,
-   "end": 29.285
+   "start": 26.96,
+   "end": 27.36
   },
   {
    "text": "DIE",
-   "start": 29.285,
-   "end": 29.56
+   "start": 27.36,
+   "end": 27.5
   },
   {
    "text": "PUPPE",
-   "start": 29.56,
-   "end": 29.925
+   "start": 27.5,
+   "end": 27.78
   },
   {
    "text": "UND",
-   "start": 29.925,
-   "end": 30.2
+   "start": 27.78,
+   "end": 27.92
   },
   {
    "text": "WARF",
-   "start": 30.2,
-   "end": 30.52
+   "start": 27.92,
+   "end": 28.24
   },
   {
    "text": "SIE",
-   "start": 30.52,
-   "end": 30.795
+   "start": 28.24,
+   "end": 28.34
   },
   {
    "text": "AUS",
-   "start": 30.795,
-   "end": 31.07
+   "start": 28.34,
+   "end": 28.48
   },
   {
    "text": "DEM",
-   "start": 31.07,
-   "end": 31.345
+   "start": 28.48,
+   "end": 28.62
   },
   {
    "text": "FENSTER.",
-   "start": 31.345,
-   "end": 32.295
+   "start": 28.62,
+   "end": 29.48
   },
   {
    "text": "DRAUSSEN",
-   "start": 32.295,
-   "end": 32.75
+   "start": 29.48,
+   "end": 29.9
   },
   {
    "text": "SCHRIE",
-   "start": 32.75,
-   "end": 33.16
+   "start": 29.9,
+   "end": 30.28
   },
   {
    "text": "JEMAND,",
-   "start": 33.16,
-   "end": 33.615
+   "start": 30.28,
+   "end": 30.6
   },
   {
    "text": "UND",
-   "start": 33.615,
-   "end": 33.89
+   "start": 30.6,
+   "end": 31.28
   },
   {
    "text": "MEIN",
-   "start": 33.89,
-   "end": 34.21
+   "start": 31.28,
+   "end": 31.46
   },
   {
    "text": "SCHRANK",
-   "start": 34.21,
-   "end": 34.665
+   "start": 31.46,
+   "end": 31.74
   },
   {
    "text": "WAR",
-   "start": 34.665,
-   "end": 34.94
+   "start": 31.74,
+   "end": 31.92
   },
   {
    "text": "LEER.",
-   "start": 34.94,
-   "end": 35.755
+   "start": 31.92,
+   "end": 32.59
   },
   {
    "text": "ERLEICHTERT",
-   "start": 35.755,
-   "end": 36.39
+   "start": 32.66,
+   "end": 33.24
   },
   {
    "text": "SCHAUTE",
-   "start": 36.39,
-   "end": 36.845
+   "start": 33.24,
+   "end": 33.62
   },
   {
    "text": "ICH",
-   "start": 36.845,
-   "end": 37.12
+   "start": 33.62,
+   "end": 33.76
   },
   {
    "text": "WIEDER",
-   "start": 37.12,
-   "end": 37.53
+   "start": 33.76,
+   "end": 33.94
   },
   {
    "text": "INS",
-   "start": 37.53,
-   "end": 37.805
+   "start": 33.94,
+   "end": 34.1
   },
   {
    "text": "PUPPENHAUS.",
-   "start": 37.805,
-   "end": 38.89
+   "start": 34.1,
+   "end": 35.15
   },
   {
    "text": "DIE",
-   "start": 38.89,
-   "end": 39.165
+   "start": 35.22,
+   "end": 35.34
   },
   {
    "text": "KLEINE",
-   "start": 39.165,
-   "end": 39.575
+   "start": 35.34,
+   "end": 35.64
   },
   {
    "text": "PUPPE",
-   "start": 39.575,
-   "end": 39.94
+   "start": 35.64,
+   "end": 36.1
   },
   {
    "text": "VON",
-   "start": 39.94,
-   "end": 40.215
+   "start": 36.1,
+   "end": 36.24
   },
   {
    "text": "MIR",
-   "start": 40.215,
-   "end": 40.49
+   "start": 36.24,
+   "end": 36.44
   },
   {
    "text": "STARRTE",
-   "start": 40.49,
-   "end": 40.945
+   "start": 36.44,
+   "end": 36.92
   },
   {
    "text": "NACH",
-   "start": 40.945,
-   "end": 41.265
+   "start": 36.92,
+   "end": 37.04
   },
   {
    "text": "OBEN.",
-   "start": 41.265,
-   "end": 42.08
+   "start": 37.04,
+   "end": 37.81
   },
   {
    "text": "DA",
-   "start": 42.08,
-   "end": 42.31
+   "start": 37.88,
+   "end": 38.04
   },
   {
    "text": "HOB",
-   "start": 42.31,
-   "end": 42.585
+   "start": 38.04,
+   "end": 38.22
   },
   {
    "text": "JEMAND",
-   "start": 42.585,
-   "end": 42.995
+   "start": 38.22,
+   "end": 38.48
   },
   {
    "text": "DAS",
-   "start": 42.995,
-   "end": 43.27
+   "start": 38.48,
+   "end": 38.78
   },
   {
    "text": "DACH",
-   "start": 43.27,
-   "end": 43.59
+   "start": 38.78,
+   "end": 39.18
   },
   {
    "text": "VON",
-   "start": 43.59,
-   "end": 43.865
+   "start": 39.18,
+   "end": 39.56
   },
   {
    "text": "UNSEREM",
-   "start": 43.865,
-   "end": 44.32
+   "start": 39.56,
+   "end": 39.88
   },
   {
    "text": "HAUS",
-   "start": 44.32,
-   "end": 44.64
+   "start": 39.88,
+   "end": 40.26
   },
   {
    "text": "AB.",
-   "start": 44.64,
-   "end": 45.365
+   "start": 40.26,
+   "end": 40.97
   }
  ],
  "scenes": [
   {
    "start": 0.0,
-   "end": 3.48
+   "end": 3.15
   },
   {
-   "start": 3.48,
-   "end": 6.58
+   "start": 3.15,
+   "end": 6.11
   },
   {
-   "start": 6.58,
-   "end": 10.115
+   "start": 6.11,
+   "end": 9.93
   },
   {
-   "start": 10.115,
-   "end": 13.62
+   "start": 9.93,
+   "end": 12.99
   },
   {
-   "start": 13.62,
-   "end": 17.215
+   "start": 12.99,
+   "end": 16.47
   },
   {
-   "start": 17.215,
-   "end": 19.945
+   "start": 16.47,
+   "end": 18.95
   },
   {
-   "start": 19.945,
-   "end": 22.49
+   "start": 18.95,
+   "end": 21.69
   },
   {
-   "start": 22.49,
-   "end": 26.18
+   "start": 21.69,
+   "end": 24.63
   },
   {
-   "start": 26.18,
-   "end": 28.55
+   "start": 24.63,
+   "end": 26.75
   },
   {
-   "start": 28.55,
-   "end": 32.245
+   "start": 26.75,
+   "end": 29.43
   },
   {
-   "start": 32.245,
-   "end": 35.705
+   "start": 29.43,
+   "end": 32.61
   },
   {
-   "start": 35.705,
-   "end": 38.84
+   "start": 32.61,
+   "end": 35.17
   },
   {
-   "start": 38.84,
-   "end": 42.03
+   "start": 35.17,
+   "end": 37.83
   },
   {
-   "start": 42.03,
-   "end": 47.365
+   "start": 37.83,
+   "end": 42.6
   }
  ]
 }
