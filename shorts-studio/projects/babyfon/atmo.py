@@ -35,8 +35,9 @@ def hum(a, b, g, beat=0.5):
 
 
 def hiss(a, b, g):
-    k = tone(b - a)
-    T.fx(a, T.band(len(k) / R, 1200, 5000)[: len(k)] * np.minimum(1, np.minimum(k, k[-1] - k) * 40), g)
+    x = T.band(b - a, 1200, 5000)
+    k = np.arange(len(x)) / R
+    T.fx(a, x * np.minimum(1, np.minimum(k, k[-1] - k) * 40), g)
 
 
 def creak(when, length, g, f0=170, f1=300):

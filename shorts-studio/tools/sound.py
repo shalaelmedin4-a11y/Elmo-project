@@ -80,6 +80,13 @@ class Track:
         k = np.arange(n) / R
         self.fx(when, self.band(length, 1400, 9500) * (e + 0.1) * np.minimum(1, np.minimum(k, length - k) * 25), g)
 
+    def creak(self, when, length, g, f0=170, f1=300):
+        """Holz knarrt: Tür, Stufe, Schrank"""
+        k = np.arange(int(length * R)) / R
+        ph = np.cumsum(f0 + (f1 - f0) * k / length + 40 * np.sin(2 * np.pi * 6 * k)) / R
+        x = low(((ph * 0.4 % 1) < 0.12) * np.sin(2 * np.pi * ph * 5), 3400)
+        self.fx(when, x * np.sin(np.pi * k / length) ** 0.6, g)
+
     def env(self, pts):
         return np.interp(self.t, [p[0] for p in pts], [p[1] for p in pts])
 
