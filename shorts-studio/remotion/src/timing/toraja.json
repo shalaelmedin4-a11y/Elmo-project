@@ -1,1012 +1,1012 @@
 {
  "fps": 30,
- "duration": 78.43,
- "audio": null,
+ "duration": 76.14,
+ "audio": "toraja/voice.mp3",
  "music": null,
  "words": [
   {
    "text": "Wo",
-   "start": 0.3,
-   "end": 0.53
+   "start": 0.0,
+   "end": 0.36
   },
   {
    "text": "wirst",
-   "start": 0.53,
-   "end": 0.895
+   "start": 0.36,
+   "end": 0.6
   },
   {
    "text": "du",
-   "start": 0.895,
-   "end": 1.125
+   "start": 0.6,
+   "end": 0.74
   },
   {
    "text": "diesmal",
-   "start": 1.125,
-   "end": 1.58
+   "start": 0.74,
+   "end": 1.18
   },
   {
    "text": "geboren?",
-   "start": 1.58,
-   "end": 2.53
+   "start": 1.18,
+   "end": 2.05
   },
   {
    "text": "Indonesien.",
-   "start": 2.53,
-   "end": 3.465
+   "start": 2.46,
+   "end": 3.55
   },
   {
    "text": "Das",
-   "start": 3.465,
-   "end": 3.74
+   "start": 3.72,
+   "end": 3.86
   },
   {
    "text": "Hochland",
-   "start": 3.74,
-   "end": 4.24
+   "start": 3.86,
+   "end": 4.34
   },
   {
    "text": "von",
-   "start": 4.24,
-   "end": 4.515
+   "start": 4.34,
+   "end": 4.56
   },
   {
    "text": "Toraja.",
-   "start": 4.515,
-   "end": 5.42
+   "start": 4.56,
+   "end": 5.53
   },
   {
    "text": "Du",
-   "start": 5.42,
-   "end": 5.65
+   "start": 5.9,
+   "end": 5.92
   },
   {
    "text": "bist",
-   "start": 5.65,
-   "end": 5.97
+   "start": 5.92,
+   "end": 6.12
   },
   {
    "text": "sieben,",
-   "start": 5.97,
-   "end": 6.425
+   "start": 6.12,
+   "end": 6.58
   },
   {
    "text": "und",
-   "start": 6.425,
-   "end": 6.7
+   "start": 6.58,
+   "end": 7.08
   },
   {
    "text": "Opa",
-   "start": 6.7,
-   "end": 6.975
+   "start": 7.08,
+   "end": 7.56
   },
   {
    "text": "liegt",
-   "start": 6.975,
-   "end": 7.34
+   "start": 7.56,
+   "end": 7.76
   },
   {
    "text": "im",
-   "start": 7.34,
-   "end": 7.57
+   "start": 7.76,
+   "end": 7.94
   },
   {
    "text": "Nebenzimmer.",
-   "start": 7.57,
-   "end": 8.7
+   "start": 7.94,
+   "end": 8.97
   },
   {
    "text": "Mama",
-   "start": 8.7,
-   "end": 9.02
+   "start": 9.08,
+   "end": 9.3
   },
   {
    "text": "bringt",
-   "start": 9.02,
-   "end": 9.43
+   "start": 9.3,
+   "end": 9.62
   },
   {
    "text": "ihm",
-   "start": 9.43,
-   "end": 9.705
+   "start": 9.62,
+   "end": 9.8
   },
   {
    "text": "jeden",
-   "start": 9.705,
-   "end": 10.07
+   "start": 9.8,
+   "end": 10.04
   },
   {
    "text": "Tag",
-   "start": 10.07,
-   "end": 10.345
+   "start": 10.04,
+   "end": 10.34
   },
   {
    "text": "Reis",
-   "start": 10.345,
-   "end": 10.665
+   "start": 10.34,
+   "end": 10.82
   },
   {
    "text": "und",
-   "start": 10.665,
-   "end": 10.94
+   "start": 10.82,
+   "end": 10.96
   },
   {
    "text": "Kaffee.",
-   "start": 10.94,
-   "end": 11.845
+   "start": 10.96,
+   "end": 11.82
   },
   {
    "text": "Sie",
-   "start": 11.845,
-   "end": 12.12
+   "start": 11.82,
+   "end": 12.02
   },
   {
    "text": "sagt:",
-   "start": 12.12,
-   "end": 12.785
+   "start": 12.02,
+   "end": 12.77
   },
   {
    "text": "Sei",
-   "start": 12.785,
-   "end": 13.06
+   "start": 12.78,
+   "end": 12.86
   },
   {
    "text": "leise,",
-   "start": 13.06,
-   "end": 13.47
+   "start": 12.86,
+   "end": 13.73
   },
   {
    "text": "Opa",
-   "start": 13.47,
-   "end": 13.745
+   "start": 13.74,
+   "end": 14.0
   },
   {
    "text": "ist",
-   "start": 13.745,
-   "end": 14.02
+   "start": 14.0,
+   "end": 14.18
   },
   {
    "text": "krank.",
-   "start": 14.02,
-   "end": 14.88
+   "start": 14.18,
+   "end": 14.99
   },
   {
    "text": "Aber",
-   "start": 14.88,
-   "end": 15.2
+   "start": 15.06,
+   "end": 15.32
   },
   {
    "text": "der",
-   "start": 15.2,
-   "end": 15.475
+   "start": 15.32,
+   "end": 15.6
   },
   {
    "text": "Teller",
-   "start": 15.475,
-   "end": 15.885
+   "start": 15.6,
+   "end": 16.0
   },
   {
    "text": "bleibt",
-   "start": 15.885,
-   "end": 16.295
+   "start": 16.0,
+   "end": 16.22
   },
   {
    "text": "jeden",
-   "start": 16.295,
-   "end": 16.66
+   "start": 16.22,
+   "end": 16.56
   },
   {
    "text": "Abend",
-   "start": 16.66,
-   "end": 17.025
+   "start": 16.56,
+   "end": 16.9
   },
   {
    "text": "voll.",
-   "start": 17.025,
-   "end": 17.84
+   "start": 16.9,
+   "end": 17.76
   },
   {
    "text": "Denn",
-   "start": 17.84,
-   "end": 18.16
+   "start": 17.76,
+   "end": 17.94
   },
   {
    "text": "Opa",
-   "start": 18.16,
-   "end": 18.435
+   "start": 17.94,
+   "end": 18.36
   },
   {
    "text": "atmet",
-   "start": 18.435,
-   "end": 18.8
+   "start": 18.36,
+   "end": 19.28
   },
   {
    "text": "seit",
-   "start": 18.8,
-   "end": 19.12
+   "start": 19.28,
+   "end": 19.54
   },
   {
    "text": "zwei",
-   "start": 19.12,
-   "end": 19.44
+   "start": 19.54,
+   "end": 19.86
   },
   {
    "text": "Jahren",
-   "start": 19.44,
-   "end": 19.85
+   "start": 19.86,
+   "end": 20.18
   },
   {
    "text": "nicht",
-   "start": 19.85,
-   "end": 20.215
+   "start": 20.18,
+   "end": 20.44
   },
   {
    "text": "mehr.",
-   "start": 20.215,
-   "end": 21.03
+   "start": 20.44,
+   "end": 21.11
   },
   {
    "text": "Hier",
-   "start": 21.03,
-   "end": 21.35
+   "start": 21.26,
+   "end": 21.5
   },
   {
    "text": "ist",
-   "start": 21.35,
-   "end": 21.625
+   "start": 21.5,
+   "end": 21.72
   },
   {
    "text": "niemand",
-   "start": 21.625,
-   "end": 22.08
+   "start": 21.72,
+   "end": 22.02
   },
   {
    "text": "tot,",
-   "start": 22.08,
-   "end": 22.4
+   "start": 22.02,
+   "end": 22.56
   },
   {
    "text": "bevor",
-   "start": 22.4,
-   "end": 22.765
+   "start": 22.56,
+   "end": 22.8
   },
   {
    "text": "er",
-   "start": 22.765,
-   "end": 22.995
+   "start": 22.8,
+   "end": 23.0
   },
   {
    "text": "beerdigt",
-   "start": 22.995,
-   "end": 23.495
+   "start": 23.0,
+   "end": 23.4
   },
   {
    "text": "wird.",
-   "start": 23.495,
-   "end": 24.31
+   "start": 23.4,
+   "end": 24.15
   },
   {
    "text": "Und",
-   "start": 24.31,
-   "end": 24.585
+   "start": 24.2,
+   "end": 24.36
   },
   {
    "text": "für",
-   "start": 24.585,
-   "end": 24.86
+   "start": 24.36,
+   "end": 24.58
   },
   {
    "text": "die",
-   "start": 24.86,
-   "end": 25.135
+   "start": 24.58,
+   "end": 24.7
   },
   {
    "text": "Beerdigung",
-   "start": 25.135,
-   "end": 25.725
+   "start": 24.7,
+   "end": 25.24
   },
   {
    "text": "muss",
-   "start": 25.725,
-   "end": 26.045
+   "start": 25.24,
+   "end": 25.56
   },
   {
    "text": "deine",
-   "start": 26.045,
-   "end": 26.41
+   "start": 25.56,
+   "end": 25.76
   },
   {
    "text": "Familie",
-   "start": 26.41,
-   "end": 26.865
+   "start": 25.76,
+   "end": 26.24
   },
   {
    "text": "jahrelang",
-   "start": 26.865,
-   "end": 27.41
+   "start": 26.24,
+   "end": 26.98
   },
   {
    "text": "sparen.",
-   "start": 27.41,
-   "end": 28.315
+   "start": 26.98,
+   "end": 27.740000000000002
   },
   {
    "text": "Du",
-   "start": 28.315,
-   "end": 28.545
+   "start": 28.14,
+   "end": 28.26
   },
   {
    "text": "bist",
-   "start": 28.545,
-   "end": 28.865
+   "start": 28.26,
+   "end": 28.4
   },
   {
    "text": "zehn,",
-   "start": 28.865,
-   "end": 29.23
+   "start": 28.4,
+   "end": 29.14
   },
   {
    "text": "als",
-   "start": 29.23,
-   "end": 29.505
+   "start": 29.14,
+   "end": 29.26
   },
   {
    "text": "der",
-   "start": 29.505,
-   "end": 29.78
+   "start": 29.26,
+   "end": 29.46
   },
   {
    "text": "Büffel",
-   "start": 29.78,
-   "end": 30.19
+   "start": 29.46,
+   "end": 29.9
   },
   {
    "text": "endlich",
-   "start": 30.19,
-   "end": 30.645
+   "start": 29.9,
+   "end": 30.38
   },
   {
    "text": "da",
-   "start": 30.645,
-   "end": 30.875
+   "start": 30.38,
+   "end": 30.66
   },
   {
    "text": "ist.",
-   "start": 30.875,
-   "end": 31.645
+   "start": 30.66,
+   "end": 31.34
   },
   {
    "text": "Erst",
-   "start": 31.645,
-   "end": 31.965
+   "start": 31.34,
+   "end": 31.6
   },
   {
    "text": "wenn",
-   "start": 31.965,
-   "end": 32.285
+   "start": 31.6,
+   "end": 31.86
   },
   {
    "text": "er",
-   "start": 32.285,
-   "end": 32.515
+   "start": 31.86,
+   "end": 32.0
   },
   {
    "text": "fällt,",
-   "start": 32.515,
-   "end": 32.925
+   "start": 32.0,
+   "end": 32.8
   },
   {
    "text": "ist",
-   "start": 32.925,
-   "end": 33.2
+   "start": 32.8,
+   "end": 32.92
   },
   {
    "text": "Opa",
-   "start": 33.2,
-   "end": 33.475
+   "start": 32.92,
+   "end": 33.26
   },
   {
    "text": "wirklich",
-   "start": 33.475,
-   "end": 33.975
+   "start": 33.26,
+   "end": 33.64
   },
   {
    "text": "tot.",
-   "start": 33.975,
-   "end": 34.745
+   "start": 33.64,
+   "end": 34.41
   },
   {
    "text": "Dann",
-   "start": 34.745,
-   "end": 35.065
+   "start": 34.6,
+   "end": 34.78
   },
   {
    "text": "bekommt",
-   "start": 35.065,
-   "end": 35.52
+   "start": 34.78,
+   "end": 35.14
   },
   {
    "text": "er",
-   "start": 35.52,
-   "end": 35.75
+   "start": 35.14,
+   "end": 35.28
   },
   {
    "text": "ein",
-   "start": 35.75,
-   "end": 36.025
+   "start": 35.28,
+   "end": 35.46
   },
   {
    "text": "Grab,",
-   "start": 36.025,
-   "end": 36.39
+   "start": 35.46,
+   "end": 36.14
   },
   {
    "text": "hoch",
-   "start": 36.39,
-   "end": 36.71
+   "start": 36.14,
+   "end": 36.46
   },
   {
    "text": "oben",
-   "start": 36.71,
-   "end": 37.03
+   "start": 36.46,
+   "end": 36.82
   },
   {
    "text": "im",
-   "start": 37.03,
-   "end": 37.26
+   "start": 36.82,
+   "end": 37.06
   },
   {
    "text": "Felsen.",
-   "start": 37.26,
-   "end": 38.165
+   "start": 37.06,
+   "end": 38.0
   },
   {
    "text": "Davor",
-   "start": 38.165,
-   "end": 38.53
+   "start": 38.0,
+   "end": 38.28
   },
   {
    "text": "steht",
-   "start": 38.53,
-   "end": 38.895
+   "start": 38.28,
+   "end": 38.58
   },
   {
    "text": "eine",
-   "start": 38.895,
-   "end": 39.215
+   "start": 38.58,
+   "end": 38.86
   },
   {
    "text": "Holzfigur",
-   "start": 39.215,
-   "end": 39.76
+   "start": 38.86,
+   "end": 39.52
   },
   {
    "text": "mit",
-   "start": 39.76,
-   "end": 40.035
+   "start": 39.52,
+   "end": 39.7
   },
   {
    "text": "seinem",
-   "start": 40.035,
-   "end": 40.445
+   "start": 39.7,
+   "end": 39.92
   },
   {
    "text": "Gesicht.",
-   "start": 40.445,
-   "end": 41.395
+   "start": 39.92,
+   "end": 40.73
   },
   {
    "text": "Du",
-   "start": 41.395,
-   "end": 41.625
+   "start": 40.9,
+   "end": 41.06
   },
   {
    "text": "denkst,",
-   "start": 41.625,
-   "end": 42.08
+   "start": 41.06,
+   "end": 41.82
   },
   {
    "text": "jetzt",
-   "start": 42.08,
-   "end": 42.445
+   "start": 41.82,
+   "end": 42.02
   },
   {
    "text": "ist",
-   "start": 42.445,
-   "end": 42.72
+   "start": 42.02,
+   "end": 42.28
   },
   {
    "text": "es",
-   "start": 42.72,
-   "end": 42.95
+   "start": 42.28,
+   "end": 42.44
   },
   {
    "text": "vorbei.",
-   "start": 42.95,
-   "end": 43.855
+   "start": 42.44,
+   "end": 43.25
   },
   {
    "text": "Doch",
-   "start": 43.855,
-   "end": 44.175
+   "start": 43.4,
+   "end": 43.56
   },
   {
    "text": "mit",
-   "start": 44.175,
-   "end": 44.45
+   "start": 43.56,
+   "end": 43.76
   },
   {
    "text": "fünfzehn",
-   "start": 44.45,
-   "end": 44.95
+   "start": 43.76,
+   "end": 44.28
   },
   {
    "text": "öffnet",
-   "start": 44.95,
-   "end": 45.36
+   "start": 44.28,
+   "end": 44.84
   },
   {
    "text": "ihr",
-   "start": 45.36,
-   "end": 45.635
+   "start": 44.84,
+   "end": 45.04
   },
   {
    "text": "sein",
-   "start": 45.635,
-   "end": 45.955
+   "start": 45.04,
+   "end": 45.22
   },
   {
    "text": "Grab",
-   "start": 45.955,
-   "end": 46.275
+   "start": 45.22,
+   "end": 45.46
   },
   {
    "text": "wieder.",
-   "start": 46.275,
-   "end": 47.18
+   "start": 45.46,
+   "end": 46.21
   },
   {
    "text": "Ihr",
-   "start": 47.18,
-   "end": 47.455
+   "start": 46.34,
+   "end": 46.46
   },
   {
    "text": "holt",
-   "start": 47.455,
-   "end": 47.775
+   "start": 46.46,
+   "end": 46.78
   },
   {
    "text": "Opa",
-   "start": 47.775,
-   "end": 48.05
+   "start": 46.78,
+   "end": 47.02
   },
   {
    "text": "heraus",
-   "start": 48.05,
-   "end": 48.46
+   "start": 47.02,
+   "end": 47.44
   },
   {
    "text": "und",
-   "start": 48.46,
-   "end": 48.735
+   "start": 47.44,
+   "end": 47.82
   },
   {
    "text": "putzt",
-   "start": 48.735,
-   "end": 49.1
+   "start": 47.82,
+   "end": 48.24
   },
   {
    "text": "ihn",
-   "start": 49.1,
-   "end": 49.375
+   "start": 48.24,
+   "end": 48.44
   },
   {
    "text": "ganz",
-   "start": 49.375,
-   "end": 49.695
+   "start": 48.44,
+   "end": 48.72
   },
   {
    "text": "vorsichtig.",
-   "start": 49.695,
-   "end": 50.78
+   "start": 48.72,
+   "end": 49.87
   },
   {
    "text": "Er",
-   "start": 50.78,
-   "end": 51.01
+   "start": 50.02,
+   "end": 50.14
   },
   {
    "text": "bekommt",
-   "start": 51.01,
-   "end": 51.465
+   "start": 50.14,
+   "end": 50.42
   },
   {
    "text": "einen",
-   "start": 51.465,
-   "end": 51.83
+   "start": 50.42,
+   "end": 50.74
   },
   {
    "text": "neuen",
-   "start": 51.83,
-   "end": 52.195
+   "start": 50.74,
+   "end": 50.96
   },
   {
    "text": "Anzug",
-   "start": 52.195,
-   "end": 52.56
+   "start": 50.96,
+   "end": 51.46
   },
   {
    "text": "und",
-   "start": 52.56,
-   "end": 52.835
+   "start": 51.46,
+   "end": 51.86
   },
   {
    "text": "seine",
-   "start": 52.835,
-   "end": 53.2
+   "start": 51.86,
+   "end": 52.14
   },
   {
    "text": "alte",
-   "start": 53.2,
-   "end": 53.52
+   "start": 52.14,
+   "end": 52.44
   },
   {
    "text": "Brille.",
-   "start": 53.52,
-   "end": 54.425
+   "start": 52.44,
+   "end": 53.18
   },
   {
    "text": "Dann",
-   "start": 54.425,
-   "end": 54.745
+   "start": 53.18,
+   "end": 53.42
   },
   {
    "text": "stellt",
-   "start": 54.745,
-   "end": 55.155
+   "start": 53.42,
+   "end": 53.72
   },
   {
    "text": "Mama",
-   "start": 55.155,
-   "end": 55.475
+   "start": 53.72,
+   "end": 54.0
   },
   {
    "text": "ihn",
-   "start": 55.475,
-   "end": 55.75
+   "start": 54.0,
+   "end": 54.22
   },
   {
    "text": "neben",
-   "start": 55.75,
-   "end": 56.115
+   "start": 54.22,
+   "end": 54.46
   },
   {
    "text": "dich,",
-   "start": 56.115,
-   "end": 56.48
+   "start": 54.46,
+   "end": 55.14
   },
   {
    "text": "fürs",
-   "start": 56.48,
-   "end": 56.8
+   "start": 55.14,
+   "end": 55.4
   },
   {
    "text": "Familienfoto.",
-   "start": 56.8,
-   "end": 57.975
+   "start": 55.4,
+   "end": 56.54
   },
   {
    "text": "Viele",
-   "start": 57.975,
-   "end": 58.34
+   "start": 56.79,
+   "end": 57.08
   },
   {
    "text": "Jahre",
-   "start": 58.34,
-   "end": 58.705
+   "start": 57.08,
+   "end": 57.36
   },
   {
    "text": "später",
-   "start": 58.705,
-   "end": 59.115
+   "start": 57.36,
+   "end": 57.86
   },
   {
    "text": "liegst",
-   "start": 59.115,
-   "end": 59.525
+   "start": 57.86,
+   "end": 58.22
   },
   {
    "text": "du",
-   "start": 59.525,
-   "end": 59.755
+   "start": 58.22,
+   "end": 58.34
   },
   {
    "text": "selbst",
-   "start": 59.755,
-   "end": 60.165
+   "start": 58.34,
+   "end": 58.6
   },
   {
    "text": "im",
-   "start": 60.165,
-   "end": 60.395
+   "start": 58.6,
+   "end": 58.88
   },
   {
    "text": "Nebenzimmer.",
-   "start": 60.395,
-   "end": 61.525
+   "start": 58.88,
+   "end": 59.95
   },
   {
    "text": "Ein",
-   "start": 61.525,
-   "end": 61.8
+   "start": 60.0,
+   "end": 60.2
   },
   {
    "text": "kleines",
-   "start": 61.8,
-   "end": 62.255
+   "start": 60.2,
+   "end": 60.64
   },
   {
    "text": "Mädchen",
-   "start": 62.255,
-   "end": 62.71
+   "start": 60.64,
+   "end": 61.1
   },
   {
    "text": "bringt",
-   "start": 62.71,
-   "end": 63.12
+   "start": 61.1,
+   "end": 61.3
   },
   {
    "text": "dir",
-   "start": 63.12,
-   "end": 63.395
+   "start": 61.3,
+   "end": 61.48
   },
   {
    "text": "Reis",
-   "start": 63.395,
-   "end": 63.715
+   "start": 61.48,
+   "end": 61.94
   },
   {
    "text": "und",
-   "start": 63.715,
-   "end": 63.99
+   "start": 61.94,
+   "end": 62.14
   },
   {
    "text": "flüstert:",
-   "start": 63.99,
-   "end": 64.835
+   "start": 62.14,
+   "end": 63.07
   },
   {
    "text": "Opa",
-   "start": 64.835,
-   "end": 65.11
+   "start": 63.08,
+   "end": 63.44
   },
   {
    "text": "ist",
-   "start": 65.11,
-   "end": 65.385
+   "start": 63.44,
+   "end": 63.64
   },
   {
    "text": "nur",
-   "start": 65.385,
-   "end": 65.66
+   "start": 63.64,
+   "end": 63.84
   },
   {
    "text": "krank.",
-   "start": 65.66,
-   "end": 66.52
+   "start": 63.84,
+   "end": 64.73
   },
   {
    "text": "Das",
-   "start": 66.52,
-   "end": 66.795
+   "start": 64.8,
+   "end": 64.96
   },
   {
    "text": "ist",
-   "start": 66.795,
-   "end": 67.07
+   "start": 64.96,
+   "end": 65.14
   },
   {
    "text": "keine",
-   "start": 67.07,
-   "end": 67.435
+   "start": 65.14,
+   "end": 65.44
   },
   {
    "text": "Legende.",
-   "start": 67.435,
-   "end": 68.235
+   "start": 65.44,
+   "end": 66.43
   },
   {
    "text": "Manche",
-   "start": 68.235,
-   "end": 68.645
+   "start": 66.48,
+   "end": 66.82
   },
   {
    "text": "Dörfer",
-   "start": 68.645,
-   "end": 69.055
+   "start": 66.82,
+   "end": 67.16
   },
   {
    "text": "machen",
-   "start": 69.055,
-   "end": 69.465
+   "start": 67.16,
+   "end": 67.46
   },
   {
    "text": "das",
-   "start": 69.465,
-   "end": 69.74
+   "start": 67.46,
+   "end": 67.66
   },
   {
    "text": "bis",
-   "start": 69.74,
-   "end": 70.015
+   "start": 67.66,
+   "end": 67.8
   },
   {
    "text": "heute.",
-   "start": 70.015,
-   "end": 70.875
+   "start": 67.8,
+   "end": 68.65
   },
   {
    "text": "Für",
-   "start": 70.875,
-   "end": 71.15
+   "start": 68.74,
+   "end": 68.84
   },
   {
    "text": "die",
-   "start": 71.15,
-   "end": 71.425
+   "start": 68.84,
+   "end": 68.98
   },
   {
    "text": "Toraja",
-   "start": 71.425,
-   "end": 71.835
+   "start": 68.98,
+   "end": 69.46
   },
   {
    "text": "ist",
-   "start": 71.835,
-   "end": 72.11
+   "start": 69.46,
+   "end": 69.76
   },
   {
    "text": "das",
-   "start": 72.11,
-   "end": 72.385
+   "start": 69.76,
+   "end": 69.92
   },
   {
    "text": "nicht",
-   "start": 72.385,
-   "end": 72.75
+   "start": 69.92,
+   "end": 70.1
   },
   {
    "text": "gruselig,",
-   "start": 72.75,
-   "end": 73.295
+   "start": 70.1,
+   "end": 71.1
   },
   {
    "text": "sondern",
-   "start": 73.295,
-   "end": 73.75
+   "start": 71.1,
+   "end": 71.38
   },
   {
    "text": "Liebe.",
-   "start": 73.75,
-   "end": 74.61
+   "start": 71.38,
+   "end": 72.27
   },
   {
    "text": "Such",
-   "start": 74.61,
-   "end": 74.93
+   "start": 72.34,
+   "end": 72.6
   },
   {
    "text": "mal",
-   "start": 74.93,
-   "end": 75.205
+   "start": 72.6,
+   "end": 72.8
   },
   {
    "text": "nach:",
-   "start": 75.205,
-   "end": 75.87
+   "start": 72.8,
+   "end": 73.56
   },
   {
    "text": "Toraja",
-   "start": 75.87,
-   "end": 76.28
+   "start": 73.56,
+   "end": 74.12
   },
   {
    "text": "Ma'nene.",
-   "start": 76.28,
-   "end": 77.23
+   "start": 74.12,
+   "end": 75.05
   }
  ],
  "scenes": [
   {
    "start": 0.0,
-   "end": 2.48
+   "end": 2.41
   },
   {
-   "start": 2.48,
-   "end": 5.37
+   "start": 2.41,
+   "end": 5.85
   },
   {
-   "start": 5.37,
-   "end": 8.65
+   "start": 5.85,
+   "end": 9.03
   },
   {
-   "start": 8.65,
-   "end": 11.795
+   "start": 9.03,
+   "end": 11.77
   },
   {
-   "start": 11.795,
-   "end": 14.83
+   "start": 11.77,
+   "end": 15.01
   },
   {
-   "start": 14.83,
-   "end": 17.79
+   "start": 15.01,
+   "end": 17.71
   },
   {
-   "start": 17.79,
-   "end": 20.98
+   "start": 17.71,
+   "end": 21.21
   },
   {
-   "start": 20.98,
-   "end": 24.26
+   "start": 21.21,
+   "end": 24.15
   },
   {
-   "start": 24.26,
-   "end": 28.265
+   "start": 24.15,
+   "end": 28.09
   },
   {
-   "start": 28.265,
-   "end": 31.595
+   "start": 28.09,
+   "end": 31.29
   },
   {
-   "start": 31.595,
-   "end": 34.695
+   "start": 31.29,
+   "end": 34.55
   },
   {
-   "start": 34.695,
-   "end": 38.115
+   "start": 34.55,
+   "end": 37.95
   },
   {
-   "start": 38.115,
-   "end": 41.345
+   "start": 37.95,
+   "end": 40.85
   },
   {
-   "start": 41.345,
-   "end": 43.805
+   "start": 40.85,
+   "end": 43.35
   },
   {
-   "start": 43.805,
-   "end": 47.13
+   "start": 43.35,
+   "end": 46.29
   },
   {
-   "start": 47.13,
-   "end": 50.73
+   "start": 46.29,
+   "end": 49.97
   },
   {
-   "start": 50.73,
-   "end": 54.375
+   "start": 49.97,
+   "end": 53.13
   },
   {
-   "start": 54.375,
-   "end": 57.925
+   "start": 53.13,
+   "end": 56.74
   },
   {
-   "start": 57.925,
-   "end": 61.475
+   "start": 56.74,
+   "end": 59.95
   },
   {
-   "start": 61.475,
-   "end": 66.47
+   "start": 59.95,
+   "end": 64.75
   },
   {
-   "start": 66.47,
-   "end": 70.825
+   "start": 64.75,
+   "end": 68.69
   },
   {
-   "start": 70.825,
-   "end": 74.56
+   "start": 68.69,
+   "end": 72.29
   },
   {
-   "start": 74.56,
-   "end": 78.43
+   "start": 72.29,
+   "end": 76.14
   }
  ]
 }
