@@ -89,8 +89,8 @@ export const Bust: React.FC<{
       {body && (
         <Ink w={9}>
           <path d="M-52 120 H52 V290 H-52 Z" fill={c.sh} />
-          <path d="M-60 236 Q-210 260 -236 380 L-262 1200 H262 L236 380 Q210 260 60 236 Q0 300 -60 236 Z" fill={shirt} />
-          <path d="M96 246 Q210 262 236 380 L262 1200 H120 Q170 700 96 246 Z" fill={suit ? "#1a1b22" : c.sh2} stroke="none" />
+          <path d="M-60 236 Q-210 260 -236 380 L-262 1600 H262 L236 380 Q210 260 60 236 Q0 300 -60 236 Z" fill={shirt} />
+          <path d="M96 246 Q210 262 236 380 L262 1600 H120 Q170 800 96 246 Z" fill={suit ? "#1a1b22" : c.sh2} stroke="none" />
           {suit ? (
             <>
               <path d="M-60 236 L0 480 L60 236 Q0 300 -60 236 Z" fill="#e8e2d0" />
@@ -98,7 +98,7 @@ export const Bust: React.FC<{
               <path d="M-60 236 L-104 330 L0 500 L104 330 L60 236" fill="none" />
             </>
           ) : (
-            <path d="M-60 236 L-84 300 L-10 330 L0 286 L10 330 L84 300 L60 236 M0 330 V1200" fill="none" strokeWidth={7} />
+            <path d="M-60 236 L-84 300 L-10 330 L0 286 L10 330 L84 300 L60 236 M0 330 V1600" fill="none" strokeWidth={7} />
           )}
         </Ink>
       )}
