@@ -71,3 +71,31 @@ export const Subtitles: React.FC<{ words: Word[]; top?: number }> = ({ words, to
     </AbsoluteFill>
   );
 };
+
+/** Bis zu 3 Wörter, weiße Serifenschrift mit dunklem Rand, etwas unter der Mitte */
+export const SerifSubtitles: React.FC<{ words: Word[] }> = ({ words }) => {
+  const { fps } = useVideoConfig();
+  const t = useCurrentFrame() / fps;
+  const phrases = useMemo(() => {
+    const out: Phrase[] = [];
+    let cur: Word[] = [];
+    words.forEach((w, i) => {
+      cur.push(w);
+      const next = words[i + 1];
+      const len = cur.map((x) => x.text).join(" ").length;
+      if (!next || /[.,!?:]$/.test(w.text) || cur.length >= 3 || len + next.text.length > 17) {
+        out.push({ text: cur.map((x) => x.text).join(" "), start: cur[0].start, end: w.end });
+        cur = [];
+      }
+    });
+    for (let i = 0; i < out.length - 1; i++) out[i].end = Math.min(out[i + 1].start, out[i].end + 0.6);
+    return out;
+  }, [words]);
+  const p = phrases.find((x) => t >= x.start && t < x.end);
+  if (!p) return null;
+  return (
+    <AbsoluteFill>
+      <div style={{ position: "absolute", top: 1105, width: "100%", textAlign: "center", fontFamily: "EB Garamond", fontWeight: 700, fontSize: 92, lineHeight: 1, color: "#fffdf4", WebkitTextStroke: "14px #100c08", paintOrder: "stroke fill", whiteSpace: "nowrap", filter: "drop-shadow(0 5px 8px rgba(0,0,0,0.6))" }}>{p.text}</div>
+    </AbsoluteFill>
+  );
+};

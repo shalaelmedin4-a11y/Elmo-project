@@ -2,7 +2,7 @@ import React from "react";
 import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame } from "remotion";
 import { FocusX, ForceLandscape, Post, SceneProps } from "./kit";
 import { useVideoConfig } from "remotion";
-import { Subtitles } from "./Subtitles";
+import { SerifSubtitles, Subtitles } from "./Subtitles";
 
 export type Timing = {
   fps: number;
@@ -21,6 +21,8 @@ export type Project = {
   focus: number[];
   /** Szenen sind nativ im Hochformat gezeichnet */
   portrait?: boolean;
+  /** Ruhige Serifen-Untertitel (1-3 Wörter) ab dieser Szene statt der großen Einzelwörter */
+  serifFrom?: number;
 };
 
 const SceneHost: React.FC<{ S: React.FC<SceneProps>; dur: number }> = ({ S, dur }) => {
@@ -70,7 +72,7 @@ export const Story: React.FC<{ project: Project }> = ({ project }) => {
         );
       })}
       <PostHost />
-      <Subtitles words={T.words} top={fit ? Math.round(FIT_TOP + (width * 9) / 16 + height * 0.06) : undefined} />
+      {project.serifFrom !== undefined ? <SerifSubtitles words={T.words.filter((w) => w.start >= T.scenes[project.serifFrom!].start)} /> : <Subtitles words={T.words} top={fit ? Math.round(FIT_TOP + (width * 9) / 16 + height * 0.06) : undefined} />}
       {T.audio && <Audio src={staticFile(T.audio)} />}
       {T.music && <Audio src={staticFile(T.music)} volume={0.1} loop />}
     </AbsoluteFill>

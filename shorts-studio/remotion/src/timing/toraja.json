@@ -1,0 +1,1012 @@
+{
+ "fps": 30,
+ "duration": 78.43,
+ "audio": null,
+ "music": null,
+ "words": [
+  {
+   "text": "Wo",
+   "start": 0.3,
+   "end": 0.53
+  },
+  {
+   "text": "wirst",
+   "start": 0.53,
+   "end": 0.895
+  },
+  {
+   "text": "du",
+   "start": 0.895,
+   "end": 1.125
+  },
+  {
+   "text": "diesmal",
+   "start": 1.125,
+   "end": 1.58
+  },
+  {
+   "text": "geboren?",
+   "start": 1.58,
+   "end": 2.53
+  },
+  {
+   "text": "Indonesien.",
+   "start": 2.53,
+   "end": 3.465
+  },
+  {
+   "text": "Das",
+   "start": 3.465,
+   "end": 3.74
+  },
+  {
+   "text": "Hochland",
+   "start": 3.74,
+   "end": 4.24
+  },
+  {
+   "text": "von",
+   "start": 4.24,
+   "end": 4.515
+  },
+  {
+   "text": "Toraja.",
+   "start": 4.515,
+   "end": 5.42
+  },
+  {
+   "text": "Du",
+   "start": 5.42,
+   "end": 5.65
+  },
+  {
+   "text": "bist",
+   "start": 5.65,
+   "end": 5.97
+  },
+  {
+   "text": "sieben,",
+   "start": 5.97,
+   "end": 6.425
+  },
+  {
+   "text": "und",
+   "start": 6.425,
+   "end": 6.7
+  },
+  {
+   "text": "Opa",
+   "start": 6.7,
+   "end": 6.975
+  },
+  {
+   "text": "liegt",
+   "start": 6.975,
+   "end": 7.34
+  },
+  {
+   "text": "im",
+   "start": 7.34,
+   "end": 7.57
+  },
+  {
+   "text": "Nebenzimmer.",
+   "start": 7.57,
+   "end": 8.7
+  },
+  {
+   "text": "Mama",
+   "start": 8.7,
+   "end": 9.02
+  },
+  {
+   "text": "bringt",
+   "start": 9.02,
+   "end": 9.43
+  },
+  {
+   "text": "ihm",
+   "start": 9.43,
+   "end": 9.705
+  },
+  {
+   "text": "jeden",
+   "start": 9.705,
+   "end": 10.07
+  },
+  {
+   "text": "Tag",
+   "start": 10.07,
+   "end": 10.345
+  },
+  {
+   "text": "Reis",
+   "start": 10.345,
+   "end": 10.665
+  },
+  {
+   "text": "und",
+   "start": 10.665,
+   "end": 10.94
+  },
+  {
+   "text": "Kaffee.",
+   "start": 10.94,
+   "end": 11.845
+  },
+  {
+   "text": "Sie",
+   "start": 11.845,
+   "end": 12.12
+  },
+  {
+   "text": "sagt:",
+   "start": 12.12,
+   "end": 12.785
+  },
+  {
+   "text": "Sei",
+   "start": 12.785,
+   "end": 13.06
+  },
+  {
+   "text": "leise,",
+   "start": 13.06,
+   "end": 13.47
+  },
+  {
+   "text": "Opa",
+   "start": 13.47,
+   "end": 13.745
+  },
+  {
+   "text": "ist",
+   "start": 13.745,
+   "end": 14.02
+  },
+  {
+   "text": "krank.",
+   "start": 14.02,
+   "end": 14.88
+  },
+  {
+   "text": "Aber",
+   "start": 14.88,
+   "end": 15.2
+  },
+  {
+   "text": "der",
+   "start": 15.2,
+   "end": 15.475
+  },
+  {
+   "text": "Teller",
+   "start": 15.475,
+   "end": 15.885
+  },
+  {
+   "text": "bleibt",
+   "start": 15.885,
+   "end": 16.295
+  },
+  {
+   "text": "jeden",
+   "start": 16.295,
+   "end": 16.66
+  },
+  {
+   "text": "Abend",
+   "start": 16.66,
+   "end": 17.025
+  },
+  {
+   "text": "voll.",
+   "start": 17.025,
+   "end": 17.84
+  },
+  {
+   "text": "Denn",
+   "start": 17.84,
+   "end": 18.16
+  },
+  {
+   "text": "Opa",
+   "start": 18.16,
+   "end": 18.435
+  },
+  {
+   "text": "atmet",
+   "start": 18.435,
+   "end": 18.8
+  },
+  {
+   "text": "seit",
+   "start": 18.8,
+   "end": 19.12
+  },
+  {
+   "text": "zwei",
+   "start": 19.12,
+   "end": 19.44
+  },
+  {
+   "text": "Jahren",
+   "start": 19.44,
+   "end": 19.85
+  },
+  {
+   "text": "nicht",
+   "start": 19.85,
+   "end": 20.215
+  },
+  {
+   "text": "mehr.",
+   "start": 20.215,
+   "end": 21.03
+  },
+  {
+   "text": "Hier",
+   "start": 21.03,
+   "end": 21.35
+  },
+  {
+   "text": "ist",
+   "start": 21.35,
+   "end": 21.625
+  },
+  {
+   "text": "niemand",
+   "start": 21.625,
+   "end": 22.08
+  },
+  {
+   "text": "tot,",
+   "start": 22.08,
+   "end": 22.4
+  },
+  {
+   "text": "bevor",
+   "start": 22.4,
+   "end": 22.765
+  },
+  {
+   "text": "er",
+   "start": 22.765,
+   "end": 22.995
+  },
+  {
+   "text": "beerdigt",
+   "start": 22.995,
+   "end": 23.495
+  },
+  {
+   "text": "wird.",
+   "start": 23.495,
+   "end": 24.31
+  },
+  {
+   "text": "Und",
+   "start": 24.31,
+   "end": 24.585
+  },
+  {
+   "text": "für",
+   "start": 24.585,
+   "end": 24.86
+  },
+  {
+   "text": "die",
+   "start": 24.86,
+   "end": 25.135
+  },
+  {
+   "text": "Beerdigung",
+   "start": 25.135,
+   "end": 25.725
+  },
+  {
+   "text": "muss",
+   "start": 25.725,
+   "end": 26.045
+  },
+  {
+   "text": "deine",
+   "start": 26.045,
+   "end": 26.41
+  },
+  {
+   "text": "Familie",
+   "start": 26.41,
+   "end": 26.865
+  },
+  {
+   "text": "jahrelang",
+   "start": 26.865,
+   "end": 27.41
+  },
+  {
+   "text": "sparen.",
+   "start": 27.41,
+   "end": 28.315
+  },
+  {
+   "text": "Du",
+   "start": 28.315,
+   "end": 28.545
+  },
+  {
+   "text": "bist",
+   "start": 28.545,
+   "end": 28.865
+  },
+  {
+   "text": "zehn,",
+   "start": 28.865,
+   "end": 29.23
+  },
+  {
+   "text": "als",
+   "start": 29.23,
+   "end": 29.505
+  },
+  {
+   "text": "der",
+   "start": 29.505,
+   "end": 29.78
+  },
+  {
+   "text": "Büffel",
+   "start": 29.78,
+   "end": 30.19
+  },
+  {
+   "text": "endlich",
+   "start": 30.19,
+   "end": 30.645
+  },
+  {
+   "text": "da",
+   "start": 30.645,
+   "end": 30.875
+  },
+  {
+   "text": "ist.",
+   "start": 30.875,
+   "end": 31.645
+  },
+  {
+   "text": "Erst",
+   "start": 31.645,
+   "end": 31.965
+  },
+  {
+   "text": "wenn",
+   "start": 31.965,
+   "end": 32.285
+  },
+  {
+   "text": "er",
+   "start": 32.285,
+   "end": 32.515
+  },
+  {
+   "text": "fällt,",
+   "start": 32.515,
+   "end": 32.925
+  },
+  {
+   "text": "ist",
+   "start": 32.925,
+   "end": 33.2
+  },
+  {
+   "text": "Opa",
+   "start": 33.2,
+   "end": 33.475
+  },
+  {
+   "text": "wirklich",
+   "start": 33.475,
+   "end": 33.975
+  },
+  {
+   "text": "tot.",
+   "start": 33.975,
+   "end": 34.745
+  },
+  {
+   "text": "Dann",
+   "start": 34.745,
+   "end": 35.065
+  },
+  {
+   "text": "bekommt",
+   "start": 35.065,
+   "end": 35.52
+  },
+  {
+   "text": "er",
+   "start": 35.52,
+   "end": 35.75
+  },
+  {
+   "text": "ein",
+   "start": 35.75,
+   "end": 36.025
+  },
+  {
+   "text": "Grab,",
+   "start": 36.025,
+   "end": 36.39
+  },
+  {
+   "text": "hoch",
+   "start": 36.39,
+   "end": 36.71
+  },
+  {
+   "text": "oben",
+   "start": 36.71,
+   "end": 37.03
+  },
+  {
+   "text": "im",
+   "start": 37.03,
+   "end": 37.26
+  },
+  {
+   "text": "Felsen.",
+   "start": 37.26,
+   "end": 38.165
+  },
+  {
+   "text": "Davor",
+   "start": 38.165,
+   "end": 38.53
+  },
+  {
+   "text": "steht",
+   "start": 38.53,
+   "end": 38.895
+  },
+  {
+   "text": "eine",
+   "start": 38.895,
+   "end": 39.215
+  },
+  {
+   "text": "Holzfigur",
+   "start": 39.215,
+   "end": 39.76
+  },
+  {
+   "text": "mit",
+   "start": 39.76,
+   "end": 40.035
+  },
+  {
+   "text": "seinem",
+   "start": 40.035,
+   "end": 40.445
+  },
+  {
+   "text": "Gesicht.",
+   "start": 40.445,
+   "end": 41.395
+  },
+  {
+   "text": "Du",
+   "start": 41.395,
+   "end": 41.625
+  },
+  {
+   "text": "denkst,",
+   "start": 41.625,
+   "end": 42.08
+  },
+  {
+   "text": "jetzt",
+   "start": 42.08,
+   "end": 42.445
+  },
+  {
+   "text": "ist",
+   "start": 42.445,
+   "end": 42.72
+  },
+  {
+   "text": "es",
+   "start": 42.72,
+   "end": 42.95
+  },
+  {
+   "text": "vorbei.",
+   "start": 42.95,
+   "end": 43.855
+  },
+  {
+   "text": "Doch",
+   "start": 43.855,
+   "end": 44.175
+  },
+  {
+   "text": "mit",
+   "start": 44.175,
+   "end": 44.45
+  },
+  {
+   "text": "fünfzehn",
+   "start": 44.45,
+   "end": 44.95
+  },
+  {
+   "text": "öffnet",
+   "start": 44.95,
+   "end": 45.36
+  },
+  {
+   "text": "ihr",
+   "start": 45.36,
+   "end": 45.635
+  },
+  {
+   "text": "sein",
+   "start": 45.635,
+   "end": 45.955
+  },
+  {
+   "text": "Grab",
+   "start": 45.955,
+   "end": 46.275
+  },
+  {
+   "text": "wieder.",
+   "start": 46.275,
+   "end": 47.18
+  },
+  {
+   "text": "Ihr",
+   "start": 47.18,
+   "end": 47.455
+  },
+  {
+   "text": "holt",
+   "start": 47.455,
+   "end": 47.775
+  },
+  {
+   "text": "Opa",
+   "start": 47.775,
+   "end": 48.05
+  },
+  {
+   "text": "heraus",
+   "start": 48.05,
+   "end": 48.46
+  },
+  {
+   "text": "und",
+   "start": 48.46,
+   "end": 48.735
+  },
+  {
+   "text": "putzt",
+   "start": 48.735,
+   "end": 49.1
+  },
+  {
+   "text": "ihn",
+   "start": 49.1,
+   "end": 49.375
+  },
+  {
+   "text": "ganz",
+   "start": 49.375,
+   "end": 49.695
+  },
+  {
+   "text": "vorsichtig.",
+   "start": 49.695,
+   "end": 50.78
+  },
+  {
+   "text": "Er",
+   "start": 50.78,
+   "end": 51.01
+  },
+  {
+   "text": "bekommt",
+   "start": 51.01,
+   "end": 51.465
+  },
+  {
+   "text": "einen",
+   "start": 51.465,
+   "end": 51.83
+  },
+  {
+   "text": "neuen",
+   "start": 51.83,
+   "end": 52.195
+  },
+  {
+   "text": "Anzug",
+   "start": 52.195,
+   "end": 52.56
+  },
+  {
+   "text": "und",
+   "start": 52.56,
+   "end": 52.835
+  },
+  {
+   "text": "seine",
+   "start": 52.835,
+   "end": 53.2
+  },
+  {
+   "text": "alte",
+   "start": 53.2,
+   "end": 53.52
+  },
+  {
+   "text": "Brille.",
+   "start": 53.52,
+   "end": 54.425
+  },
+  {
+   "text": "Dann",
+   "start": 54.425,
+   "end": 54.745
+  },
+  {
+   "text": "stellt",
+   "start": 54.745,
+   "end": 55.155
+  },
+  {
+   "text": "Mama",
+   "start": 55.155,
+   "end": 55.475
+  },
+  {
+   "text": "ihn",
+   "start": 55.475,
+   "end": 55.75
+  },
+  {
+   "text": "neben",
+   "start": 55.75,
+   "end": 56.115
+  },
+  {
+   "text": "dich,",
+   "start": 56.115,
+   "end": 56.48
+  },
+  {
+   "text": "fürs",
+   "start": 56.48,
+   "end": 56.8
+  },
+  {
+   "text": "Familienfoto.",
+   "start": 56.8,
+   "end": 57.975
+  },
+  {
+   "text": "Viele",
+   "start": 57.975,
+   "end": 58.34
+  },
+  {
+   "text": "Jahre",
+   "start": 58.34,
+   "end": 58.705
+  },
+  {
+   "text": "später",
+   "start": 58.705,
+   "end": 59.115
+  },
+  {
+   "text": "liegst",
+   "start": 59.115,
+   "end": 59.525
+  },
+  {
+   "text": "du",
+   "start": 59.525,
+   "end": 59.755
+  },
+  {
+   "text": "selbst",
+   "start": 59.755,
+   "end": 60.165
+  },
+  {
+   "text": "im",
+   "start": 60.165,
+   "end": 60.395
+  },
+  {
+   "text": "Nebenzimmer.",
+   "start": 60.395,
+   "end": 61.525
+  },
+  {
+   "text": "Ein",
+   "start": 61.525,
+   "end": 61.8
+  },
+  {
+   "text": "kleines",
+   "start": 61.8,
+   "end": 62.255
+  },
+  {
+   "text": "Mädchen",
+   "start": 62.255,
+   "end": 62.71
+  },
+  {
+   "text": "bringt",
+   "start": 62.71,
+   "end": 63.12
+  },
+  {
+   "text": "dir",
+   "start": 63.12,
+   "end": 63.395
+  },
+  {
+   "text": "Reis",
+   "start": 63.395,
+   "end": 63.715
+  },
+  {
+   "text": "und",
+   "start": 63.715,
+   "end": 63.99
+  },
+  {
+   "text": "flüstert:",
+   "start": 63.99,
+   "end": 64.835
+  },
+  {
+   "text": "Opa",
+   "start": 64.835,
+   "end": 65.11
+  },
+  {
+   "text": "ist",
+   "start": 65.11,
+   "end": 65.385
+  },
+  {
+   "text": "nur",
+   "start": 65.385,
+   "end": 65.66
+  },
+  {
+   "text": "krank.",
+   "start": 65.66,
+   "end": 66.52
+  },
+  {
+   "text": "Das",
+   "start": 66.52,
+   "end": 66.795
+  },
+  {
+   "text": "ist",
+   "start": 66.795,
+   "end": 67.07
+  },
+  {
+   "text": "keine",
+   "start": 67.07,
+   "end": 67.435
+  },
+  {
+   "text": "Legende.",
+   "start": 67.435,
+   "end": 68.235
+  },
+  {
+   "text": "Manche",
+   "start": 68.235,
+   "end": 68.645
+  },
+  {
+   "text": "Dörfer",
+   "start": 68.645,
+   "end": 69.055
+  },
+  {
+   "text": "machen",
+   "start": 69.055,
+   "end": 69.465
+  },
+  {
+   "text": "das",
+   "start": 69.465,
+   "end": 69.74
+  },
+  {
+   "text": "bis",
+   "start": 69.74,
+   "end": 70.015
+  },
+  {
+   "text": "heute.",
+   "start": 70.015,
+   "end": 70.875
+  },
+  {
+   "text": "Für",
+   "start": 70.875,
+   "end": 71.15
+  },
+  {
+   "text": "die",
+   "start": 71.15,
+   "end": 71.425
+  },
+  {
+   "text": "Toraja",
+   "start": 71.425,
+   "end": 71.835
+  },
+  {
+   "text": "ist",
+   "start": 71.835,
+   "end": 72.11
+  },
+  {
+   "text": "das",
+   "start": 72.11,
+   "end": 72.385
+  },
+  {
+   "text": "nicht",
+   "start": 72.385,
+   "end": 72.75
+  },
+  {
+   "text": "gruselig,",
+   "start": 72.75,
+   "end": 73.295
+  },
+  {
+   "text": "sondern",
+   "start": 73.295,
+   "end": 73.75
+  },
+  {
+   "text": "Liebe.",
+   "start": 73.75,
+   "end": 74.61
+  },
+  {
+   "text": "Such",
+   "start": 74.61,
+   "end": 74.93
+  },
+  {
+   "text": "mal",
+   "start": 74.93,
+   "end": 75.205
+  },
+  {
+   "text": "nach:",
+   "start": 75.205,
+   "end": 75.87
+  },
+  {
+   "text": "Toraja",
+   "start": 75.87,
+   "end": 76.28
+  },
+  {
+   "text": "Ma'nene.",
+   "start": 76.28,
+   "end": 77.23
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.48
+  },
+  {
+   "start": 2.48,
+   "end": 5.37
+  },
+  {
+   "start": 5.37,
+   "end": 8.65
+  },
+  {
+   "start": 8.65,
+   "end": 11.795
+  },
+  {
+   "start": 11.795,
+   "end": 14.83
+  },
+  {
+   "start": 14.83,
+   "end": 17.79
+  },
+  {
+   "start": 17.79,
+   "end": 20.98
+  },
+  {
+   "start": 20.98,
+   "end": 24.26
+  },
+  {
+   "start": 24.26,
+   "end": 28.265
+  },
+  {
+   "start": 28.265,
+   "end": 31.595
+  },
+  {
+   "start": 31.595,
+   "end": 34.695
+  },
+  {
+   "start": 34.695,
+   "end": 38.115
+  },
+  {
+   "start": 38.115,
+   "end": 41.345
+  },
+  {
+   "start": 41.345,
+   "end": 43.805
+  },
+  {
+   "start": 43.805,
+   "end": 47.13
+  },
+  {
+   "start": 47.13,
+   "end": 50.73
+  },
+  {
+   "start": 50.73,
+   "end": 54.375
+  },
+  {
+   "start": 54.375,
+   "end": 57.925
+  },
+  {
+   "start": 57.925,
+   "end": 61.475
+  },
+  {
+   "start": 61.475,
+   "end": 66.47
+  },
+  {
+   "start": 66.47,
+   "end": 70.825
+  },
+  {
+   "start": 70.825,
+   "end": 74.56
+  },
+  {
+   "start": 74.56,
+   "end": 78.43
+  }
+ ]
+}

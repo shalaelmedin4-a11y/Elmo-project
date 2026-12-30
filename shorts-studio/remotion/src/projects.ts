@@ -22,6 +22,8 @@ import babyfonTiming from "./timing/babyfon.json";
 import { SCENES as BABYFON } from "./scenes_babyfon";
 import puppenhausTiming from "./timing/puppenhaus.json";
 import { SCENES as PUPPENHAUS } from "./scenes_puppenhaus";
+import torajaTiming from "./timing/toraja.json";
+import { SCENES as TORAJA } from "./scenes_toraja";
 
 export const PROJECTS: Project[] = [
   { id: "Licht2347", timing: licht2347Timing as Timing, scenes: LICHT_2347, focus: [], portrait: true },
@@ -33,4 +35,5 @@ export const PROJECTS: Project[] = [
   { id: "LetzterBus", timing: letzterBusTiming as Timing, scenes: LETZTER_BUS, focus: [], portrait: true },
   { id: "Babyfon", timing: babyfonTiming as Timing, scenes: BABYFON, focus: [], portrait: true },
   { id: "Puppenhaus", timing: puppenhausTiming as Timing, scenes: PUPPENHAUS, focus: [], portrait: true },
+  { id: "Toraja", timing: torajaTiming as Timing, scenes: TORAJA, focus: [], portrait: true, serifFrom: 2 },
 ];

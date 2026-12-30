@@ -31,6 +31,7 @@ def main():
     ap.add_argument("project")
     ap.add_argument("--estimate", action="store_true")
     ap.add_argument("--lang", default="de")
+    ap.add_argument("--keep-case", action="store_true", help="Untertitel nicht in Großbuchstaben (für serifFrom)")
     a = ap.parse_args()
     P = os.path.abspath(a.project)
     script = [l.strip() for l in open(os.path.join(P, "script.txt"), encoding="utf-8") if l.strip()]
@@ -75,7 +76,8 @@ def main():
     for k, (_, w, s, e) in enumerate(words):
         nxt = words[k + 1][2] if k + 1 < len(words) else total
         end = min(nxt, e + 0.45)
-        text = w.replace("„", "").replace("“", "").replace('"', "").upper()
+        text = w.replace("„", "").replace("“", "").replace('"', "")
+        text = text if a.keep_case else text.upper()
         if text:
             out.append({"text": text, "start": round(s, 3), "end": round(end, 3)})
 

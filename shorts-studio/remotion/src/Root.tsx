@@ -3,14 +3,10 @@ import { Composition, continueRender, delayRender, staticFile } from "remotion";
 import { Story } from "./Video";
 import { PROJECTS } from "./projects";
 
-const handle = delayRender("Bebas Neue laden");
-const font = new FontFace("Bebas Neue", `url(${staticFile("BebasNeue-Regular.ttf")})`);
-font
-  .load()
-  .then(() => {
-    document.fonts.add(font);
-    continueRender(handle);
-  })
+const handle = delayRender("Schriften laden");
+const FONTS = [["Bebas Neue", "BebasNeue-Regular.ttf"], ["Patrick Hand", "PatrickHand.woff2"], ["EB Garamond", "EBGaramond-Bold.woff2"]];
+Promise.all(FONTS.map(([name, file]) => new FontFace(name, `url(${staticFile(file)})`).load().then((x) => document.fonts.add(x))))
+  .then(() => continueRender(handle))
   .catch(() => continueRender(handle));
 
 // Szenen sind Funktionen und lassen sich nicht als Props serialisieren -> eine Komponente pro Projekt.
