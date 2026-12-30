@@ -1,51 +1,10 @@
 /* Wo wirst du diesmal geboren? – Toraja, Indonesien. Echte Tradition, erzählt in Du-Form. */
 import React from "react";
-import { Glow, LightRays, SceneProps, Stage, Stars, ease, lerp } from "./kit";
+import { Glow, LightRays, SceneProps, ease, lerp } from "./kit";
 import { Dark } from "./scenes_klassenfoto";
-import { Arm, Back, Bed, Buffalo, Bust, Carving, Cliff, Flash, Globe, HAND, Hand, Hills, Ink, K, Pin, Title, Tongkonan, Tray, Wall } from "./ink";
+import { Arm, Back, Bed, Buffalo, Bust, Carving, Cliff, Flash, Hand, Hills, Ink, K, Title, Tongkonan, Tray, Wall } from "./ink";
+import { Z, intro, land, search } from "./ink_series";
 
-const LON = 119.9, LAT = -3;
-const Z: React.FC<SceneProps & { z?: number; children: React.ReactNode }> = ({ f, dur, z = 0.07, children }) => (
-  <Stage f={f} dur={dur} zoom={z} portrait bg={K}>
-    {children}
-  </Stage>
-);
-
-/* 1 Weltkugel dreht sich */
-const S01: React.FC<SceneProps> = ({ f, dur }) => {
-  const t = lerp(f, [0, dur], [0, 1]);
-  const lon = LON - 560 * Math.pow(1 - t, 2.2);
-  const drop = Math.pow(lerp(f, [dur - 6, dur], [0, 1]), 2);
-  return (
-    <Z f={f} dur={dur} z={0}>
-      <rect width={1080} height={1920} fill="#101a30" />
-      <Stars f={f} n={60} h={1920} seed="t1" />
-      <Globe x={540} y={930} r={440} lon={lon} lat={LAT * t + 18 * (1 - t)} />
-      <Pin x={540} y={800 + Math.sin(f / 6) * 14 * (1 - drop) + 130 * drop} rot={(1 - t) * 7 * Math.sin(f / 5)} />
-      <Title y={210} size={118}>Wo wirst du</Title>
-      <Title y={330} size={118} c="#e89a2c">diesmal geboren?</Title>
-    </Z>
-  );
-};
-/* 2 Indonesien */
-const S02: React.FC<SceneProps> = ({ f, dur }) => (
-  <Z f={f} dur={dur} z={0.03}>
-    <rect width={1080} height={1920} fill="#0e0c0e" />
-    <Stars f={f} n={50} h={1920} seed="t1" />
-    <g transform={`translate(${f < 9 ? Math.sin(f * 2.4) * (9 - f) * 2 : 0} 0)`}>
-      <Globe x={540} y={930} r={440} lon={LON} lat={LAT} dead hot="360" />
-      <Glow x={540} y={930} r={230} color="#ff3020" o={0.5} big />
-      {[0, 1, 2].map((i) => {
-        const p = ((f + i * 15) % 45) / 45;
-        return <circle key={i} cx={540} cy={930} r={30 + p * 240} fill="none" stroke="#ffd0b0" strokeWidth={7} opacity={1 - p} />;
-      })}
-      <Pin x={540} y={930} />
-    </g>
-    <Title y={230} size={190}>INDONESIEN</Title>
-    <Title y={345} size={92} c="#e8762c" o={lerp(f, [dur * 0.36, dur * 0.46], [0, 1])}>Das Hochland von Toraja</Title>
-    <Flash f={f} at={0} />
-  </Z>
-);
 /* 3 Junge schaut ins Nebenzimmer */
 const S03: React.FC<SceneProps> = ({ f, dur }) => (
   <Z f={f} dur={dur}>
@@ -450,46 +409,11 @@ const S22: React.FC<SceneProps> = ({ f, dur }) => {
     </Z>
   );
 };
-/* 23 Suche */
-const S23: React.FC<SceneProps> = ({ f, dur }) => {
-  const q = "Toraja Ma'nene";
-  const n = Math.floor(lerp(f, [4, dur * 0.55], [0, q.length]));
-  return (
-    <Z f={f} dur={dur} z={0.05}>
-      <rect width={1080} height={1920} fill="#1c0c0a" />
-      <Glow x={540} y={800} r={760} color="#c0301c" o={0.4} big />
-      <Ink w={12}>
-        <rect x={190} y={170} width={700} height={1500} rx={70} fill="#17151a" />
-        <rect x={224} y={240} width={632} height={1350} rx={24} fill="#2a2830" />
-        <rect x={260} y={330} width={560} height={130} rx={65} fill="#f4f0e4" />
-      </Ink>
-      <g fill="none" stroke={K} strokeWidth={12} strokeLinecap="round">
-        <circle cx={320} cy={388} r={24} />
-        <path d="M338 406 L358 428" />
-      </g>
-      <text x={385} y={415} fontFamily={HAND} fontSize={66} fill={K}>
-        {q.slice(0, n) + (f % 16 < 9 ? "|" : "")}
-      </text>
-      {[0, 1, 2, 3].map((i) => {
-        const X = 264 + (i % 2) * 284, Y = 520 + Math.floor(i / 2) * 320 + (i > 1 ? 180 : 0);
-        return (
-          <g key={i} transform={`translate(${X} ${Y})`} opacity={lerp(f, [dur * 0.5 + i * 4, dur * 0.5 + i * 4 + 6], [0, 1])}>
-            <svg width={268} height={300} viewBox="0 0 1080 1210">
-              {i === 0 && <><Hills y={900} /><Tongkonan x={540} y={960} s={1.2} /></>}
-              {i === 1 && <Cliff />}
-              {i === 2 && <><rect width={1080} height={1210} fill="#17120f" /><Bust who="opa" wood hat x={540} y={560} s={2} /></>}
-              {i === 3 && <><Hills y={900} /><Bust who="opa" suit glasses x={540} y={560} s={1.8} /></>}
-            </svg>
-            <rect width={268} height={300} fill="none" stroke={K} strokeWidth={9} />
-          </g>
-        );
-      })}
-      <Arm d="M1100 1900 L930 1640" c="#4a5a78" w={110} />
-      <g transform={`translate(0 ${Math.abs(Math.sin(f / 7)) * 20})`}>
-        <Hand x={900} y={1620} rot={-34} mode="zeig" s={1.6} />
-      </g>
-    </Z>
-  );
-};
+const S23 = search("Toraja Ma'nene", [
+  <React.Fragment key={0}><Hills y={900} /><Tongkonan x={540} y={960} s={1.2} /></React.Fragment>,
+  <Cliff key={1} />,
+  <React.Fragment key={2}><rect width={1080} height={1210} fill="#17120f" /><Bust who="opa" wood hat x={540} y={560} s={2} /></React.Fragment>,
+  <React.Fragment key={3}><Hills y={900} /><Bust who="opa" suit glasses x={540} y={560} s={1.8} /></React.Fragment>,
+]);
 
-export const SCENES = [S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23];
+export const SCENES = [intro(119.9, -3), land("INDONESIEN", "Das Hochland von Toraja", "360", 119.9, -3), S03, S04, S05, S06, S07, S08, S09, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23];

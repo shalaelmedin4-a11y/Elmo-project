@@ -53,7 +53,8 @@ export const Pin: React.FC<{ x: number; y: number; rot?: number; s?: number }> =
 );
 
 /* ---------- Köpfe. Ursprung = Kopfmitte, Scheitel -185, Kinn +180 ---------- */
-export type Who = "junge" | "mama" | "opa" | "teen" | "alt" | "kind" | "onkel";
+export type Who = "junge" | "mama" | "opa" | "teen" | "alt" | "kind" | "onkel" | "ama" | "kofi" | "kofi2" | "kofi3";
+const DARK = { skin: "#80502f", sh: "#4f2f1e", hi: "#a06a42" };
 const LOOK: Record<Who, { skin: string; sh: string; hi: string; hair: string; shirt: string; sh2: string; w: number }> = {
   junge: { skin: "#c49a72", sh: "#94694a", hi: "#dcb890", hair: "#241c18", shirt: "#a8452e", sh2: "#76301f", w: 1 },
   mama: { skin: "#be9068", sh: "#8c6044", hi: "#d8b088", hair: "#1e1816", shirt: "#3f6a62", sh2: "#2a4a45", w: 0.92 },
@@ -62,15 +63,28 @@ const LOOK: Record<Who, { skin: string; sh: string; hi: string; hair: string; sh
   alt: { skin: "#a49c88", sh: "#706a5c", hi: "#c0b8a4", hair: "#c8c4ba", shirt: "#d8d0b8", sh2: "#a89f86", w: 0.92 },
   kind: { skin: "#c49a72", sh: "#94694a", hi: "#dcb890", hair: "#241c18", shirt: "#c0903a", sh2: "#8a6426", w: 1 },
   onkel: { skin: "#b08560", sh: "#7e5840", hi: "#caa27c", hair: "#1e1816", shirt: "#6a5038", sh2: "#4a3826", w: 1.02 },
+  ama: { ...DARK, hair: "#c8762a", shirt: "#c8762a", sh2: "#7a4218", w: 0.92 },
+  kofi: { ...DARK, hair: "#17110f", shirt: "#2f6a86", sh2: "#1d4458", w: 1 },
+  kofi2: { ...DARK, hair: "#17110f", shirt: "#2f6a86", sh2: "#1d4458", w: 0.94 },
+  kofi3: { ...DARK, hair: "#b8b2a6", shirt: "#2f6a86", sh2: "#1d4458", w: 0.94 },
 };
+/** Bunter Stoff: Kreise und Tropfen; Mama, Kofi und die Figur tragen denselben */
+export const Cloth: React.FC<{ id: string }> = ({ id }) => (
+  <pattern id={id} width={92} height={92} patternUnits="userSpaceOnUse">
+    <circle cx={46} cy={46} r={28} fill="none" stroke="#e8a83a" strokeWidth={9} />
+    <circle cx={46} cy={46} r={10} fill="#d8482e" stroke="none" />
+    <path d="M0 0 L16 0 L0 16 Z M92 0 V16 L76 0 Z M0 92 V76 L16 92 Z M92 92 H76 L92 76 Z" fill="#f0e2c0" stroke="none" />
+  </pattern>
+);
 export type Mouth = "zu" | "offen" | "traurig" | "lächeln" | "reden";
 export const Bust: React.FC<{
   who: Who; x: number; y: number; s?: number; f?: number; look?: number; lookY?: number; lid?: number; brow?: number; mouth?: Mouth;
-  rot?: number; body?: boolean; suit?: boolean; glasses?: boolean; wood?: boolean; hat?: boolean; still?: boolean;
-}> = ({ who, x, y, s = 1, f = 0, look = 0, lookY = 0, lid, brow = 0, mouth = "zu", rot = 0, body = true, suit, glasses, wood, hat, still }) => {
+  rot?: number; print?: boolean; body?: boolean; suit?: boolean; glasses?: boolean; wood?: boolean; hat?: boolean; still?: boolean;
+}> = ({ who, x, y, s = 1, f = 0, look = 0, lookY = 0, lid, brow = 0, mouth = "zu", rot = 0, print, body = true, suit, glasses, wood, hat, still }) => {
   const id = uid();
   const dead = still ?? (who === "opa" || who === "alt");
   const c = wood ? { ...LOOK[who], skin: "#a87848", sh: "#6e4828", hi: "#c4965e", hair: "#5a3a20" } : LOOK[who];
+  const lines = who === "opa" || who === "alt" || who === "kofi3";
   const old = who === "opa" || who === "alt";
   const bob = dead ? 0 : Math.sin(f / 16) * 4;
   const blink = !dead && f % 84 > 78 ? 1 : 0;
@@ -91,6 +105,14 @@ export const Bust: React.FC<{
           <path d="M-52 120 H52 V290 H-52 Z" fill={c.sh} />
           <path d="M-60 236 Q-210 260 -236 380 L-262 1600 H262 L236 380 Q210 260 60 236 Q0 300 -60 236 Z" fill={shirt} />
           <path d="M96 246 Q210 262 236 380 L262 1600 H120 Q170 800 96 246 Z" fill={suit ? "#1a1b22" : c.sh2} stroke="none" />
+          {print && (
+            <>
+              <defs>
+                <Cloth id={id + "p"} />
+              </defs>
+              <path d="M-60 236 Q-210 260 -236 380 L-262 1600 H262 L236 380 Q210 260 60 236 Q0 300 -60 236 Z" fill={`url(#${id}p)`} stroke="none" opacity={0.85} />
+            </>
+          )}
           {suit ? (
             <>
               <path d="M-60 236 L0 480 L60 236 Q0 300 -60 236 Z" fill="#e8e2d0" />
@@ -151,17 +173,26 @@ export const Bust: React.FC<{
           {m === "traurig" && <path d="M-34 128 Q0 104 34 128" fill="none" />}
           {m === "lächeln" && <path d="M-44 108 Q0 146 44 108" fill="none" />}
           {m === "offen" && <path d="M-30 112 Q0 98 30 112 Q28 148 0 150 Q-28 148 -30 112 Z" fill="#3a1614" />}
-          {old && (
+          {lines && (
             <path d="M-52 78 Q-68 104 -54 136 M52 78 Q68 104 54 136 M-46 -112 Q0 -122 46 -112 M-38 -134 Q0 -143 38 -134 M-116 10 L-98 16 M116 10 L98 16" fill="none" strokeWidth={5} opacity={0.75} />
           )}
         </Ink>
         {/* Haare */}
         <Ink w={9}>
           {(who === "junge" || who === "teen") && <path d="M-136 -52 C-150 -214 -70 -226 6 -222 C96 -222 150 -190 136 -52 Q120 -100 98 -124 L62 -104 L34 -134 L-6 -104 L-42 -132 L-78 -100 Q-116 -104 -136 -52 Z" fill={c.hair} />}
-          {who === "onkel" && <path d="M-136 -60 C-146 -206 146 -206 136 -60 Q124 -130 0 -132 Q-124 -130 -136 -60 Z" fill={c.hair} />}
+          {(who === "onkel" || who === "kofi" || who === "kofi2" || who === "kofi3") && <path d="M-136 -60 C-146 -206 146 -206 136 -60 Q124 -130 0 -132 Q-124 -130 -136 -60 Z" fill={c.hair} />}
           {who === "mama" && <path d="M-138 -20 C-160 -220 160 -220 138 -20 Q120 -110 0 -156 Q-120 -110 -138 -20 Z" fill={c.hair} />}
           {who === "kind" && <path d="M-138 -40 C-152 -224 152 -224 138 -40 Q124 -96 96 -94 H-96 Q-124 -96 -138 -40 Z" fill={c.hair} />}
           {old && <path d="M-138 -30 C-154 -120 -130 -160 -98 -160 Q-120 -90 -120 -44 Z M138 -30 C154 -120 130 -160 98 -160 Q120 -90 120 -44 Z" fill={c.hair} />}
+          {who === "kofi3" && <path d="M-88 104 Q-60 196 0 200 Q60 196 88 104 Q60 150 34 146 Q0 158 -34 146 Q-60 150 -88 104 Z" fill={c.hair} />}
+          {who === "ama" && (
+            <>
+              <path d="M-142 -62 C-190 -250 -60 -300 20 -290 C120 -310 190 -220 142 -62 Q0 -142 -142 -62 Z" fill={c.hair} />
+              <path d="M60 -276 Q90 -370 170 -340 Q190 -280 110 -250 Z" fill="#8a4a1c" />
+              <path d="M-134 -110 Q0 -190 136 -112 M-120 -168 Q10 -244 128 -166" fill="none" stroke="#2f6a86" strokeWidth={16} />
+              <path d="M-132 -88 Q0 -166 134 -88" fill="none" stroke="#f0e2c0" strokeWidth={6} />
+            </>
+          )}
           {hat && (
             <>
               <path d="M-140 -92 Q-138 -214 0 -216 Q138 -214 140 -92 Q0 -128 -140 -92 Z" fill="#7a2a20" />
@@ -243,7 +274,7 @@ export const Wall: React.FC<{ c?: string; floor?: string; y?: number; band?: num
   </g>
 );
 /** Bett von oben/vorn: Kissen, Decke. Ursprung = Kopfmitte */
-export const Bed: React.FC<{ x: number; y: number; s: number; who: Who; children?: React.ReactNode }> = ({ x, y, s, who, children }) => (
+export const Bed: React.FC<{ x: number; y: number; s: number; who: Who; cloth?: boolean; children?: React.ReactNode }> = ({ x, y, s, who, cloth, children }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <Ink w={9}>
       <rect x={-330} y={-330} width={660} height={1500} rx={20} fill="#4e3422" />
@@ -253,11 +284,19 @@ export const Bed: React.FC<{ x: number; y: number; s: number; who: Who; children
     </Ink>
     <Bust who={who} x={0} y={0} body={false} still />
     <Ink w={9}>
-      <path d="M-300 262 Q-190 190 -90 214 Q0 236 90 214 Q190 190 300 262 L312 1180 H-312 Z" fill="#7a2c22" />
+      <path d="M-300 262 Q-190 190 -90 214 Q0 236 90 214 Q190 190 300 262 L312 1180 H-312 Z" fill={cloth ? "#2f6a86" : "#7a2c22"} />
+      {cloth && (
+        <>
+          <defs>
+            <Cloth id="bedcloth" />
+          </defs>
+          <path d="M-300 262 Q-190 190 -90 214 Q0 236 90 214 Q190 190 300 262 L312 1180 H-312 Z" fill="url(#bedcloth)" opacity={0.85} />
+        </>
+      )}
       <path d="M-300 262 Q-190 190 -90 214 Q0 236 90 214 Q190 190 300 262 V340 Q0 290 -300 340 Z" fill="#c9bfa4" />
-      <path d="M120 330 Q190 700 150 1170 H312 L300 340 Z" fill="#5a1f18" stroke="none" />
+      <path d="M120 330 Q190 700 150 1170 H312 L300 340 Z" fill={cloth ? "#000" : "#5a1f18"} opacity={cloth ? 0.25 : 1} stroke="none" />
     </Ink>
-    {[0, 1, 2].map((r) => (
+    {!cloth && [0, 1, 2].map((r) => (
       <Carving key={r} x={-306 - r} y={440 + r * 250} w={612} h={76} />
     ))}
     {children}
@@ -401,3 +440,119 @@ export const Tray: React.FC<{ x: number; y: number; s?: number; f?: number; stea
   </g>
 );
 export const Flash: React.FC<{ f: number; at: number; len?: number }> = ({ f, at, len = 10 }) => (f < at ? null : <rect x={-60} y={-60} width={1200} height={2040} fill="#fff" opacity={lerp(f, [at, at + len], [0.95, 0])} />);
+
+/** Zwillingsfigur aus Holz (Venavi). Ursprung = Füße, ca. 620 hoch */
+export const Venavi: React.FC<{ x: number; y: number; s: number; rot?: number; raw?: number; bare?: boolean }> = ({ x, y, s, rot = 0, raw = 0, bare }) => {
+  const id = uid();
+  return (
+    <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
+      <defs>
+        <Cloth id={id} />
+      </defs>
+      <Ink w={9}>
+        <path d="M-84 -34 H84 V0 H-84 Z" fill="#5a3820" />
+        <path d="M-58 -34 L-64 -170 H-8 L-10 -34 Z M58 -34 L64 -170 H8 L10 -34 Z" fill="#9a6636" />
+        <path d="M-92 -372 Q-126 -350 -120 -200 L-92 -160 L-84 -200 Z M92 -372 Q126 -350 120 -200 L92 -160 L84 -200 Z" fill="#8a5a2e" />
+        <path d="M-90 -376 Q0 -404 90 -376 L74 -150 H-74 Z" fill="#a8703c" />
+        <path d="M30 -390 Q62 -386 90 -376 L74 -150 H26 Z" fill="#74481f" stroke="none" />
+        {!bare && (
+          <>
+            <path d="M-92 -262 H92 L88 -108 H-88 Z" fill="#2f6a86" />
+            <path d="M-92 -262 H92 L88 -108 H-88 Z" fill={`url(#${id})`} />
+          </>
+        )}
+        <path d="M-30 -430 H30 V-376 H-30 Z" fill="#74481f" />
+        <path d="M-92 -520 C-96 -640 96 -640 92 -520 C92 -440 52 -406 0 -404 C-52 -406 -92 -440 -92 -520 Z" fill="#a8703c" />
+        <path d="M44 -606 Q92 -580 92 -520 C92 -440 52 -406 20 -404 Q70 -470 44 -606 Z" fill="#74481f" stroke="none" />
+        <path d="M-97 -532 C-104 -670 104 -670 97 -532 Q60 -586 0 -588 Q-60 -586 -97 -532 Z" fill="#22304e" />
+        <path d="M-50 -620 L-40 -576 M0 -636 V-588 M50 -620 L40 -576" strokeWidth={6} />
+        {raw < 0.5 && (
+          <>
+            {[-40, 40].map((d) => (
+              <g key={d}>
+                <ellipse cx={d} cy={-508} rx={29} ry={20} fill="#f0e6cc" />
+                <circle cx={d} cy={-506} r={10} fill={K} stroke="none" />
+              </g>
+            ))}
+            <path d="M-5 -506 L-19 -460 Q0 -450 19 -460 L5 -506" fill="#b87c44" strokeWidth={5} />
+            <path d="M-24 -436 Q0 -426 24 -436" fill="none" strokeWidth={7} />
+            <path d="M-78 -470 l16 4 M-78 -456 l16 4 M78 -470 l-16 4 M78 -456 l-16 4" fill="none" strokeWidth={5} />
+          </>
+        )}
+      </Ink>
+      <path d="M-60 -350 Q-50 -250 -62 -180 M4 -380 Q14 -300 6 -270 M-60 -560 Q-70 -500 -50 -450" stroke="#5a3820" strokeWidth={5} fill="none" opacity={0.6} />
+    </g>
+  );
+};
+/** Küste: Meer, Palmen, Häuser mit Wellblechdach */
+export const Palm: React.FC<{ x: number; y: number; s: number; f?: number; fill?: string }> = ({ x, y, s, f = 0, fill }) => (
+  <Ink w={9} t={`translate(${x} ${y}) scale(${s})`}>
+    <path d="M-20 0 Q10 -260 70 -500 L98 -494 Q50 -250 26 0 Z" fill={fill ?? "#6e5236"} />
+    {[-160, -115, -65, -15, 30].map((a, i) => (
+      <path key={a} transform={`translate(84 -500) rotate(${a + 2.5 * Math.sin(f / 18 + i)})`} d="M0 0 Q130 -70 270 40 Q140 10 0 24 Z" fill={fill ?? (i % 2 ? "#4c6a3c" : "#3a5430")} />
+    ))}
+  </Ink>
+);
+export const House: React.FC<{ x: number; y: number; s: number; c?: string; lit?: boolean }> = ({ x, y, s, c = "#7aa09a", lit }) => (
+  <Ink w={9} t={`translate(${x} ${y}) scale(${s})`}>
+    <rect x={-200} y={-300} width={400} height={300} fill={c} />
+    <path d="M100 -300 H200 V0 H130 Z" fill="#000" opacity={0.2} stroke="none" />
+    <path d="M-240 -300 L-200 -400 H200 L240 -300 Z" fill="#8a4a34" />
+    {[-160, -100, -40, 20, 80, 140].map((d) => (
+      <path key={d} d={`M${d * 1.15} -300 L${d} -400`} strokeWidth={5} />
+    ))}
+    <rect x={-50} y={-200} width={100} height={200} fill="#4a3020" />
+    <rect x={-160} y={-220} width={80} height={90} fill={lit ? "#ffca62" : "#1c1a1c"} />
+    <rect x={86} y={-220} width={80} height={90} fill={lit ? "#ffca62" : "#1c1a1c"} />
+  </Ink>
+);
+export const Coast: React.FC<{ f?: number; y?: number; night?: boolean }> = ({ f = 0, y = 1000, night }) => {
+  const id = uid();
+  return (
+    <g>
+      <defs>
+        <linearGradient id={id} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor={night ? "#141a34" : "#8a9c98"} />
+          <stop offset="1" stopColor={night ? "#6a4a4a" : "#d8c8a0"} />
+        </linearGradient>
+      </defs>
+      <rect x={-60} y={-60} width={1200} height={2040} fill={`url(#${id})`} />
+      <Ink w={8}>
+        <rect x={-60} y={y - 260} width={1200} height={300} fill={night ? "#1f3048" : "#4a7480"} />
+        <path d={`M-60 ${y} Q300 ${y - 50} 600 ${y} T1140 ${y - 10} V1980 H-60 Z`} fill={night ? "#4a3c30" : "#b89c6c"} />
+      </Ink>
+      {[0, 1, 2, 3].map((i) => (
+        <path key={i} d={`M${-100 + ((f * 0.8 + i * 90) % 180)} ${y - 210 + i * 46} q50 -20 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0`} stroke="#dfe6d8" strokeWidth={6} fill="none" opacity={0.45} />
+      ))}
+    </g>
+  );
+};
+/** Lehmwand mit Regalbrett */
+export const Clay: React.FC<{ c?: string; y?: number; floor?: string }> = ({ c = "#6f5a48", y = 1480, floor = "#43342a" }) => (
+  <g>
+    <rect x={-60} y={-60} width={1200} height={2040} fill={c} />
+    <rect x={-60} y={y - 520} width={1200} height={520} fill="#2f5a5a" opacity={0.55} />
+    <path d={`M-60 ${y - 520} H1140`} stroke={K} strokeWidth={6} opacity={0.7} />
+    {Array.from({ length: 12 }).map((_, i) => (
+      <path key={i} d={`M${random("k" + i) * 1080} ${random("l" + i) * y} l24 40 l-18 34 l26 50`} stroke={K} strokeWidth={4} fill="none" opacity={0.35} />
+    ))}
+    <rect x={-60} y={y} width={1200} height={600} fill={floor} stroke={K} strokeWidth={8} />
+  </g>
+);
+/** Teller Bohnen von schräg oben; full 0..1 */
+export const Plate: React.FC<{ x: number; y: number; s?: number; full?: number }> = ({ x, y, s = 1, full = 1 }) => (
+  <Ink w={8} t={`translate(${x} ${y}) scale(${s})`}>
+    <ellipse cy={14} rx={210} ry={92} fill="#8a9494" />
+    <ellipse rx={210} ry={88} fill="#e8e2d0" />
+    <ellipse rx={150} ry={58} fill="#cfc8b4" strokeWidth={5} />
+    {full > 0 && (
+      <g>
+        <ellipse rx={146} ry={56} fill="#b8481e" strokeWidth={5} />
+        <path d="M-130 0 Q-100 -92 0 -98 Q100 -92 130 0 Q60 40 -130 0 Z" fill="#7a3418" strokeWidth={6} />
+        {Array.from({ length: 22 }).map((_, i) => (
+          <ellipse key={i} cx={-96 + (i % 7) * 32 + (i > 13 ? 14 : 0)} cy={-10 - Math.floor(i / 7) * 24} rx={15} ry={10} fill={i % 3 ? "#8e4422" : "#a85a30"} strokeWidth={4} transform={`rotate(${(i * 47) % 60 - 30} ${-96 + (i % 7) * 32} ${-10 - Math.floor(i / 7) * 24})`} />
+        ))}
+      </g>
+    )}
+  </Ink>
+);
