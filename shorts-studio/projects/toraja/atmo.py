@@ -3,13 +3,13 @@
 import os, sys
 import numpy as np
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../tools"))
+import music as M
 from sound import R, Track
 
 T = Track("toraja")
 at = T.at
 ln = lambda i: T.sc[i - 1][1] - T.sc[i - 1][0]
-T.drone([(0, 0.12), (at(2), 0.3), (at(3), 0.16), (at(5), 0.24), (at(6, 0.9), 0.36), (at(7) - 0.05, 0.4), (at(7), 0.03), (at(7, 0.7), 0.05), (at(8), 0.3), (at(10), 0.22), (at(11, 0.5), 0.45), (at(12), 0.25), (at(13), 0.4), (at(14), 0.12), (at(14, 0.6), 0.34), (at(15), 0.42), (at(16), 0.2), (at(18), 0.3), (at(19), 0.4), (at(20, 0.9), 0.46), (at(21), 0.12), (at(22), 0.06), (T.dur - 0.3, 0.1), (T.dur, 0)])
-T.wind(0.05)
+T.wind(0.03)
 ramp = lambda n: np.arange(n) / R
 
 
@@ -35,6 +35,11 @@ T.swell(at(2), 0.5, 0.4)
 T.thump(at(2), 0.9, 62); clink(at(2), 0.3, 1900); T.hit(at(2), 0.8)
 for n in range(int(ln(2) / 0.5)):
     clink(at(2) + 0.5 * (n + 1), 0.07, 980)
+last = None
+for n in range(int(ln(1) * 200)):                                    # je 14 Grad ein Klick, wird langsamer
+    q = int(560 * (1 - n / 200 / ln(1)) ** 2.2 / 14)
+    if q != last:
+        T.step(n / 200, 0.42, 1500); last = q
 # 3-6 Zimmer
 T.creak(at(3, 0.1), 0.8, 0.35, 150, 210)
 for n in range(5):
@@ -45,7 +50,7 @@ for n in range(3):
     T.thump(at(6, 0.02 + n * 0.29), 0.45, 130); clink(at(6, 0.02 + n * 0.29) + 0.03, 0.24, 2600 + 250 * n)
 w = at(6)
 while w < at(7) - 0.2:
-    T.click(w, 0.22, 1500); w += 0.33                                # Uhr tickt, dann Stille
+    T.step(w, 0.16, 1500); w += 0.33                                # Uhr tickt, dann Stille
 # 7 nichts atmet: Stille, dann Schlag bei "nicht mehr"
 T.heart(at(7, 0.05), at(7, 0.62)); T.hit(at(7, 0.7), 0.95)
 # 8 Essen, dann schauen alle
@@ -85,7 +90,7 @@ while w < at(16, 0.95):
 # 17 Stoff, Brille, 18 Kamera
 T.paper(at(17, 0.36), 0.5, 0.45, 70); clink(at(17, 0.8), 0.24, 3600)
 T.click(at(18, 0.55), 0.4, 2100); T.click(at(18, 0.68), 0.4, 2100)
-noise(at(18, 0.8), 0.3, 900, 8000, 0.75, lambda u: np.exp(-u * 11)); T.click(at(18, 0.8) + 0.09, 0.8, 1300); T.hit(at(18, 0.82), 0.6)
+noise(at(18, 0.8), 0.3, 900, 8000, 0.75, lambda u: np.exp(-u * 11)); T.step(at(18, 0.8) + 0.09, 0.6, 1300); T.hit(at(18, 0.82), 0.6)
 # 19/20 du im Bett
 T.heart(at(19), at(19, 0.65)); T.hit(at(19, 0.72), 0.7)
 T.creak(at(20) + 0.05, 0.8, 0.4, 150, 220)
@@ -99,7 +104,40 @@ gong(at(21), 0.22)
 for n, f in enumerate((262, 330, 392, 523)):
     T.bell(at(22) + n * 0.45, f, 0.13)
 for n in range(14):
-    T.click(at(23) + 4 / 30 + (ln(23) * 0.55 - 4 / 30) * n / 14, 0.5, 1900 + 200 * (n % 3))
+    T.step(at(23) + 4 / 30 + (ln(23) * 0.55 - 4 / 30) * n / 14, 0.34, 1700 + 200 * (n % 3))
 for n in range(4):
     T.step(at(23, 0.5) + n * 4 / 30, 0.24, 900)
-T.save(sys.argv[1])
+
+# ---------- Musik ----------
+two = at(11, 0.5)
+glide = [(0, 0), (at(2), 0), (at(3), -1), (at(7), 1), (two, 3), (at(12), 0), (at(15), 2.5), (at(18, 0.8), 4), (at(19), 1), (at(21) - 0.3, 6), (at(21), -1), (at(22), -1), (T.dur, -1)]
+vol = [(0, 0.35), (at(2) - 0.2, 0.6), (at(2), 0.95), (at(3), 0.5), (at(5), 0.55), (at(7) - 0.1, 0.85), (at(7), 0.0), (at(7, 0.68), 0.0), (at(7, 0.7), 0.7), (at(8, 0.5), 0.55), (at(10), 0.6), (two, 1.0), (at(12), 0.55), (at(13), 0.8), (at(14), 0.4), (at(15), 0.75), (at(16), 0.6), (at(18, 0.78), 0.95), (at(19), 0.55), (at(20), 0.7), (at(21) - 0.3, 1.1), (at(21), 0.45), (at(22) - 0.1, 0.3), (at(22) + 0.3, 0.0), (at(23), 0.0), (at(23) + 0.4, 0.6), (T.dur - 0.5, 0.75), (T.dur, 0)]
+m = M.strings(T, (56, 57, 62, 63, 69), glide, vol) + 0.55 * M.strings(T, (80, 81), glide, [(t, v * v) for t, v in vol], 3200, 4)
+m += M.bass(T, [(t, min(v, 2)) for t, v in glide], [(t, v * 0.75) for t, v in vol])
+# eigenes Motiv: verstimmtes Klavier, fällt um einen halben Ton zu tief
+MOT = (68, 71, 70, 63, 68, 71, 74, 62)
+def tune(a, b, g, beat=0.62, shift=0, d=-0.12):
+    w, i = a, 0
+    while w < b - 0.3:
+        M.piano(m, w, MOT[i % 8] + shift, g, d)
+        if i % 4 == 0:
+            M.piano(m, w, MOT[i % 8] + shift - 24, g * 0.8, d)
+        w += beat; i += 1
+tune(at(3), at(7) - 0.5, 0.2)
+tune(at(8), at(11), 0.17, 0.7)
+tune(at(12), at(13), 0.17, 0.7)
+tune(at(14), at(15), 0.2, 0.55, 12)
+tune(at(16), at(18), 0.18, 0.66)
+tune(at(19), at(20, 0.55), 0.2, 0.8, -12)
+for n, x in enumerate((56, 63, 68, 72, 75, 72, 68, 63)):             # 22: zum ersten Mal schön
+    M.piano(m, at(22) + 0.1 + n * ln(22) / 8.5, x, 0.22, 0, 3)
+for a, g in ((at(2), 0.9), (at(7, 0.7), 0.85), (two, 0.95), (at(13, 0.04), 0.6), (at(18, 0.82), 0.6), (at(21), 0.9)):
+    M.boom(m, a, g)
+for a, l in ((at(2), 1.6), (two, 1.5), (at(21), 2.0), (at(15), 1.0)):
+    M.riser(m, a - 0.16, l, 0.6)
+m = M.hall(m)
+for a in (at(2), two, at(21)):
+    M.gap(m, a - 0.16, a)                                            # kurze Stille vor dem Schlag
+M.gap(m, at(7), at(7, 0.7))                                          # hier atmet nichts, auch die Musik nicht
+T.out += m * 0.9
+T.save(sys.argv[1], 0.45)

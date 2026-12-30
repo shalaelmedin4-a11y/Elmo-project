@@ -136,13 +136,13 @@ class Track:
             self.add(w + 0.2, x, 0.32 + 0.15 * p)
             w += 1.05 - 0.4 * p
 
-    def save(self, path):
+    def save(self, path, peak=0.8):
         if np.abs(self.fxo).max() > 0:
             self._write(path[:-4] + "_fx.wav", np.clip(self.fxo, -0.95, 0.95))
         o = self.out
         o[-int(0.3 * R) :] *= np.linspace(1, 0, int(0.3 * R))
         o = np.tanh(o * 0.9)
-        o *= 0.8 / np.abs(o).max()
+        o *= peak / np.abs(o).max()
         self._write(path, o)
 
     @staticmethod
