@@ -1,7 +1,8 @@
 import React from "react";
-import { Composition, continueRender, delayRender, staticFile } from "remotion";
+import { Composition, Still, continueRender, delayRender, staticFile } from "remotion";
 import { Story } from "./Video";
 import { PROJECTS } from "./projects";
+import { PfpA, PfpC } from "./pfp";
 
 const handle = delayRender("Schriften laden");
 const FONTS = [["Bebas Neue", "BebasNeue-Regular.ttf"], ["Patrick Hand", "PatrickHand.woff2"], ["EB Garamond", "EBGaramond-Bold.woff2"]];
@@ -15,6 +16,8 @@ const COMPONENTS = Object.fromEntries(PROJECTS.map((p) => [p.id, () => <Story pr
 // Pro Projekt: <Id>Vertical (1080x1920) – alle Videos sind nativ im Hochformat gezeichnet.
 export const RemotionRoot: React.FC = () => (
   <>
+    <Still id="PfpA" component={PfpA} width={1080} height={1080} />
+    <Still id="PfpC" component={PfpC} width={1080} height={1080} />
     {PROJECTS.map((p) => {
       const frames = Math.ceil(p.timing.duration * p.timing.fps);
       return <Composition key={p.id} id={p.id + "Vertical"} component={COMPONENTS[p.id]} durationInFrames={frames} fps={p.timing.fps} width={1080} height={1920} />;
