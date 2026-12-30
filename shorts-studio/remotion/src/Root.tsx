@@ -2,7 +2,7 @@ import React from "react";
 import { Composition, Still, continueRender, delayRender, staticFile } from "remotion";
 import { Story } from "./Video";
 import { PROJECTS } from "./projects";
-import { PfpA, PfpC } from "./pfp";
+import { Banner, PfpA, PfpC } from "./pfp";
 
 const handle = delayRender("Schriften laden");
 const FONTS = [["Bebas Neue", "BebasNeue-Regular.ttf"], ["Patrick Hand", "PatrickHand.woff2"], ["EB Garamond", "EBGaramond-Bold.woff2"]];
@@ -18,6 +18,7 @@ export const RemotionRoot: React.FC = () => (
   <>
     <Still id="PfpA" component={PfpA} width={1080} height={1080} />
     <Still id="PfpC" component={PfpC} width={1080} height={1080} />
+    <Still id="Banner" component={Banner} width={2560} height={1440} defaultProps={{ line1: "Wo wirst du", line2: "diesmal geboren?", sub: "Gruselgeschichten aus aller Welt" }} />
     {PROJECTS.map((p) => {
       const frames = Math.ceil(p.timing.duration * p.timing.fps);
       return <Composition key={p.id} id={p.id + "Vertical"} component={COMPONENTS[p.id]} durationInFrames={frames} fps={p.timing.fps} width={1080} height={1920} />;
