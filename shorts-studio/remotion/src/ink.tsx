@@ -53,7 +53,7 @@ export const Pin: React.FC<{ x: number; y: number; rot?: number; s?: number }> =
 );
 
 /* ---------- Köpfe. Ursprung = Kopfmitte, Scheitel -185, Kinn +180 ---------- */
-export type Who = "junge" | "mama" | "opa" | "teen" | "alt" | "kind" | "onkel" | "ama" | "kofi" | "kofi2" | "kofi3";
+export type Who = "junge" | "mama" | "opa" | "teen" | "alt" | "kind" | "onkel" | "ama" | "kofi" | "kofi2" | "kofi3" | "mann" | "br1" | "br2" | "greis" | "frau1" | "frau2" | "baby";
 const DARK = { skin: "#80502f", sh: "#4f2f1e", hi: "#a06a42" };
 const LOOK: Record<Who, { skin: string; sh: string; hi: string; hair: string; shirt: string; sh2: string; w: number }> = {
   junge: { skin: "#c49a72", sh: "#94694a", hi: "#dcb890", hair: "#241c18", shirt: "#a8452e", sh2: "#76301f", w: 1 },
@@ -67,6 +67,13 @@ const LOOK: Record<Who, { skin: string; sh: string; hi: string; hair: string; sh
   kofi: { ...DARK, hair: "#17110f", shirt: "#2f6a86", sh2: "#1d4458", w: 1 },
   kofi2: { ...DARK, hair: "#17110f", shirt: "#2f6a86", sh2: "#1d4458", w: 0.94 },
   kofi3: { ...DARK, hair: "#b8b2a6", shirt: "#2f6a86", sh2: "#1d4458", w: 0.94 },
+  mann: { skin: "#c8a07c", sh: "#956c50", hi: "#e0bc98", hair: "#3a2618", shirt: "#e0d8c4", sh2: "#a89f88", w: 0.96 },
+  br1: { skin: "#bd9270", sh: "#896248", hi: "#d6ae8a", hair: "#1e1816", shirt: "#d8cfb8", sh2: "#a0967e", w: 1.03 },
+  br2: { skin: "#c49a78", sh: "#8e684c", hi: "#dab690", hair: "#4a3020", shirt: "#d8cfb8", sh2: "#a0967e", w: 0.92 },
+  greis: { skin: "#b49a80", sh: "#7a6450", hi: "#cdb498", hair: "#dcd8cc", shirt: "#4a463e", sh2: "#2e2b26", w: 0.9 },
+  frau1: { skin: "#cca684", sh: "#987056", hi: "#e2c2a0", hair: "#c9bfa4", shirt: "#7a2c2a", sh2: "#521c1c", w: 0.92 },
+  frau2: { skin: "#c49a78", sh: "#8e684c", hi: "#dab690", hair: "#a8803a", shirt: "#3a4a62", sh2: "#263246", w: 0.9 },
+  baby: { skin: "#d8b08e", sh: "#a67c60", hi: "#eccaa8", hair: "#5a3c28", shirt: "#e0d8c4", sh2: "#a89f88", w: 1.06 },
 };
 /** Bunter Stoff: Kreise und Tropfen; Mama, Kofi und die Figur tragen denselben */
 export const Cloth: React.FC<{ id: string }> = ({ id }) => (
@@ -84,7 +91,7 @@ export const Bust: React.FC<{
   const id = uid();
   const dead = still ?? (who === "opa" || who === "alt");
   const c = wood ? { ...LOOK[who], skin: "#a87848", sh: "#6e4828", hi: "#c4965e", hair: "#5a3a20" } : LOOK[who];
-  const lines = who === "opa" || who === "alt" || who === "kofi3";
+  const lines = who === "opa" || who === "alt" || who === "kofi3" || who === "greis";
   const old = who === "opa" || who === "alt";
   const bob = dead ? 0 : Math.sin(f / 16) * 4;
   const blink = !dead && f % 84 > 78 ? 1 : 0;
@@ -112,6 +119,12 @@ export const Bust: React.FC<{
               </defs>
               <path d="M-60 236 Q-210 260 -236 380 L-262 1600 H262 L236 380 Q210 260 60 236 Q0 300 -60 236 Z" fill={`url(#${id}p)`} stroke="none" opacity={0.85} />
             </>
+          )}
+          {(who === "mann" || who === "br1" || who === "br2") && (
+            <g>
+              <path d="M-96 246 Q-206 262 -232 380 L-256 1600 H-70 Q-30 700 -96 246 Z M96 246 Q206 262 232 380 L256 1600 H70 Q30 700 96 246 Z" fill={who === "mann" ? "#7a2620" : who === "br1" ? "#2e3a34" : "#3a3248"} />
+              <path d="M-84 300 Q-44 700 -86 1600 M84 300 Q44 700 86 1600" fill="none" stroke="#c8983a" strokeWidth={9} />
+            </g>
           )}
           {suit ? (
             <>
@@ -184,6 +197,23 @@ export const Bust: React.FC<{
           {who === "mama" && <path d="M-138 -20 C-160 -220 160 -220 138 -20 Q120 -110 0 -156 Q-120 -110 -138 -20 Z" fill={c.hair} />}
           {who === "kind" && <path d="M-138 -40 C-152 -224 152 -224 138 -40 Q124 -96 96 -94 H-96 Q-124 -96 -138 -40 Z" fill={c.hair} />}
           {old && <path d="M-138 -30 C-154 -120 -130 -160 -98 -160 Q-120 -90 -120 -44 Z M138 -30 C154 -120 130 -160 98 -160 Q120 -90 120 -44 Z" fill={c.hair} />}
+          {(who === "mann" || who === "br1" || who === "br2" || who === "greis") && (
+            <>
+              <path d="M-138 0 C-150 -190 150 -190 138 0 L118 -10 Q124 -84 104 -100 H-104 Q-124 -84 -118 -10 Z" fill={c.hair} />
+              <path d="M-128 -96 C-126 -262 126 -262 128 -96 Q0 -132 -128 -96 Z" fill="#ece6d6" />
+              <path d="M60 -212 Q124 -176 128 -96 Q100 -106 74 -110 Q92 -160 60 -212 Z" fill="#b8b09c" stroke="none" />
+            </>
+          )}
+          {(who === "br1" || who === "br2") && <path d="M0 92 Q-40 82 -72 118 Q-34 122 0 106 Q34 122 72 118 Q40 82 0 92 Z" fill={c.hair} />}
+          {who === "greis" && <path d="M-112 40 Q-104 210 -30 330 Q0 360 30 330 Q104 210 112 40 Q84 104 46 96 Q0 84 -46 96 Q-84 104 -112 40 Z M-32 122 Q0 112 32 122 Q24 146 0 146 Q-24 146 -32 122 Z" fillRule="evenodd" fill={c.hair} />}
+          {(who === "frau1" || who === "frau2") && (
+            <>
+              <path d="M-120 -40 C-126 -160 126 -160 120 -40 C124 70 74 172 0 180 C-74 172 -124 70 -120 -40 Z M-160 -30 C-176 -270 176 -270 160 -30 Q176 120 110 210 Q0 270 -110 210 Q-176 120 -160 -30 Z" fillRule="evenodd" fill={c.hair} />
+              <path d="M-20 224 L-90 330 L-10 300 L70 350 L24 224 Z" fill={c.hair} />
+              <path d="M-136 -100 Q0 -226 136 -100" fill="none" strokeWidth={5} opacity={0.6} />
+            </>
+          )}
+          {who === "baby" && <path d="M-46 -176 Q-10 -120 34 -150 Q10 -160 20 -186" fill="none" stroke={c.hair} strokeWidth={14} />}
           {who === "kofi3" && <path d="M-88 104 Q-60 196 0 200 Q60 196 88 104 Q60 150 34 146 Q0 158 -34 146 Q-60 150 -88 104 Z" fill={c.hair} />}
           {who === "ama" && (
             <>
@@ -554,5 +584,90 @@ export const Plate: React.FC<{ x: number; y: number; s?: number; full?: number }
         ))}
       </g>
     )}
+  </Ink>
+);
+
+/* ---------- Albanien: Mauer, Burg, Wiege, Korb ---------- */
+const STONE = ["#9a9484", "#86806f", "#aaa391", "#7a7566", "#928a78"];
+/** Bruchsteinmauer, wächst von y (unten) nach oben. rows darf Komma haben: oberste Reihe setzt sich gerade.
+    move(Reihe, Nr) verschiebt einzelne Steine: [dx, dy, Drehung] */
+export const Stones: React.FC<{ x: number; y: number; w: number; rows: number; rh?: number; seed?: string; o?: number; move?: (r: number, i: number) => [number, number, number] }> = ({ x, y, w, rows, rh = 100, seed = "m", o = 1, move }) => {
+  const out: React.ReactNode[] = [];
+  for (let r = 0; r < Math.ceil(rows); r++) {
+    const part = Math.min(1, rows - r);
+    const n = Math.max(2, Math.round(w / (rh * 1.7)));
+    const cut = Array.from({ length: n + 1 }).map((_, i) => (i === 0 ? 0 : i === n ? w : ((i + (r % 2 ? 0.3 : -0.2) + (random(seed + r + "c" + i) - 0.5) * 0.35) * w) / n));
+    for (let i = 0; i < Math.max(1, Math.round(n * part)); i++) {
+      const a = cut[i], b = cut[i + 1], X = x + (a + b) / 2, Y = y - (r + 0.5) * rh, W = b - a - 4, H = rh - 4;
+      const j = (k: string) => (random(seed + r + k + i) - 0.5) * rh * 0.16;
+      const [dx, dy, rot] = move ? move(r, i) : [0, 0, 0];
+      out.push(
+        <g key={`${r}-${i}`} transform={`translate(${X + dx} ${Y + dy}) rotate(${rot})`}>
+          <path d={`M${-W / 2 + 8 + j("a")} ${-H / 2} H${W / 2 - 8 + j("b")} L${W / 2} ${H / 2 - 10 + j("d")} L${W / 2 - 12} ${H / 2} H${-W / 2 + 10} L${-W / 2} ${-H / 2 + 14 + j("e")} Z`} fill={STONE[Math.floor(random(seed + r + "f" + i) * 5)]} />
+          <path d={`M${-W / 2 + 22} ${-H / 2 + 18} H${W * 0.1}`} stroke="#c8c2b0" strokeWidth={rh * 0.06} opacity={0.5} />
+        </g>
+      );
+    }
+  }
+  return <Ink w={Math.max(4, rh * 0.08)} o={o}>{out}</Ink>;
+};
+/** Fertige Burg auf dem Felsen, Ursprung = Mitte unten am Fels */
+export const Castle: React.FC<{ x: number; y: number; s: number; dark?: number; seed?: string }> = ({ x, y, s, dark = 0 }) => {
+  const id = uid();
+  const wall = "M-400 -300 V-430 H-370 V-406 H-340 V-430 H-310 V-406 H-280 V-560 H-256 V-530 H-226 V-560 H-196 V-530 H-166 V-560 H-140 V-410 H-90 V-436 H-60 V-410 H-30 V-436 H0 V-410 H40 V-640 H66 V-606 H98 V-640 H130 V-606 H162 V-640 H190 V-420 H230 V-446 H260 V-420 H300 V-446 H330 V-420 H380 V-300 Z";
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      <defs>
+        <clipPath id={id}>
+          <path d={wall} />
+        </clipPath>
+      </defs>
+      <Ink w={9}>
+        <path d="M-620 0 L-520 -120 L-470 -250 L-400 -300 H380 L460 -230 L520 -110 L640 0 Z" fill="#6e7058" />
+        <path d="M-430 -240 L-360 -90 M-250 -290 L-220 -120 L-270 -40 M20 -290 L60 -150 M250 -290 L230 -160 L290 -50 M410 -240 L380 -130" fill="none" strokeWidth={6} opacity={0.6} />
+      </Ink>
+      <g clipPath={`url(#${id})`}>
+        <Stones x={-410} y={-290} w={800} rows={9} rh={40} seed="burg" />
+        <path d="M150 -660 H190 V-300 H150 Z M-170 -560 H-140 V-300 H-170 Z M300 -460 H380 V-300 H300 Z" fill="#000" opacity={0.25} />
+      </g>
+      <Ink w={9}>
+        <path d={wall} fill="none" />
+        <path d="M-60 -300 V-350 Q-20 -396 20 -350 V-300 Z" fill="#17130f" />
+        <path d="M104 -560 h22 v50 h-22 Z M-222 -490 h20 v44 h-20 Z" fill="#17130f" />
+      </Ink>
+      {dark > 0 && <path d="M-620 0 L-520 -120 L-470 -250 L-400 -300 V-430 H-280 V-560 H-140 V-410 H40 V-640 H190 V-420 H380 V-300 L460 -230 L520 -110 L640 0 Z" fill="#070912" opacity={dark} />}
+    </g>
+  );
+};
+/** Holzwiege mit Baby. Ursprung = Mitte oben am Rand */
+export const Cradle: React.FC<{ x: number; y: number; s?: number; rot?: number; f?: number; sleep?: boolean; mouth?: Mouth }> = ({ x, y, s = 1, rot = 0, f = 0, sleep, mouth = "zu" }) => (
+  <g transform={`translate(${x} ${y}) scale(${s}) rotate(${rot} 0 380)`}>
+    <Ink w={10}>
+      <path d="M-250 -190 Q-150 -300 0 -300 Q150 -300 250 -190 L236 60 H-236 Z" fill="#5a3820" />
+      <path d="M-190 -150 Q0 -260 190 -150 L200 40 H-200 Z" fill="#e6dfcb" />
+    </Ink>
+    <Bust who="baby" x={0} y={-60} s={0.72} body={false} f={f} lid={sleep ? 1 : 0.1} mouth={mouth} still={sleep} />
+    <Ink w={10}>
+      <path d="M-226 66 Q-120 20 0 40 Q120 20 226 66 L200 300 H-200 Z" fill="#8a2c24" />
+      <path d="M-222 110 Q0 70 222 110 M-214 150 Q0 112 214 150" fill="none" stroke="#e0d8c4" strokeWidth={12} />
+      <path d="M-262 160 H262 L214 380 H-214 Z" fill="#7a5030" />
+      <path d="M0 200 l34 40 l-34 40 l-34 -40 Z M-120 200 l34 40 l-34 40 l-34 -40 Z M120 200 l34 40 l-34 40 l-34 -40 Z" fill="#c8983a" />
+      <path d="M-270 380 Q0 500 270 380" fill="none" strokeWidth={34} />
+      <path d="M-270 380 Q0 500 270 380" fill="none" stroke="#5a3820" strokeWidth={18} />
+    </Ink>
+  </g>
+);
+/** Korb mit Brot, Käse und Tuch. Ursprung = Boden Mitte */
+export const Basket: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
+  <Ink w={10} t={`translate(${x} ${y}) scale(${s})`}>
+    <path d="M-190 -230 Q-180 -520 0 -520 Q180 -520 190 -230" fill="none" strokeWidth={44} />
+    <path d="M-190 -230 Q-180 -520 0 -520 Q180 -520 190 -230" fill="none" stroke="#a8763c" strokeWidth={26} />
+    <ellipse cx={-70} cy={-270} rx={130} ry={76} fill="#c8893e" />
+    <path d="M-130 -310 l26 50 M-80 -330 l26 56 M-30 -322 l22 50" fill="none" stroke="#f0d8a0" strokeWidth={10} />
+    <path d="M40 -240 L70 -350 L190 -290 L180 -230 Z" fill="#ece0b0" />
+    <path d="M-220 -240 H220 L180 0 H-180 Z" fill="#a8763c" />
+    {[0, 1, 2].map((r) => [0, 1, 2, 3, 4, 5].map((i) => <path key={`${r}${i}`} d={`M${-186 + i * 66 + (r % 2) * 20} ${-206 + r * 64} q24 -22 48 0`} fill="none" stroke="#6a4420" strokeWidth={11} />))}
+    <path d="M-226 -250 Q-120 -190 20 -240 L60 -110 L0 -150 L-60 -90 L-110 -140 L-170 -90 Z" fill="#e0d8c4" />
+    <path d="M-206 -214 Q-120 -160 30 -206" fill="none" stroke="#a83426" strokeWidth={11} />
   </Ink>
 );

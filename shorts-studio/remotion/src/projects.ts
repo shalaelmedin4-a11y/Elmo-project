@@ -26,6 +26,8 @@ import torajaTiming from "./timing/toraja.json";
 import { SCENES as TORAJA } from "./scenes_toraja";
 import togoTiming from "./timing/togo.json";
 import { SCENES as TOGO } from "./scenes_togo";
+import albanienTiming from "./timing/albanien.json";
+import { SCENES as ALBANIEN } from "./scenes_albanien";
 
 export const PROJECTS: Project[] = [
   { id: "Licht2347", timing: licht2347Timing as Timing, scenes: LICHT_2347, focus: [], portrait: true },
@@ -39,4 +41,5 @@ export const PROJECTS: Project[] = [
   { id: "Puppenhaus", timing: puppenhausTiming as Timing, scenes: PUPPENHAUS, focus: [], portrait: true },
   { id: "Toraja", timing: torajaTiming as Timing, scenes: TORAJA, focus: [], portrait: true, serifFrom: 2 },
   { id: "Togo", timing: togoTiming as Timing, scenes: TOGO, focus: [], portrait: true, serifFrom: 2 },
+  { id: "Albanien", timing: albanienTiming as Timing, scenes: ALBANIEN, focus: [], portrait: true, serifFrom: 2 },
 ];

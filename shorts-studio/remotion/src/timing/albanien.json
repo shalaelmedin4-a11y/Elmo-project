@@ -1,0 +1,1033 @@
+{
+ "fps": 30,
+ "duration": 81.932,
+ "audio": null,
+ "music": null,
+ "words": [
+  {
+   "text": "Wo",
+   "start": 0.03,
+   "end": 0.246
+  },
+  {
+   "text": "wirst",
+   "start": 0.246,
+   "end": 0.591
+  },
+  {
+   "text": "du",
+   "start": 0.591,
+   "end": 0.807
+  },
+  {
+   "text": "diesmal",
+   "start": 0.807,
+   "end": 1.238
+  },
+  {
+   "text": "geboren?",
+   "start": 1.238,
+   "end": 1.712
+  },
+  {
+   "text": "Albanien.",
+   "start": 2.062,
+   "end": 2.579
+  },
+  {
+   "text": "Hoch",
+   "start": 2.959,
+   "end": 3.261
+  },
+  {
+   "text": "über",
+   "start": 3.261,
+   "end": 3.563
+  },
+  {
+   "text": "der",
+   "start": 3.563,
+   "end": 3.822
+  },
+  {
+   "text": "Stadt",
+   "start": 3.822,
+   "end": 4.167
+  },
+  {
+   "text": "Shkodra.",
+   "start": 4.167,
+   "end": 4.641
+  },
+  {
+   "text": "Du",
+   "start": 5.371,
+   "end": 5.587
+  },
+  {
+   "text": "hast",
+   "start": 5.587,
+   "end": 5.889
+  },
+  {
+   "text": "einen",
+   "start": 5.889,
+   "end": 6.234
+  },
+  {
+   "text": "Mann,",
+   "start": 6.234,
+   "end": 6.579
+  },
+  {
+   "text": "ein",
+   "start": 6.779,
+   "end": 7.038
+  },
+  {
+   "text": "Baby",
+   "start": 7.038,
+   "end": 7.34
+  },
+  {
+   "text": "und",
+   "start": 7.34,
+   "end": 7.599
+  },
+  {
+   "text": "ein",
+   "start": 7.599,
+   "end": 7.858
+  },
+  {
+   "text": "ruhiges",
+   "start": 7.858,
+   "end": 8.289
+  },
+  {
+   "text": "Leben.",
+   "start": 8.289,
+   "end": 8.677
+  },
+  {
+   "text": "Dein",
+   "start": 9.407,
+   "end": 9.709
+  },
+  {
+   "text": "Mann",
+   "start": 9.709,
+   "end": 10.011
+  },
+  {
+   "text": "und",
+   "start": 10.011,
+   "end": 10.27
+  },
+  {
+   "text": "seine",
+   "start": 10.27,
+   "end": 10.615
+  },
+  {
+   "text": "zwei",
+   "start": 10.615,
+   "end": 10.917
+  },
+  {
+   "text": "Brüder",
+   "start": 10.917,
+   "end": 11.305
+  },
+  {
+   "text": "bauen",
+   "start": 11.305,
+   "end": 11.65
+  },
+  {
+   "text": "eine",
+   "start": 11.65,
+   "end": 11.952
+  },
+  {
+   "text": "Burg.",
+   "start": 11.952,
+   "end": 12.297
+  },
+  {
+   "text": "Jeden",
+   "start": 13.027,
+   "end": 13.372
+  },
+  {
+   "text": "Tag",
+   "start": 13.372,
+   "end": 13.631
+  },
+  {
+   "text": "mauern",
+   "start": 13.631,
+   "end": 14.019
+  },
+  {
+   "text": "sie",
+   "start": 14.019,
+   "end": 14.278
+  },
+  {
+   "text": "bis",
+   "start": 14.278,
+   "end": 14.537
+  },
+  {
+   "text": "zum",
+   "start": 14.537,
+   "end": 14.796
+  },
+  {
+   "text": "Abend.",
+   "start": 14.796,
+   "end": 15.184
+  },
+  {
+   "text": "Aber",
+   "start": 15.914,
+   "end": 16.216
+  },
+  {
+   "text": "jede",
+   "start": 16.216,
+   "end": 16.518
+  },
+  {
+   "text": "Nacht",
+   "start": 16.518,
+   "end": 16.863
+  },
+  {
+   "text": "stürzt",
+   "start": 16.863,
+   "end": 17.251
+  },
+  {
+   "text": "alles",
+   "start": 17.251,
+   "end": 17.596
+  },
+  {
+   "text": "wieder",
+   "start": 17.596,
+   "end": 17.984
+  },
+  {
+   "text": "ein.",
+   "start": 17.984,
+   "end": 18.286
+  },
+  {
+   "text": "Dann",
+   "start": 19.016,
+   "end": 19.318
+  },
+  {
+   "text": "kommt",
+   "start": 19.318,
+   "end": 19.663
+  },
+  {
+   "text": "ein",
+   "start": 19.663,
+   "end": 19.922
+  },
+  {
+   "text": "alter",
+   "start": 19.922,
+   "end": 20.267
+  },
+  {
+   "text": "Mann",
+   "start": 20.267,
+   "end": 20.569
+  },
+  {
+   "text": "auf",
+   "start": 20.569,
+   "end": 20.828
+  },
+  {
+   "text": "den",
+   "start": 20.828,
+   "end": 21.087
+  },
+  {
+   "text": "Hügel.",
+   "start": 21.087,
+   "end": 21.475
+  },
+  {
+   "text": "Er",
+   "start": 22.205,
+   "end": 22.421
+  },
+  {
+   "text": "sagt:",
+   "start": 22.421,
+   "end": 22.766
+  },
+  {
+   "text": "Diese",
+   "start": 23.146,
+   "end": 23.491
+  },
+  {
+   "text": "Burg",
+   "start": 23.491,
+   "end": 23.793
+  },
+  {
+   "text": "will",
+   "start": 23.793,
+   "end": 24.095
+  },
+  {
+   "text": "einen",
+   "start": 24.095,
+   "end": 24.44
+  },
+  {
+   "text": "Menschen.",
+   "start": 24.44,
+   "end": 24.957
+  },
+  {
+   "text": "Wer",
+   "start": 25.687,
+   "end": 25.946
+  },
+  {
+   "text": "morgen",
+   "start": 25.946,
+   "end": 26.334
+  },
+  {
+   "text": "das",
+   "start": 26.334,
+   "end": 26.593
+  },
+  {
+   "text": "Essen",
+   "start": 26.593,
+   "end": 26.938
+  },
+  {
+   "text": "bringt,",
+   "start": 26.938,
+   "end": 27.369
+  },
+  {
+   "text": "wird",
+   "start": 27.569,
+   "end": 27.871
+  },
+  {
+   "text": "eingemauert.",
+   "start": 27.871,
+   "end": 28.517
+  },
+  {
+   "text": "Die",
+   "start": 29.247,
+   "end": 29.506
+  },
+  {
+   "text": "Brüder",
+   "start": 29.506,
+   "end": 29.894
+  },
+  {
+   "text": "schwören,",
+   "start": 29.894,
+   "end": 30.411
+  },
+  {
+   "text": "ihren",
+   "start": 30.611,
+   "end": 30.956
+  },
+  {
+   "text": "Frauen",
+   "start": 30.956,
+   "end": 31.344
+  },
+  {
+   "text": "nichts",
+   "start": 31.344,
+   "end": 31.732
+  },
+  {
+   "text": "zu",
+   "start": 31.732,
+   "end": 31.948
+  },
+  {
+   "text": "sagen.",
+   "start": 31.948,
+   "end": 32.336
+  },
+  {
+   "text": "Aber",
+   "start": 33.066,
+   "end": 33.368
+  },
+  {
+   "text": "zwei",
+   "start": 33.368,
+   "end": 33.67
+  },
+  {
+   "text": "von",
+   "start": 33.67,
+   "end": 33.929
+  },
+  {
+   "text": "ihnen",
+   "start": 33.929,
+   "end": 34.274
+  },
+  {
+   "text": "brechen",
+   "start": 34.274,
+   "end": 34.705
+  },
+  {
+   "text": "den",
+   "start": 34.705,
+   "end": 34.964
+  },
+  {
+   "text": "Schwur.",
+   "start": 34.964,
+   "end": 35.395
+  },
+  {
+   "text": "Nur",
+   "start": 36.125,
+   "end": 36.384
+  },
+  {
+   "text": "dein",
+   "start": 36.384,
+   "end": 36.686
+  },
+  {
+   "text": "Mann",
+   "start": 36.686,
+   "end": 36.988
+  },
+  {
+   "text": "sagt",
+   "start": 36.988,
+   "end": 37.29
+  },
+  {
+   "text": "dir",
+   "start": 37.29,
+   "end": 37.549
+  },
+  {
+   "text": "kein",
+   "start": 37.549,
+   "end": 37.851
+  },
+  {
+   "text": "Wort.",
+   "start": 37.851,
+   "end": 38.196
+  },
+  {
+   "text": "Am",
+   "start": 38.926,
+   "end": 39.142
+  },
+  {
+   "text": "Morgen",
+   "start": 39.142,
+   "end": 39.53
+  },
+  {
+   "text": "haben",
+   "start": 39.53,
+   "end": 39.875
+  },
+  {
+   "text": "die",
+   "start": 39.875,
+   "end": 40.134
+  },
+  {
+   "text": "anderen",
+   "start": 40.134,
+   "end": 40.565
+  },
+  {
+   "text": "Frauen",
+   "start": 40.565,
+   "end": 40.953
+  },
+  {
+   "text": "plötzlich",
+   "start": 40.953,
+   "end": 41.47
+  },
+  {
+   "text": "keine",
+   "start": 41.47,
+   "end": 41.815
+  },
+  {
+   "text": "Zeit.",
+   "start": 41.815,
+   "end": 42.16
+  },
+  {
+   "text": "Also",
+   "start": 42.89,
+   "end": 43.192
+  },
+  {
+   "text": "nimmst",
+   "start": 43.192,
+   "end": 43.58
+  },
+  {
+   "text": "du",
+   "start": 43.58,
+   "end": 43.796
+  },
+  {
+   "text": "den",
+   "start": 43.796,
+   "end": 44.055
+  },
+  {
+   "text": "Korb",
+   "start": 44.055,
+   "end": 44.357
+  },
+  {
+   "text": "und",
+   "start": 44.357,
+   "end": 44.616
+  },
+  {
+   "text": "gehst",
+   "start": 44.616,
+   "end": 44.961
+  },
+  {
+   "text": "hinauf.",
+   "start": 44.961,
+   "end": 45.392
+  },
+  {
+   "text": "Oben",
+   "start": 46.122,
+   "end": 46.424
+  },
+  {
+   "text": "sieht",
+   "start": 46.424,
+   "end": 46.769
+  },
+  {
+   "text": "dich",
+   "start": 46.769,
+   "end": 47.071
+  },
+  {
+   "text": "keiner",
+   "start": 47.071,
+   "end": 47.459
+  },
+  {
+   "text": "an.",
+   "start": 47.459,
+   "end": 47.718
+  },
+  {
+   "text": "Und",
+   "start": 48.098,
+   "end": 48.357
+  },
+  {
+   "text": "dein",
+   "start": 48.357,
+   "end": 48.659
+  },
+  {
+   "text": "Mann",
+   "start": 48.659,
+   "end": 48.961
+  },
+  {
+   "text": "weint.",
+   "start": 48.961,
+   "end": 49.349
+  },
+  {
+   "text": "Stein",
+   "start": 50.079,
+   "end": 50.424
+  },
+  {
+   "text": "für",
+   "start": 50.424,
+   "end": 50.683
+  },
+  {
+   "text": "Stein",
+   "start": 50.683,
+   "end": 51.028
+  },
+  {
+   "text": "wächst",
+   "start": 51.028,
+   "end": 51.416
+  },
+  {
+   "text": "die",
+   "start": 51.416,
+   "end": 51.675
+  },
+  {
+   "text": "Mauer",
+   "start": 51.675,
+   "end": 52.02
+  },
+  {
+   "text": "um",
+   "start": 52.02,
+   "end": 52.236
+  },
+  {
+   "text": "dich",
+   "start": 52.236,
+   "end": 52.538
+  },
+  {
+   "text": "herum.",
+   "start": 52.538,
+   "end": 52.926
+  },
+  {
+   "text": "Du",
+   "start": 53.656,
+   "end": 53.872
+  },
+  {
+   "text": "bittest",
+   "start": 53.872,
+   "end": 54.303
+  },
+  {
+   "text": "nur",
+   "start": 54.303,
+   "end": 54.562
+  },
+  {
+   "text": "um",
+   "start": 54.562,
+   "end": 54.778
+  },
+  {
+   "text": "eins:",
+   "start": 54.778,
+   "end": 55.123
+  },
+  {
+   "text": "Lasst",
+   "start": 55.503,
+   "end": 55.848
+  },
+  {
+   "text": "ein",
+   "start": 55.848,
+   "end": 56.107
+  },
+  {
+   "text": "Loch",
+   "start": 56.107,
+   "end": 56.409
+  },
+  {
+   "text": "für",
+   "start": 56.409,
+   "end": 56.668
+  },
+  {
+   "text": "mein",
+   "start": 56.668,
+   "end": 56.97
+  },
+  {
+   "text": "Baby.",
+   "start": 56.97,
+   "end": 57.315
+  },
+  {
+   "text": "Eine",
+   "start": 58.045,
+   "end": 58.347
+  },
+  {
+   "text": "Hand,",
+   "start": 58.347,
+   "end": 58.692
+  },
+  {
+   "text": "um",
+   "start": 58.892,
+   "end": 59.108
+  },
+  {
+   "text": "es",
+   "start": 59.108,
+   "end": 59.324
+  },
+  {
+   "text": "zu",
+   "start": 59.324,
+   "end": 59.54
+  },
+  {
+   "text": "streicheln.",
+   "start": 59.54,
+   "end": 60.143
+  },
+  {
+   "text": "Einen",
+   "start": 60.523,
+   "end": 60.868
+  },
+  {
+   "text": "Fuß,",
+   "start": 60.868,
+   "end": 61.17
+  },
+  {
+   "text": "um",
+   "start": 61.37,
+   "end": 61.586
+  },
+  {
+   "text": "die",
+   "start": 61.586,
+   "end": 61.845
+  },
+  {
+   "text": "Wiege",
+   "start": 61.845,
+   "end": 62.19
+  },
+  {
+   "text": "zu",
+   "start": 62.19,
+   "end": 62.406
+  },
+  {
+   "text": "schaukeln.",
+   "start": 62.406,
+   "end": 62.966
+  },
+  {
+   "text": "Dann",
+   "start": 63.696,
+   "end": 63.998
+  },
+  {
+   "text": "kommt",
+   "start": 63.998,
+   "end": 64.343
+  },
+  {
+   "text": "der",
+   "start": 64.343,
+   "end": 64.602
+  },
+  {
+   "text": "letzte",
+   "start": 64.602,
+   "end": 64.99
+  },
+  {
+   "text": "Stein.",
+   "start": 64.99,
+   "end": 65.378
+  },
+  {
+   "text": "Und",
+   "start": 66.108,
+   "end": 66.367
+  },
+  {
+   "text": "die",
+   "start": 66.367,
+   "end": 66.626
+  },
+  {
+   "text": "Burg",
+   "start": 66.626,
+   "end": 66.928
+  },
+  {
+   "text": "ist",
+   "start": 66.928,
+   "end": 67.187
+  },
+  {
+   "text": "nie",
+   "start": 67.187,
+   "end": 67.446
+  },
+  {
+   "text": "wieder",
+   "start": 67.446,
+   "end": 67.834
+  },
+  {
+   "text": "eingestürzt.",
+   "start": 67.834,
+   "end": 68.48
+  },
+  {
+   "text": "Das",
+   "start": 69.21,
+   "end": 69.469
+  },
+  {
+   "text": "ist",
+   "start": 69.469,
+   "end": 69.728
+  },
+  {
+   "text": "eine",
+   "start": 69.728,
+   "end": 70.03
+  },
+  {
+   "text": "Legende.",
+   "start": 70.03,
+   "end": 70.504
+  },
+  {
+   "text": "Aber",
+   "start": 70.884,
+   "end": 71.186
+  },
+  {
+   "text": "die",
+   "start": 71.186,
+   "end": 71.445
+  },
+  {
+   "text": "Burg",
+   "start": 71.445,
+   "end": 71.747
+  },
+  {
+   "text": "gibt",
+   "start": 71.747,
+   "end": 72.049
+  },
+  {
+   "text": "es",
+   "start": 72.049,
+   "end": 72.265
+  },
+  {
+   "text": "wirklich,",
+   "start": 72.265,
+   "end": 72.782
+  },
+  {
+   "text": "und",
+   "start": 72.982,
+   "end": 73.241
+  },
+  {
+   "text": "an",
+   "start": 73.241,
+   "end": 73.457
+  },
+  {
+   "text": "ihrem",
+   "start": 73.457,
+   "end": 73.802
+  },
+  {
+   "text": "Tor",
+   "start": 73.802,
+   "end": 74.061
+  },
+  {
+   "text": "hängt",
+   "start": 74.061,
+   "end": 74.406
+  },
+  {
+   "text": "weißer",
+   "start": 74.406,
+   "end": 74.794
+  },
+  {
+   "text": "Kalk.",
+   "start": 74.794,
+   "end": 75.139
+  },
+  {
+   "text": "Manche",
+   "start": 75.519,
+   "end": 75.907
+  },
+  {
+   "text": "sagen:",
+   "start": 75.907,
+   "end": 76.295
+  },
+  {
+   "text": "Das",
+   "start": 76.675,
+   "end": 76.934
+  },
+  {
+   "text": "ist",
+   "start": 76.934,
+   "end": 77.193
+  },
+  {
+   "text": "ihre",
+   "start": 77.193,
+   "end": 77.495
+  },
+  {
+   "text": "Milch.",
+   "start": 77.495,
+   "end": 77.883
+  },
+  {
+   "text": "Such",
+   "start": 78.613,
+   "end": 78.915
+  },
+  {
+   "text": "mal",
+   "start": 78.915,
+   "end": 79.174
+  },
+  {
+   "text": "nach:",
+   "start": 79.174,
+   "end": 79.519
+  },
+  {
+   "text": "Burg",
+   "start": 79.899,
+   "end": 80.201
+  },
+  {
+   "text": "Rozafa.",
+   "start": 80.201,
+   "end": 80.632
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.032
+  },
+  {
+   "start": 2.032,
+   "end": 5.341
+  },
+  {
+   "start": 5.341,
+   "end": 9.377
+  },
+  {
+   "start": 9.377,
+   "end": 12.997
+  },
+  {
+   "start": 12.997,
+   "end": 15.884
+  },
+  {
+   "start": 15.884,
+   "end": 18.986
+  },
+  {
+   "start": 18.986,
+   "end": 22.175
+  },
+  {
+   "start": 22.175,
+   "end": 25.657
+  },
+  {
+   "start": 25.657,
+   "end": 29.217
+  },
+  {
+   "start": 29.217,
+   "end": 33.036
+  },
+  {
+   "start": 33.036,
+   "end": 36.095
+  },
+  {
+   "start": 36.095,
+   "end": 38.896
+  },
+  {
+   "start": 38.896,
+   "end": 42.86
+  },
+  {
+   "start": 42.86,
+   "end": 46.092
+  },
+  {
+   "start": 46.092,
+   "end": 50.049
+  },
+  {
+   "start": 50.049,
+   "end": 53.626
+  },
+  {
+   "start": 53.626,
+   "end": 58.015
+  },
+  {
+   "start": 58.015,
+   "end": 63.666
+  },
+  {
+   "start": 63.666,
+   "end": 66.078
+  },
+  {
+   "start": 66.078,
+   "end": 69.18
+  },
+  {
+   "start": 69.18,
+   "end": 78.583
+  },
+  {
+   "start": 78.583,
+   "end": 81.932
+  }
+ ]
+}

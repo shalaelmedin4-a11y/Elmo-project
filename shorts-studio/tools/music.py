@@ -89,3 +89,46 @@ def gap(o, a, b):
     w[:e] = np.linspace(1, 0, e)
     w[-e:] = np.linspace(0, 1, e)
     o[i:j] *= w
+
+
+class Score:
+    """Szenenmusik auf einer Spur T (sound.Track): Flächen, Zupf- und Blasinstrumente, Trommel. Ergebnis in .o"""
+
+    def __init__(self, T):
+        self.T, self.o = T, np.zeros(len(T.t))
+
+    def _put(self, when, x, g):
+        i = int(when * R)
+        x = x[: max(len(self.o) - i, 0)]
+        self.o[i : i + len(x)] += x * g
+
+    def pad(self, a, b, notes, g, bright=900, fade=0.5, rise=0, trem=0, seed=1):
+        """Streicherfläche von a bis b; rise = Halbtöne Anstieg, trem = Zittern in Hz"""
+        from types import SimpleNamespace
+        k = np.arange(int((b - a) * R)) / R
+        U = SimpleNamespace(t=k, env=lambda p: np.interp(k, [q[0] for q in p], [q[1] for q in p]))
+        x = strings(U, notes, [(0, 0), (b - a, rise)], [(0, 0), (fade, 1), (max(b - a - fade, fade + 0.01), 1), (b - a, 0)], bright, seed)
+        if trem:
+            x *= 0.45 + 0.55 * np.sin(np.pi * trem * k) ** 2
+        self._put(a, x, g)
+
+    def drum(self, when, g, f=95):
+        k = np.arange(int(0.5 * R)) / R
+        x = np.sin(2 * np.pi * np.cumsum(f * (1 + 0.9 * np.exp(-k * 40))) / R) * np.exp(-k * 9) + 0.35 * np.sin(2 * np.pi * f * 2.3 * k) * np.exp(-k * 18) + 0.3 * self.T.band(0.5, 500, 3000)[: len(k)] * np.exp(-k * 60)
+        self._put(when, x, g)
+
+    def pluck(self, when, m, g, decay=2.6):
+        """Langhalslaute (Çifteli): heller Drahtton"""
+        k = np.arange(int(1.6 * R)) / R
+        x = sum(np.sin(2 * np.pi * hz(m) * n * (1 + 0.0004 * n * n) * k + n) * np.exp(-k * decay * (0.7 + 0.45 * n)) * abs(np.sin(n * 0.5)) / n ** 0.75 for n in range(1, 13))
+        self._put(when, x * np.minimum(1, k * 900) * 0.8, g)
+
+    def flute(self, when, m, length, g, slide=0.0):
+        """Hirtenflöte mit Atem und Vibrato; slide = Halbtöne, um die der Ton am Ende abrutscht"""
+        k = np.arange(int(length * R)) / R
+        u = k / length
+        f = hz(m) * 2 ** ((slide * u ** 3 - 0.5 * np.exp(-k * 30) + 0.16 * np.minimum(1, k * 2) * np.sin(2 * np.pi * 5.2 * k)) / 12)
+        ph = 2 * np.pi * np.cumsum(f) / R
+        env = np.minimum(1, k * 14) * np.minimum(1, (length - k) * 7)
+        x = np.sin(ph) + 0.22 * np.sin(2 * ph) + 0.08 * np.sin(3 * ph) + 0.3 * self.T.band(length + 0.02, 1200, 5000)[: len(k)] * (0.25 + np.exp(-k * 22))
+        self._put(when, x * env * 0.6, g)
