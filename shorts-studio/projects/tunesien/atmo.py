@@ -53,7 +53,7 @@ def lachen(when, f0, g, n=5):
 
 wind = lambda a, b, g: noise(a, b - a, 250, 1300, g, lambda u: np.minimum(1, u * 6) * np.minimum(1, (1 - u) * 6) * (0.65 + 0.35 * np.sin(u * (b - a) * 2.4)))
 
-er, kinder, erk, leer = at(6, 0.58), at(10, 0.3), at(12, 0.5), at(19, 0.42)
+er, kinder, erk, leer = at(6, 0.58), at(10, 0.5), at(12, 0.5), at(19, 0.42)
 bild = [at(7), at(7, 0.36), at(7, 0.64)]
 T.wind(0.03)
 # 1/2 Rad und Nadel

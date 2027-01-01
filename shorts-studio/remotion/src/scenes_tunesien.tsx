@@ -155,7 +155,7 @@ const S09: React.FC<SceneProps> = ({ f, dur }) => {
 };
 /* 10 Erwachsene lachen, Kinder schreien */
 const S10: React.FC<SceneProps> = ({ f, dur }) => {
-  const b = ease(lerp(f, [dur * 0.3, dur * 0.3 + 6], [1, 0]));
+  const b = ease(lerp(f, [dur * 0.5, dur * 0.5 + 6], [1, 0]));
   const h = Math.abs(Math.sin(f / 3)) * 16;
   return (
     <Z f={f} dur={dur} z={0.05}>
