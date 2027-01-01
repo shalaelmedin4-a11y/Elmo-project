@@ -1,0 +1,938 @@
+{
+ "fps": 30,
+ "duration": 78.893,
+ "audio": null,
+ "music": null,
+ "words": [
+  {
+   "text": "Wo",
+   "start": 0.03,
+   "end": 0.246
+  },
+  {
+   "text": "wirst",
+   "start": 0.246,
+   "end": 0.591
+  },
+  {
+   "text": "du",
+   "start": 0.591,
+   "end": 0.807
+  },
+  {
+   "text": "diesmal",
+   "start": 0.807,
+   "end": 1.238
+  },
+  {
+   "text": "geboren?",
+   "start": 1.238,
+   "end": 1.712
+  },
+  {
+   "text": "Tunesien.",
+   "start": 2.442,
+   "end": 2.959
+  },
+  {
+   "text": "In",
+   "start": 3.339,
+   "end": 3.555
+  },
+  {
+   "text": "der",
+   "start": 3.555,
+   "end": 3.814
+  },
+  {
+   "text": "Altstadt",
+   "start": 3.814,
+   "end": 4.288
+  },
+  {
+   "text": "von",
+   "start": 4.288,
+   "end": 4.547
+  },
+  {
+   "text": "Tunis.",
+   "start": 4.547,
+   "end": 4.935
+  },
+  {
+   "text": "Du",
+   "start": 5.665,
+   "end": 5.881
+  },
+  {
+   "text": "bist",
+   "start": 5.881,
+   "end": 6.183
+  },
+  {
+   "text": "acht",
+   "start": 6.183,
+   "end": 6.485
+  },
+  {
+   "text": "und",
+   "start": 6.485,
+   "end": 6.744
+  },
+  {
+   "text": "putzt",
+   "start": 6.744,
+   "end": 7.089
+  },
+  {
+   "text": "ein",
+   "start": 7.089,
+   "end": 7.348
+  },
+  {
+   "text": "Haus,",
+   "start": 7.348,
+   "end": 7.693
+  },
+  {
+   "text": "das",
+   "start": 7.893,
+   "end": 8.152
+  },
+  {
+   "text": "nicht",
+   "start": 8.152,
+   "end": 8.497
+  },
+  {
+   "text": "dir",
+   "start": 8.497,
+   "end": 8.756
+  },
+  {
+   "text": "gehört.",
+   "start": 8.756,
+   "end": 9.187
+  },
+  {
+   "text": "Nach",
+   "start": 9.917,
+   "end": 10.219
+  },
+  {
+   "text": "deinen",
+   "start": 10.219,
+   "end": 10.607
+  },
+  {
+   "text": "Eltern",
+   "start": 10.607,
+   "end": 10.995
+  },
+  {
+   "text": "darfst",
+   "start": 10.995,
+   "end": 11.383
+  },
+  {
+   "text": "du",
+   "start": 11.383,
+   "end": 11.599
+  },
+  {
+   "text": "nicht",
+   "start": 11.599,
+   "end": 11.944
+  },
+  {
+   "text": "fragen.",
+   "start": 11.944,
+   "end": 12.375
+  },
+  {
+   "text": "Eines",
+   "start": 13.105,
+   "end": 13.45
+  },
+  {
+   "text": "Tages",
+   "start": 13.45,
+   "end": 13.795
+  },
+  {
+   "text": "hörst",
+   "start": 13.795,
+   "end": 14.14
+  },
+  {
+   "text": "du",
+   "start": 14.14,
+   "end": 14.356
+  },
+  {
+   "text": "draußen",
+   "start": 14.356,
+   "end": 14.787
+  },
+  {
+   "text": "Eisen",
+   "start": 14.787,
+   "end": 15.132
+  },
+  {
+   "text": "klappern.",
+   "start": 15.132,
+   "end": 15.649
+  },
+  {
+   "text": "Alle",
+   "start": 16.379,
+   "end": 16.681
+  },
+  {
+   "text": "Kinder",
+   "start": 16.681,
+   "end": 17.069
+  },
+  {
+   "text": "rennen",
+   "start": 17.069,
+   "end": 17.457
+  },
+  {
+   "text": "weg.",
+   "start": 17.457,
+   "end": 17.759
+  },
+  {
+   "text": "Denn",
+   "start": 18.139,
+   "end": 18.441
+  },
+  {
+   "text": "er",
+   "start": 18.441,
+   "end": 18.657
+  },
+  {
+   "text": "kommt.",
+   "start": 18.657,
+   "end": 19.045
+  },
+  {
+   "text": "Eine",
+   "start": 19.775,
+   "end": 20.077
+  },
+  {
+   "text": "Maske",
+   "start": 20.077,
+   "end": 20.422
+  },
+  {
+   "text": "aus",
+   "start": 20.422,
+   "end": 20.681
+  },
+  {
+   "text": "Leder.",
+   "start": 20.681,
+   "end": 21.069
+  },
+  {
+   "text": "Ein",
+   "start": 21.449,
+   "end": 21.708
+  },
+  {
+   "text": "spitzer",
+   "start": 21.708,
+   "end": 22.139
+  },
+  {
+   "text": "Hut.",
+   "start": 22.139,
+   "end": 22.441
+  },
+  {
+   "text": "Kleider",
+   "start": 22.821,
+   "end": 23.252
+  },
+  {
+   "text": "aus",
+   "start": 23.252,
+   "end": 23.511
+  },
+  {
+   "text": "Fetzen.",
+   "start": 23.511,
+   "end": 23.942
+  },
+  {
+   "text": "Sie",
+   "start": 24.672,
+   "end": 24.931
+  },
+  {
+   "text": "nennen",
+   "start": 24.931,
+   "end": 25.319
+  },
+  {
+   "text": "ihn",
+   "start": 25.319,
+   "end": 25.578
+  },
+  {
+   "text": "Boussaadia.",
+   "start": 25.578,
+   "end": 26.181
+  },
+  {
+   "text": "Er",
+   "start": 26.911,
+   "end": 27.127
+  },
+  {
+   "text": "dreht",
+   "start": 27.127,
+   "end": 27.472
+  },
+  {
+   "text": "sich",
+   "start": 27.472,
+   "end": 27.774
+  },
+  {
+   "text": "im",
+   "start": 27.774,
+   "end": 27.99
+  },
+  {
+   "text": "Kreis",
+   "start": 27.99,
+   "end": 28.335
+  },
+  {
+   "text": "und",
+   "start": 28.335,
+   "end": 28.594
+  },
+  {
+   "text": "singt",
+   "start": 28.594,
+   "end": 28.939
+  },
+  {
+   "text": "ein",
+   "start": 28.939,
+   "end": 29.198
+  },
+  {
+   "text": "Lied.",
+   "start": 29.198,
+   "end": 29.543
+  },
+  {
+   "text": "Die",
+   "start": 30.273,
+   "end": 30.532
+  },
+  {
+   "text": "Erwachsenen",
+   "start": 30.532,
+   "end": 31.135
+  },
+  {
+   "text": "lachen.",
+   "start": 31.135,
+   "end": 31.566
+  },
+  {
+   "text": "Die",
+   "start": 31.946,
+   "end": 32.205
+  },
+  {
+   "text": "Kinder",
+   "start": 32.205,
+   "end": 32.593
+  },
+  {
+   "text": "schreien.",
+   "start": 32.593,
+   "end": 33.11
+  },
+  {
+   "text": "Nachts",
+   "start": 33.84,
+   "end": 34.228
+  },
+  {
+   "text": "hörst",
+   "start": 34.228,
+   "end": 34.573
+  },
+  {
+   "text": "du",
+   "start": 34.573,
+   "end": 34.789
+  },
+  {
+   "text": "ihn",
+   "start": 34.789,
+   "end": 35.048
+  },
+  {
+   "text": "wieder.",
+   "start": 35.048,
+   "end": 35.479
+  },
+  {
+   "text": "Direkt",
+   "start": 35.859,
+   "end": 36.247
+  },
+  {
+   "text": "unter",
+   "start": 36.247,
+   "end": 36.592
+  },
+  {
+   "text": "deinem",
+   "start": 36.592,
+   "end": 36.98
+  },
+  {
+   "text": "Fenster.",
+   "start": 36.98,
+   "end": 37.454
+  },
+  {
+   "text": "Und",
+   "start": 38.184,
+   "end": 38.443
+  },
+  {
+   "text": "plötzlich",
+   "start": 38.443,
+   "end": 38.96
+  },
+  {
+   "text": "merkst",
+   "start": 38.96,
+   "end": 39.348
+  },
+  {
+   "text": "du:",
+   "start": 39.348,
+   "end": 39.607
+  },
+  {
+   "text": "Du",
+   "start": 39.987,
+   "end": 40.203
+  },
+  {
+   "text": "kennst",
+   "start": 40.203,
+   "end": 40.591
+  },
+  {
+   "text": "dieses",
+   "start": 40.591,
+   "end": 40.979
+  },
+  {
+   "text": "Lied.",
+   "start": 40.979,
+   "end": 41.324
+  },
+  {
+   "text": "Du",
+   "start": 42.054,
+   "end": 42.27
+  },
+  {
+   "text": "schleichst",
+   "start": 42.27,
+   "end": 42.83
+  },
+  {
+   "text": "zur",
+   "start": 42.83,
+   "end": 43.089
+  },
+  {
+   "text": "Tür",
+   "start": 43.089,
+   "end": 43.348
+  },
+  {
+   "text": "und",
+   "start": 43.348,
+   "end": 43.607
+  },
+  {
+   "text": "schaust",
+   "start": 43.607,
+   "end": 44.038
+  },
+  {
+   "text": "durch",
+   "start": 44.038,
+   "end": 44.383
+  },
+  {
+   "text": "den",
+   "start": 44.383,
+   "end": 44.642
+  },
+  {
+   "text": "Spalt.",
+   "start": 44.642,
+   "end": 45.03
+  },
+  {
+   "text": "Er",
+   "start": 45.76,
+   "end": 45.976
+  },
+  {
+   "text": "nimmt",
+   "start": 45.976,
+   "end": 46.321
+  },
+  {
+   "text": "die",
+   "start": 46.321,
+   "end": 46.58
+  },
+  {
+   "text": "Maske",
+   "start": 46.58,
+   "end": 46.925
+  },
+  {
+   "text": "ab.",
+   "start": 46.925,
+   "end": 47.184
+  },
+  {
+   "text": "Und",
+   "start": 47.564,
+   "end": 47.823
+  },
+  {
+   "text": "er",
+   "start": 47.823,
+   "end": 48.039
+  },
+  {
+   "text": "weint.",
+   "start": 48.039,
+   "end": 48.427
+  },
+  {
+   "text": "Boussaadia",
+   "start": 49.157,
+   "end": 49.717
+  },
+  {
+   "text": "heißt:",
+   "start": 49.717,
+   "end": 50.105
+  },
+  {
+   "text": "Vater",
+   "start": 50.485,
+   "end": 50.83
+  },
+  {
+   "text": "von",
+   "start": 50.83,
+   "end": 51.089
+  },
+  {
+   "text": "Saadia.",
+   "start": 51.089,
+   "end": 51.52
+  },
+  {
+   "text": "Sklavenhändler",
+   "start": 52.25,
+   "end": 52.982
+  },
+  {
+   "text": "haben",
+   "start": 52.982,
+   "end": 53.327
+  },
+  {
+   "text": "ihm",
+   "start": 53.327,
+   "end": 53.586
+  },
+  {
+   "text": "seine",
+   "start": 53.586,
+   "end": 53.931
+  },
+  {
+   "text": "Tochter",
+   "start": 53.931,
+   "end": 54.362
+  },
+  {
+   "text": "geraubt.",
+   "start": 54.362,
+   "end": 54.836
+  },
+  {
+   "text": "Er",
+   "start": 55.566,
+   "end": 55.782
+  },
+  {
+   "text": "ist",
+   "start": 55.782,
+   "end": 56.041
+  },
+  {
+   "text": "ihr",
+   "start": 56.041,
+   "end": 56.3
+  },
+  {
+   "text": "durch",
+   "start": 56.3,
+   "end": 56.645
+  },
+  {
+   "text": "die",
+   "start": 56.645,
+   "end": 56.904
+  },
+  {
+   "text": "ganze",
+   "start": 56.904,
+   "end": 57.249
+  },
+  {
+   "text": "Wüste",
+   "start": 57.249,
+   "end": 57.594
+  },
+  {
+   "text": "gefolgt.",
+   "start": 57.594,
+   "end": 58.068
+  },
+  {
+   "text": "Saadia.",
+   "start": 58.798,
+   "end": 59.229
+  },
+  {
+   "text": "So",
+   "start": 59.609,
+   "end": 59.825
+  },
+  {
+   "text": "hat",
+   "start": 59.825,
+   "end": 60.084
+  },
+  {
+   "text": "dich",
+   "start": 60.084,
+   "end": 60.386
+  },
+  {
+   "text": "früher",
+   "start": 60.386,
+   "end": 60.774
+  },
+  {
+   "text": "jemand",
+   "start": 60.774,
+   "end": 61.162
+  },
+  {
+   "text": "genannt.",
+   "start": 61.162,
+   "end": 61.636
+  },
+  {
+   "text": "Du",
+   "start": 62.366,
+   "end": 62.582
+  },
+  {
+   "text": "rufst:",
+   "start": 62.582,
+   "end": 62.97
+  },
+  {
+   "text": "Papa!",
+   "start": 63.35,
+   "end": 63.695
+  },
+  {
+   "text": "Aber",
+   "start": 64.075,
+   "end": 64.377
+  },
+  {
+   "text": "die",
+   "start": 64.377,
+   "end": 64.636
+  },
+  {
+   "text": "Gasse",
+   "start": 64.636,
+   "end": 64.981
+  },
+  {
+   "text": "ist",
+   "start": 64.981,
+   "end": 65.24
+  },
+  {
+   "text": "schon",
+   "start": 65.24,
+   "end": 65.585
+  },
+  {
+   "text": "leer.",
+   "start": 65.585,
+   "end": 65.93
+  },
+  {
+   "text": "Das",
+   "start": 66.66,
+   "end": 66.919
+  },
+  {
+   "text": "ist",
+   "start": 66.919,
+   "end": 67.178
+  },
+  {
+   "text": "eine",
+   "start": 67.178,
+   "end": 67.48
+  },
+  {
+   "text": "Legende.",
+   "start": 67.48,
+   "end": 67.954
+  },
+  {
+   "text": "Und",
+   "start": 68.334,
+   "end": 68.593
+  },
+  {
+   "text": "in",
+   "start": 68.593,
+   "end": 68.809
+  },
+  {
+   "text": "ihr",
+   "start": 68.809,
+   "end": 69.068
+  },
+  {
+   "text": "findet",
+   "start": 69.068,
+   "end": 69.456
+  },
+  {
+   "text": "er",
+   "start": 69.456,
+   "end": 69.672
+  },
+  {
+   "text": "seine",
+   "start": 69.672,
+   "end": 70.017
+  },
+  {
+   "text": "Tochter",
+   "start": 70.017,
+   "end": 70.448
+  },
+  {
+   "text": "nie.",
+   "start": 70.448,
+   "end": 70.75
+  },
+  {
+   "text": "Aber",
+   "start": 71.48,
+   "end": 71.782
+  },
+  {
+   "text": "den",
+   "start": 71.782,
+   "end": 72.041
+  },
+  {
+   "text": "Tänzer",
+   "start": 72.041,
+   "end": 72.429
+  },
+  {
+   "text": "mit",
+   "start": 72.429,
+   "end": 72.688
+  },
+  {
+   "text": "der",
+   "start": 72.688,
+   "end": 72.947
+  },
+  {
+   "text": "Maske",
+   "start": 72.947,
+   "end": 73.292
+  },
+  {
+   "text": "gab",
+   "start": 73.292,
+   "end": 73.551
+  },
+  {
+   "text": "es",
+   "start": 73.551,
+   "end": 73.767
+  },
+  {
+   "text": "in",
+   "start": 73.767,
+   "end": 73.983
+  },
+  {
+   "text": "Tunesien",
+   "start": 73.983,
+   "end": 74.457
+  },
+  {
+   "text": "wirklich.",
+   "start": 74.457,
+   "end": 74.974
+  },
+  {
+   "text": "Such",
+   "start": 75.704,
+   "end": 76.006
+  },
+  {
+   "text": "mal",
+   "start": 76.006,
+   "end": 76.265
+  },
+  {
+   "text": "nach:",
+   "start": 76.265,
+   "end": 76.61
+  },
+  {
+   "text": "Boussaadia.",
+   "start": 76.99,
+   "end": 77.593
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.412
+  },
+  {
+   "start": 2.412,
+   "end": 5.635
+  },
+  {
+   "start": 5.635,
+   "end": 9.887
+  },
+  {
+   "start": 9.887,
+   "end": 13.075
+  },
+  {
+   "start": 13.075,
+   "end": 16.349
+  },
+  {
+   "start": 16.349,
+   "end": 19.745
+  },
+  {
+   "start": 19.745,
+   "end": 24.642
+  },
+  {
+   "start": 24.642,
+   "end": 26.881
+  },
+  {
+   "start": 26.881,
+   "end": 30.243
+  },
+  {
+   "start": 30.243,
+   "end": 33.81
+  },
+  {
+   "start": 33.81,
+   "end": 38.154
+  },
+  {
+   "start": 38.154,
+   "end": 42.024
+  },
+  {
+   "start": 42.024,
+   "end": 45.73
+  },
+  {
+   "start": 45.73,
+   "end": 49.127
+  },
+  {
+   "start": 49.127,
+   "end": 52.22
+  },
+  {
+   "start": 52.22,
+   "end": 55.536
+  },
+  {
+   "start": 55.536,
+   "end": 58.768
+  },
+  {
+   "start": 58.768,
+   "end": 62.336
+  },
+  {
+   "start": 62.336,
+   "end": 66.63
+  },
+  {
+   "start": 66.63,
+   "end": 71.45
+  },
+  {
+   "start": 71.45,
+   "end": 75.674
+  },
+  {
+   "start": 75.674,
+   "end": 78.893
+  }
+ ]
+}

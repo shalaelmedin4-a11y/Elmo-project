@@ -132,3 +132,27 @@ class Score:
         env = np.minimum(1, k * 14) * np.minimum(1, (length - k) * 7)
         x = np.sin(ph) + 0.22 * np.sin(2 * ph) + 0.08 * np.sin(3 * ph) + 0.3 * self.T.band(length + 0.02, 1200, 5000)[: len(k)] * (0.25 + np.exp(-k * 22))
         self._put(when, x * env * 0.6, g)
+
+    def hum(self, when, m, length, g, vib=0.22, far=0.0):
+        """Summende Männerstimme (mm/o). far 0..1: wie aus der Ferne, dumpf"""
+        k = np.arange(int(length * R)) / R
+        f0 = hz(m)
+        f = f0 * 2 ** ((-0.9 * np.exp(-k * 16) + vib * np.minimum(1, k * 1.6) * np.sin(2 * np.pi * 5.1 * k)) / 12)
+        ph = 2 * np.pi * np.cumsum(f) / R
+        x = np.zeros(len(k))
+        for n in range(1, 22):
+            h = n * f0
+            a = np.exp(-((h - 420) / 170) ** 2) + 0.55 * np.exp(-((h - 820) / 190) ** 2) + 0.14 * np.exp(-((h - 2500) / 420) ** 2) + 0.3 * np.exp(-((h - 180) / 120) ** 2)
+            x += a * np.sin(n * ph + n * n) * (1 + 0.05 * np.sin(2 * np.pi * 3.3 * k + n))
+        x = x + 0.05 * self.T.band(length + 0.02, 400, 3000)[: len(k)]
+        if far:
+            x = (1 - far) * x + far * low(x, 620)
+        self._put(when, x * np.minimum(1, k * 10) * np.minimum(1, (length - k) * 6) * 0.5, g)
+
+    def bass(self, when, m, g, decay=3.2):
+        """Gezupfte Basslaute (Gumbri): runder Ton mit Fellklopfer"""
+        k = np.arange(int(0.9 * R)) / R
+        f = hz(m) * (1 + 0.03 * np.exp(-k * 30))
+        ph = 2 * np.pi * np.cumsum(f) / R
+        x = sum(np.sin(n * ph) * np.exp(-k * decay * (0.6 + 0.6 * n)) / n for n in range(1, 8)) + 0.5 * np.sin(2 * np.pi * 210 * k) * np.exp(-k * 70)
+        self._put(when, x * np.minimum(1, k * 500), g)

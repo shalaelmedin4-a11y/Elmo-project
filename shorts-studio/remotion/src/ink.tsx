@@ -53,7 +53,7 @@ export const Pin: React.FC<{ x: number; y: number; rot?: number; s?: number }> =
 );
 
 /* ---------- Köpfe. Ursprung = Kopfmitte, Scheitel -185, Kinn +180 ---------- */
-export type Who = "junge" | "mama" | "opa" | "teen" | "alt" | "kind" | "onkel" | "ama" | "kofi" | "kofi2" | "kofi3" | "mann" | "br1" | "br2" | "greis" | "frau1" | "frau2" | "baby";
+export type Who = "junge" | "mama" | "opa" | "teen" | "alt" | "kind" | "onkel" | "ama" | "kofi" | "kofi2" | "kofi3" | "mann" | "br1" | "br2" | "greis" | "frau1" | "frau2" | "baby" | "vater";
 const DARK = { skin: "#80502f", sh: "#4f2f1e", hi: "#a06a42" };
 const LOOK: Record<Who, { skin: string; sh: string; hi: string; hair: string; shirt: string; sh2: string; w: number }> = {
   junge: { skin: "#c49a72", sh: "#94694a", hi: "#dcb890", hair: "#241c18", shirt: "#a8452e", sh2: "#76301f", w: 1 },
@@ -73,6 +73,7 @@ const LOOK: Record<Who, { skin: string; sh: string; hi: string; hair: string; sh
   greis: { skin: "#b49a80", sh: "#7a6450", hi: "#cdb498", hair: "#dcd8cc", shirt: "#4a463e", sh2: "#2e2b26", w: 0.9 },
   frau1: { skin: "#cca684", sh: "#987056", hi: "#e2c2a0", hair: "#c9bfa4", shirt: "#7a2c2a", sh2: "#521c1c", w: 0.92 },
   frau2: { skin: "#c49a78", sh: "#8e684c", hi: "#dab690", hair: "#a8803a", shirt: "#3a4a62", sh2: "#263246", w: 0.9 },
+  vater: { ...DARK, hair: "#1c1512", shirt: "#8a6a48", sh2: "#5a4430", w: 0.96 },
   baby: { skin: "#d8b08e", sh: "#a67c60", hi: "#eccaa8", hair: "#5a3c28", shirt: "#e0d8c4", sh2: "#a89f88", w: 1.06 },
 };
 /** Bunter Stoff: Kreise und Tropfen; Mama, Kofi und die Figur tragen denselben */
@@ -193,7 +194,7 @@ export const Bust: React.FC<{
         {/* Haare */}
         <Ink w={9}>
           {(who === "junge" || who === "teen") && <path d="M-136 -52 C-150 -214 -70 -226 6 -222 C96 -222 150 -190 136 -52 Q120 -100 98 -124 L62 -104 L34 -134 L-6 -104 L-42 -132 L-78 -100 Q-116 -104 -136 -52 Z" fill={c.hair} />}
-          {(who === "onkel" || who === "kofi" || who === "kofi2" || who === "kofi3") && <path d="M-136 -60 C-146 -206 146 -206 136 -60 Q124 -130 0 -132 Q-124 -130 -136 -60 Z" fill={c.hair} />}
+          {(who === "onkel" || who === "kofi" || who === "kofi2" || who === "kofi3" || who === "vater") && <path d="M-136 -60 C-146 -206 146 -206 136 -60 Q124 -130 0 -132 Q-124 -130 -136 -60 Z" fill={c.hair} />}
           {who === "mama" && <path d="M-138 -20 C-160 -220 160 -220 138 -20 Q120 -110 0 -156 Q-120 -110 -138 -20 Z" fill={c.hair} />}
           {who === "kind" && <path d="M-138 -40 C-152 -224 152 -224 138 -40 Q124 -96 96 -94 H-96 Q-124 -96 -138 -40 Z" fill={c.hair} />}
           {old && <path d="M-138 -30 C-154 -120 -130 -160 -98 -160 Q-120 -90 -120 -44 Z M138 -30 C154 -120 130 -160 98 -160 Q120 -90 120 -44 Z" fill={c.hair} />}
@@ -214,6 +215,7 @@ export const Bust: React.FC<{
             </>
           )}
           {who === "baby" && <path d="M-46 -176 Q-10 -120 34 -150 Q10 -160 20 -186" fill="none" stroke={c.hair} strokeWidth={14} />}
+          {who === "vater" && <path d="M-124 20 Q-112 190 0 212 Q112 190 124 20 Q96 92 52 92 Q0 76 -52 92 Q-96 92 -124 20 Z M-40 116 Q0 104 40 116 Q30 152 0 152 Q-30 152 -40 116 Z" fillRule="evenodd" fill={c.hair} />}
           {who === "kofi3" && <path d="M-88 104 Q-60 196 0 200 Q60 196 88 104 Q60 150 34 146 Q0 158 -34 146 Q-60 150 -88 104 Z" fill={c.hair} />}
           {who === "ama" && (
             <>
@@ -671,3 +673,166 @@ export const Basket: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s
     <path d="M-206 -214 Q-120 -160 30 -206" fill="none" stroke="#a83426" strokeWidth={11} />
   </Ink>
 );
+
+/* ---------- Tunesien: Boussaadia, Altstadt, Wüste ---------- */
+const RAG = ["#8a6a48", "#b89a70", "#6a3a28", "#4a3a30", "#9a4a2e", "#c8b48c", "#3a4a58"];
+/** Fetzenkleid für Schultern abwärts, im Raster von Bust. fly 0..1: Streifen fliegen beim Drehen */
+export const Rags: React.FC<{ f?: number; fly?: number; long?: number }> = ({ f = 0, fly = 0, long = 5 }) => (
+  <Ink w={8}>
+    <path d="M-60 210 Q-220 240 -250 380 L-270 1500 H270 L250 380 Q220 240 60 210 Q0 260 -60 210 Z" fill="#3a2c22" />
+    {Array.from({ length: long }).map((_, k) => long - 1 - k).map((t) =>
+      Array.from({ length: 9 }).map((_, i) => {
+        const u = (i - 4) / 4, x = u * (170 + Math.min(t, 2) * 26 + fly * t * 46), y = 250 + t * 190 + Math.abs(u) * (t ? 0 : 70);
+        const sw = Math.sin(f / 7 + i * 1.3 + t) * (10 + fly * 26) + u * fly * 190, L = 250 + random(`r${t}${i}`) * 90 - fly * 50, w = 34 + random(`q${t}${i}`) * 12;
+        return <path key={`${t}${i}`} d={`M${x - w} ${y} H${x + w} L${x + w * 0.8 + sw} ${y + L * 0.8} L${x + 6 + sw} ${y + L} L${x - w * 0.5 + sw} ${y + L * 0.86} L${x - w * 0.9 + sw} ${y + L * 0.94} Z`} fill={RAG[Math.floor(random(`s${t}${i}`) * 7)]} />;
+      })
+    )}
+  </Ink>
+);
+/** Ledermaske. Ursprung = Kopfmitte. eyes: Augen dahinter sichtbar */
+export const Mask: React.FC<{ look?: number; lookY?: number; eyes?: boolean; f?: number }> = ({ look = 0, lookY = 0, eyes = true, f = 0 }) => {
+  const shut = f % 96 > 91;
+  return (
+    <g>
+      <Ink w={9}>
+        <path d="M-146 -84 Q-162 90 -92 180 Q0 262 92 180 Q162 90 146 -84 Q0 -130 -146 -84 Z" fill="#c09a64" />
+        <path d="M60 -106 Q150 -96 146 -84 Q162 90 92 180 Q60 212 24 224 Q104 90 60 -106 Z" fill="#8a6838" stroke="none" />
+        <path d="M-112 -70 Q-60 -92 -20 -64 M112 -70 Q60 -92 20 -64" fill="none" strokeWidth={14} />
+        {[-1, 1].map((d) => (
+          <g key={d}>
+            <ellipse cx={d * 60} cy={-18} rx={42} ry={33} fill="#0c0806" />
+            {eyes && !shut && (
+              <g strokeWidth={0}>
+                <ellipse cx={d * 60} cy={-16} rx={27} ry={18} fill="#f2ecdc" />
+                <circle cx={d * 60 + look * 11} cy={-16 + lookY * 7} r={12} fill="#2a170c" />
+                <circle cx={d * 60 + look * 11 + 4} cy={-20 + lookY * 7} r={4} fill="#fff" />
+              </g>
+            )}
+          </g>
+        ))}
+        <path d="M0 -40 L-26 62 Q0 82 26 62 Z" fill="#d4b07a" />
+        <path d="M-66 122 Q0 100 66 122 Q40 158 0 158 Q-40 158 -66 122 Z" fill="#0c0806" />
+        {[-44, -22, 0, 22, 44].map((x) => <path key={x} d={`M${x} 102 V162`} stroke="#e8dcb8" strokeWidth={7} />)}
+        {[-1, 1].map((d) => [0, 1, 2, 3].map((i) => <path key={`${d}${i}`} d={`M${d * (128 - i * 9)} ${20 + i * 36} l${-d * 26} 8`} stroke="#5a3a1c" strokeWidth={6} />))}
+      </Ink>
+    </g>
+  );
+};
+/** Hoher Spitzhut, im Raster von Bust */
+export const Cone: React.FC = () => (
+  <Ink w={9}>
+    <path d="M-160 -70 Q-80 -260 -6 -560 Q20 -580 36 -552 Q90 -260 160 -70 Q0 -126 -160 -70 Z" fill="#9a4a2e" />
+    <path d="M36 -552 Q90 -260 160 -70 Q120 -88 84 -94 Q70 -300 36 -552 Z" fill="#6a2c1c" stroke="none" />
+    <path d="M-132 -136 Q0 -186 134 -136 M-98 -232 Q0 -276 102 -232 M-62 -338 Q8 -370 72 -338" fill="none" stroke="#d8c08a" strokeWidth={16} />
+    <path d="M-120 -96 l20 -34 l20 34 l20 -40 l20 36 l20 -40 l20 40 l20 -36 l20 40 l20 -34 l20 34" fill="none" stroke="#3a4a58" strokeWidth={9} transform="translate(20 -4)" />
+    <path d="M14 -560 q-40 -30 -60 20 M14 -560 q40 -40 64 10 M14 -560 q6 -50 -14 -70" fill="none" stroke="#c8b48c" strokeWidth={15} />
+  </Ink>
+);
+/** Eisenklappern: zwei Paar Doppelscheiben. Ursprung = Griff */
+export const Clapper: React.FC<{ x: number; y: number; rot?: number; s?: number; open?: number }> = ({ x, y, rot = 0, s = 1, open = 0 }) => (
+  <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
+    {[1, 0].map((k) => (
+      <Ink key={k} w={8} t={`rotate(${k ? open * 22 : -open * 10} 0 0)`}>
+        <path d="M-20 -50 H20 V50 H-20 Z" fill="#5a6266" />
+        <circle cy={-96} r={58} fill={k ? "#5a6266" : "#8a9498"} />
+        <circle cy={96} r={58} fill={k ? "#5a6266" : "#8a9498"} />
+        {!k && <><circle cy={-96} r={22} fill="#6a7276" /><circle cy={96} r={22} fill="#6a7276" /></>}
+      </Ink>
+    ))}
+  </g>
+);
+/** Der Maskentänzer. Ursprung = Kopfmitte wie Bust, Arme mit Klappern */
+export const Bouss: React.FC<{ x: number; y: number; s: number; f?: number; fly?: number; look?: number; lookY?: number; turn?: number; arms?: boolean; rot?: number; fill?: string }> = ({ x, y, s, f = 0, fly = 0, look = 0, lookY = 0, turn = 1, arms = true, rot = 0, fill }) => {
+  const c = Math.abs(Math.sin(f / 3.2)), back = turn < 0;
+  const body = (
+    <g transform={`translate(${x} ${y}) scale(${s}) rotate(${rot} 0 900)`}>
+      <g transform={`scale(${Math.max(0.3, Math.abs(turn))} 1)`}>
+        <Rags f={f} fly={fly} />
+        {back ? <Ink w={9}><path d="M-140 -80 Q-150 90 -90 180 Q0 230 90 180 Q150 90 140 -80 Z" fill="#2a1c14" /></Ink> : <Mask look={look} lookY={lookY} f={f} />}
+        <Cone />
+      </g>
+      {arms && [-1, 1].map((d) => (
+        <g key={d}>
+          <Arm d={`M${d * 190} 360 Q${d * 330} 420 ${d * (330 + 20 * c)} ${230 - 30 * c}`} c={d < 0 ? "#8a6a48" : "#6a3a28"} w={84} />
+          <Hand x={d * (332 + 20 * c)} y={215 - 30 * c} rot={d * 8} s={1.15} mode="griff" c={DARK.skin} sh={DARK.sh} flip={d > 0} />
+          <Clapper x={d * (336 + 20 * c)} y={140 - 30 * c} rot={d * 24} s={0.85} open={c} />
+        </g>
+      ))}
+    </g>
+  );
+  return fill ? <g style={{ filter: "brightness(0)" }} opacity={0.92}>{body}</g> : body;
+};
+/** Blaue Nageltür im Bogen. Ursprung = unten Mitte, 400 breit, 760 hoch */
+export const BlueDoor: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
+  <Ink w={10} t={`translate(${x} ${y}) scale(${s})`}>
+    <path d="M-250 0 V-560 Q-250 -820 0 -830 Q250 -820 250 -560 V0 Z" fill="#d8b878" />
+    <path d="M-200 0 V-560 Q-200 -770 0 -778 Q200 -770 200 -560 V0 Z" fill="#2c6a9a" />
+    <path d="M0 -778 V0" />
+    {[-1, 1].map((d) => (
+      <g key={d} fill={K} stroke="none">
+        {[0, 1, 2, 3, 4, 5, 6].map((i) => <circle key={i} cx={d * 100 + 52 * Math.cos((i / 7) * 6.283)} cy={-500 + 52 * Math.sin((i / 7) * 6.283)} r={9} />)}
+        {[0, 1, 2, 3, 4].map((i) => <circle key={"a" + i} cx={d * (36 + i * 34)} cy={-400} r={8} />)}
+        {[0, 1, 2, 3, 4].map((i) => <circle key={"b" + i} cx={d * (36 + i * 34)} cy={-120} r={8} />)}
+        {[0, 1, 2, 3].map((i) => <circle key={"c" + i} cx={d * 100} cy={-340 + i * 56} r={9} />)}
+      </g>
+    ))}
+    <circle cx={34} cy={-300} r={24} fill="none" strokeWidth={12} />
+  </Ink>
+);
+/** Gasse in der Altstadt, Fluchtpunkt bei (540, 800) */
+export const Gasse: React.FC<{ night?: boolean; f?: number }> = ({ night }) => (
+  <g>
+    <rect x={-60} y={-60} width={1200} height={2040} fill={night ? "#141a34" : "#8fb8cc"} />
+    {night && <circle cx={610} cy={200} r={62} fill="#e8ecdc" stroke={K} strokeWidth={8} />}
+    <Ink w={9}>
+      <path d="M370 420 H710 V1060 H370 Z" fill="#d0c4a8" />
+      <path d="M450 1060 V780 Q450 660 540 656 Q630 660 630 780 V1060 Z" fill={night ? "#0c0e1a" : "#6a88a0"} />
+      <path d="M-60 -60 H200 L390 400 V1050 L-60 1760 Z" fill="#e4dcc8" />
+      <path d="M1140 -60 H880 L690 400 V1050 L1140 1760 Z" fill="#c4b898" />
+      <path d="M-60 1760 L390 1050 H690 L1140 1760 V1980 H-60 Z" fill="#9a8a70" />
+      <path d="M200 -60 L390 400 M880 -60 L690 400" fill="none" />
+      <path d="M390 520 Q540 430 690 520 V600 Q540 510 390 600 Z" fill="#e4dcc8" />
+      {/* links: Tür, rechts: Fenstergitter */}
+      <path d="M40 1600 V860 Q50 660 150 690 Q250 730 250 900 V1270 Z" fill="#d8b878" />
+      <path d="M74 1548 V880 Q84 716 150 738 Q222 766 222 910 V1314 Z" fill="#2c6a9a" />
+      <path d="M150 738 V1428" />
+      <path d="M800 560 L1010 470 V870 L800 850 Z" fill="#2c6a9a" />
+      <path d="M842 546 V852 M890 524 V858 M944 500 V864 M800 640 L1010 580 M800 710 L1010 680 M800 780 L1010 780" fill="none" strokeWidth={7} />
+      <path d="M170 1600 L470 1050 M540 1050 V1980 M910 1600 L610 1050 M240 1290 H840 M90 1540 H990" fill="none" strokeWidth={6} opacity={0.45} />
+    </Ink>
+    {night && <rect x={-60} y={-60} width={1200} height={2040} fill="#0a1030" opacity={0.52} />}
+  </g>
+);
+/** Dünen */
+export const Desert: React.FC<{ sky?: string; sky2?: string; a?: string; b?: string; c?: string }> = ({ sky = "#c8a070", sky2 = "#f0d8a0", a = "#c89858", b = "#d8a860", c = "#b88444" }) => {
+  const id = uid();
+  return (
+    <g>
+      <defs>
+        <linearGradient id={id} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor={sky} />
+          <stop offset="0.6" stopColor={sky2} />
+        </linearGradient>
+      </defs>
+      <rect x={-60} y={-60} width={1200} height={2040} fill={`url(#${id})`} />
+      <Ink w={8}>
+        <path d="M-60 980 Q200 780 420 900 Q700 1040 1140 820 V1980 H-60 Z" fill={a} />
+        <path d="M-60 1140 Q260 1240 560 1060 Q820 920 1140 1100 V1980 H-60 Z" fill={b} />
+        <path d="M560 1060 Q700 1160 640 1300 Q560 1460 860 1560 L1140 1980 V1100 Q820 920 560 1060 Z" fill={c} stroke="none" />
+        <path d="M560 1060 Q700 1160 640 1300 Q560 1460 860 1560" fill="none" />
+        <path d="M-60 1560 Q300 1420 700 1600 T1140 1560 V1980 H-60 Z" fill={a} />
+      </Ink>
+    </g>
+  );
+};
+/** Kamel als Schattenriss mit Last. Ursprung = Füße */
+export const Camel: React.FC<{ x: number; y: number; s: number; f?: number; fill?: string }> = ({ x, y, s, f = 0, fill = "#1c1410" }) => {
+  const w = Math.sin(f / 7) * 14;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`} fill={fill} stroke={fill} strokeLinejoin="round" strokeLinecap="round">
+      <path d={`M-110 -170 L${-120 + w} 0 M-80 -170 L${-76 - w} 0 M90 -170 L${84 - w} 0 M118 -170 L${126 + w} 0`} strokeWidth={22} fill="none" />
+      <path d="M-140 -190 Q-130 -270 -50 -270 Q-10 -350 40 -270 Q120 -270 140 -210 Q190 -230 200 -330 Q206 -370 250 -370 L292 -346 Q292 -326 254 -322 Q240 -180 130 -160 H-120 Z" strokeWidth={10} />
+      <path d="M-60 -290 H70 L90 -190 H-80 Z" strokeWidth={10} />
+    </g>
+  );
+};
